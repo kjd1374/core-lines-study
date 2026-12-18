@@ -1,0 +1,75 @@
+{
+  "atto_kotlin": {
+    "broad": {
+      "blank": 2928,
+      "code": 20701,
+      "comment": 223,
+      "files": 277,
+      "physical": 23852
+    },
+    "direct": {
+      "blank": 2456,
+      "code": 18337,
+      "comment": 167,
+      "files": 242,
+      "physical": 20960
+    }
+  },
+  "measured": {
+    "A1": {
+      "apparent_smaller": false,
+      "definite": 41760,
+      "definite_main_repository": 18315,
+      "definite_without_lexer_flagged_files": 41597,
+      "definite_without_shared": 41734,
+      "gap_lower_to_atto_broad_kotlin_code": 21059,
+      "gap_lower_to_atto_broad_kotlin_physical": 17908,
+      "gap_lower_to_atto_upper": 31539,
+      "overlap_touch_or_within_ten_percent": false,
+      "upper": 130883
+    },
+    "A2": {
+      "apparent_smaller": false,
+      "definite": 77893,
+      "definite_main_repository": 77893,
+      "definite_without_lexer_flagged_files": 77893,
+      "definite_without_shared": 77713,
+      "gap_lower_to_atto_broad_kotlin_code": 57192,
+      "gap_lower_to_atto_broad_kotlin_physical": 54041,
+      "gap_lower_to_atto_upper": 67672,
+      "overlap_touch_or_within_ten_percent": false,
+      "upper": 126123
+    },
+    "AT": {
+      "definite": 8987,
+      "definite_main_repository": 7670,
+      "definite_without_lexer_flagged_files": 5485,
+      "definite_without_shared": 7697,
+      "upper": 10221
+    },
+    "C2": {
+      "apparent_smaller": false,
+      "definite": 26627,
+      "definite_main_repository": 17531,
+      "definite_without_lexer_flagged_files": 26627,
+      "definite_without_shared": 26425,
+      "gap_lower_to_atto_broad_kotlin_code": 5926,
+      "gap_lower_to_atto_broad_kotlin_physical": 2775,
+      "gap_lower_to_atto_upper": 16406,
+      "overlap_touch_or_within_ten_percent": false,
+      "upper": 44792
+    },
+    "D1": {
+      "apparent_smaller": false,
+      "definite": 37172,
+      "definite_main_repository": 37172,
+      "definite_without_lexer_flagged_files": 37172,
+      "definite_without_shared": 34965,
+      "gap_lower_to_atto_broad_kotlin_code": 16471,
+      "gap_lower_to_atto_broad_kotlin_physical": 13320,
+      "gap_lower_to_atto_upper": 26951,
+      "overlap_touch_or_within_ten_percent": false,
+      "upper": 73109
+    }
+  }
+}

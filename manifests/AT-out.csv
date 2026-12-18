@@ -1,0 +1,465 @@
+source_path,format,lexed,file_role,blank,comment,code,excluded,definite,additional,upper,role_codes,notes
+AT/.editorconfig,Data or metadata,0,X.asset,,,,,0,0,0,X.asset,"Non-implementation artifact. See path, format and blob digest"
+AT/.github/dependabot.yaml,YAML,0,X.ci,,,,,0,0,0,X.ci,
+AT/.github/workflows/build-image.yaml,YAML,0,X.ci,,,,,0,0,0,X.ci,
+AT/.github/workflows/build.yaml,YAML,0,X.ci,,,,,0,0,0,X.ci,
+AT/.github/workflows/compatibility.yaml,YAML,0,X.ci,,,,,0,0,0,X.ci,
+AT/.github/workflows/issue-clean-up.yaml,YAML,0,X.ci,,,,,0,0,0,X.ci,
+AT/.github/workflows/pipeline.yaml,YAML,0,X.ci,,,,,0,0,0,X.ci,
+AT/.github/workflows/pull-request.yaml,YAML,0,X.ci,,,,,0,0,0,X.ci,
+AT/.github/workflows/release-tag.yaml,YAML,0,X.ci,,,,,0,0,0,X.ci,
+AT/.github/workflows/release.yaml,YAML,0,X.ci,,,,,0,0,0,X.ci,
+AT/.github/workflows/test.yaml,YAML,0,X.ci,,,,,0,0,0,X.ci,
+AT/.gitignore,Data or metadata,0,X.config,,,,,0,0,0,X.config,
+AT/AGENTS.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AT/CODEOWNERS,Data or metadata,0,X.doc,,,,,0,0,0,X.doc,
+AT/Dockerfile,Data or metadata,0,X.package,,,,,0,0,0,X.package,
+AT/Dockerfile.beta,.beta,0,X.package,,,,,0,0,0,X.package,
+AT/Dockerfile.dev,.dev,0,X.package,,,,,0,0,0,X.package,
+AT/Dockerfile.live,.live,0,X.package,,,,,0,0,0,X.package,
+AT/LICENSE,Data or metadata,0,X.doc,,,,,0,0,0,X.doc,
+AT/NETWORK.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AT/PUBLICKEY,Data or metadata,0,X.asset,,,,,0,0,0,X.asset,"Non-implementation artifact. See path, format and blob digest"
+AT/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AT/SECURITY.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AT/TRANSACTION-PROCESSING.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AT/build.gradle.kts,Kotlin script,0,X.build,,,,,0,0,0,X.build,
+AT/gradle.properties,.properties,0,X.config,,,,,0,0,0,X.config,
+AT/gradle/wrapper/gradle-wrapper.jar,.jar,0,X.build,,,,,0,0,0,X.build,
+AT/gradle/wrapper/gradle-wrapper.properties,.properties,0,X.build,,,,,0,0,0,X.build,
+AT/gradlew,Data or metadata,0,X.build,,,,,0,0,0,X.build,
+AT/gradlew.bat,.bat,0,X.build,,,,,0,0,0,X.build,
+AT/settings.gradle.kts,Kotlin script,0,X.build,,,,,0,0,0,X.build,
+AT/src/benchmark/kotlin/cash/atto/node/election/ElectionVoterBenchmark.kt,Kotlin,1,X.bench,27,3,225,225,0,0,0,X.bench,
+AT/src/main/kotlin/cash/atto/node/ApplicationProperties.kt,Kotlin,1,X.api,2,0,8,8,0,0,0,X.api,Client adapter or dedicated support. No required peer consumer found
+AT/src/main/kotlin/cash/atto/node/CacheSupport.kt,Kotlin,1,X.test,2,0,6,6,0,0,0,X.test,"Harness type in CucumberConfiguration:33,66-67. Keep production init and stop methods"
+AT/src/main/kotlin/cash/atto/node/CgroupCpuMetricProvider.kt,Kotlin,1,X.monitor,9,1,113,113,0,0,0,X.monitor,
+AT/src/main/kotlin/cash/atto/node/GlobalRequestInterceptor.kt,Kotlin,1,X.api,3,0,31,31,0,0,0,X.api,Client adapter or dedicated support. No required peer consumer found
+AT/src/main/kotlin/cash/atto/node/HealthCheckCommand.kt,Kotlin,1,X.monitor,9,0,56,56,0,0,0,X.monitor,
+AT/src/main/kotlin/cash/atto/node/NodeInfoContributor.kt,Kotlin,1,X.monitor,2,1,17,17,0,0,0,X.monitor,
+AT/src/main/kotlin/cash/atto/node/NodeMetricProvider.kt,Kotlin,1,X.monitor,2,0,34,34,0,0,0,X.monitor,
+AT/src/main/kotlin/cash/atto/node/NodeProperties.kt,Kotlin,1,X.config,2,0,13,13,0,0,0,X.config,Declarative settings. Executable initialization is classified separately
+AT/src/main/kotlin/cash/atto/node/account/AccountController.kt,Kotlin,1,X.api,14,1,172,172,0,0,0,X.api,Client adapter or dedicated support. No required peer consumer found
+AT/src/main/kotlin/cash/atto/node/account/AccountMetricProvider.kt,Kotlin,1,X.monitor,5,0,33,33,0,0,0,X.monitor,
+AT/src/main/kotlin/cash/atto/node/account/entry/AccountEntry.kt,Kotlin,1,X.api,6,0,61,61,0,0,0,X.api,Client adapter or dedicated support. No required peer consumer found
+AT/src/main/kotlin/cash/atto/node/account/entry/AccountEntryController.kt,Kotlin,1,X.api,12,0,179,179,0,0,0,X.api,Client adapter or dedicated support. No required peer consumer found
+AT/src/main/kotlin/cash/atto/node/account/entry/AccountEntryRepository.kt,Kotlin,1,X.api,2,0,20,20,0,0,0,X.api,Client adapter or dedicated support. No required peer consumer found
+AT/src/main/kotlin/cash/atto/node/account/entry/AccountEntryService.kt,Kotlin,1,X.api,3,0,19,19,0,0,0,X.api,Client adapter or dedicated support. No required peer consumer found
+AT/src/main/kotlin/cash/atto/node/bootstrap/unchecked/UncheckedTransactionMetricProvider.kt,Kotlin,1,X.monitor,4,0,28,28,0,0,0,X.monitor,
+AT/src/main/kotlin/cash/atto/node/election/ElectionInfoContributor.kt,Kotlin,1,X.monitor,2,0,19,19,0,0,0,X.monitor,
+AT/src/main/kotlin/cash/atto/node/election/ElectionMetricProvider.kt,Kotlin,1,X.monitor,7,0,41,41,0,0,0,X.monitor,
+AT/src/main/kotlin/cash/atto/node/election/ElectionProperties.kt,Kotlin,1,X.config,2,0,9,9,0,0,0,X.config,Declarative settings. Executable initialization is classified separately
+AT/src/main/kotlin/cash/atto/node/network/NetworkHealthIndicator.kt,Kotlin,1,X.monitor,4,0,21,21,0,0,0,X.monitor,
+AT/src/main/kotlin/cash/atto/node/network/NetworkInfoContributor.kt,Kotlin,1,X.monitor,2,0,19,19,0,0,0,X.monitor,
+AT/src/main/kotlin/cash/atto/node/network/NetworkMetricProvider.kt,Kotlin,1,X.monitor,7,0,38,38,0,0,0,X.monitor,
+AT/src/main/kotlin/cash/atto/node/network/NetworkProperties.kt,Kotlin,1,X.config,2,0,9,9,0,0,0,X.config,Declarative settings. Executable initialization is classified separately
+AT/src/main/kotlin/cash/atto/node/network/guardian/GuardianProperties.kt,Kotlin,1,X.config,2,0,10,10,0,0,0,X.config,Declarative settings. Executable initialization is classified separately
+AT/src/main/kotlin/cash/atto/node/receivable/ReceivableController.kt,Kotlin,1,X.api,12,2,145,145,0,0,0,X.api,Client adapter or dedicated support. No required peer consumer found
+AT/src/main/kotlin/cash/atto/node/signature/NettyRemoteSigner.kt,Kotlin,1,X.other,19,2,143,143,0,0,0,X.other,Remote signing transport is optional for a direct-key voter
+AT/src/main/kotlin/cash/atto/node/signature/RemoteSignerHttpTransport.kt,Kotlin,1,X.other,7,2,151,151,0,0,0,X.other,Remote signing transport is optional for a direct-key voter
+AT/src/main/kotlin/cash/atto/node/signature/SignerProperties.kt,Kotlin,1,X.config,3,0,15,15,0,0,0,X.config,Declarative settings. Executable initialization is classified separately
+AT/src/main/kotlin/cash/atto/node/time/InstantController.kt,Kotlin,1,X.api,2,0,34,34,0,0,0,X.api,Client adapter or dedicated support. No required peer consumer found
+AT/src/main/kotlin/cash/atto/node/transaction/PendingTransactionRegistry.kt,Kotlin,1,X.api,13,1,69,69,0,0,0,X.api,Client adapter or dedicated support. No required peer consumer found
+AT/src/main/kotlin/cash/atto/node/transaction/TransactionController.kt,Kotlin,1,X.api,13,0,203,203,0,0,0,X.api,Client adapter or dedicated support. No required peer consumer found
+AT/src/main/kotlin/cash/atto/node/transaction/TransactionMetricProvider.kt,Kotlin,1,X.monitor,17,1,127,127,0,0,0,X.monitor,
+AT/src/main/kotlin/cash/atto/node/transaction/TransactionProperties.kt,Kotlin,1,X.config,2,0,8,8,0,0,0,X.config,Declarative settings. Executable initialization is classified separately
+AT/src/main/kotlin/cash/atto/node/transaction/TransactionPublicationController.kt,Kotlin,1,X.api,25,1,326,326,0,0,0,X.api,Client adapter or dedicated support. No required peer consumer found
+AT/src/main/kotlin/cash/atto/node/transaction/prioritization/TransactionPrioritizationInfoContributor.kt,Kotlin,1,X.monitor,2,0,19,19,0,0,0,X.monitor,
+AT/src/main/kotlin/cash/atto/node/transaction/prioritization/TransactionPrioritizationProperties.kt,Kotlin,1,X.config,2,0,9,9,0,0,0,X.config,Declarative settings. Executable initialization is classified separately
+AT/src/main/kotlin/cash/atto/node/vote/prioritization/VotePrioritizationProperties.kt,Kotlin,1,X.config,2,0,9,9,0,0,0,X.config,Declarative settings. Executable initialization is classified separately
+AT/src/main/kotlin/cash/atto/node/vote/weight/VoteWeightController.kt,Kotlin,1,X.api,2,0,43,43,0,0,0,X.api,Client adapter or dedicated support. No required peer consumer found
+AT/src/main/kotlin/cash/atto/node/vote/weight/VoteWeightInfoContributor.kt,Kotlin,1,X.monitor,2,0,12,12,0,0,0,X.monitor,
+AT/src/main/kotlin/cash/atto/node/vote/weight/VoteWeightProperties.kt,Kotlin,1,X.config,2,0,11,11,0,0,0,X.config,Declarative settings. Executable initialization is classified separately
+AT/src/main/resources/application-beta.yaml,YAML,0,X.config,,,,,0,0,0,X.config,
+AT/src/main/resources/application-default.yaml,YAML,0,X.config,,,,,0,0,0,X.config,
+AT/src/main/resources/application-dev.yaml,YAML,0,X.config,,,,,0,0,0,X.config,
+AT/src/main/resources/application-live.yaml,YAML,0,X.config,,,,,0,0,0,X.config,
+AT/src/main/resources/application-local.yaml,YAML,0,X.config,,,,,0,0,0,X.config,
+AT/src/main/resources/application.yaml,YAML,0,X.config,,,,,0,0,0,X.config,
+AT/src/main/resources/db/migration/V10__add_stale_vote_block.sql,SQL,0,X.migration,,,,,0,0,0,X.migration,
+AT/src/main/resources/db/migration/V11__add_unchecked_transaction_oldest_index.sql,SQL,0,X.migration,,,,,0,0,0,X.migration,
+AT/src/main/resources/db/migration/V12__drop_stale_vote_block.sql,SQL,0,X.migration,,,,,0,0,0,X.migration,
+AT/src/main/resources/db/migration/V1__init.sql,SQL,0,X.migration,,,,,0,0,0,X.migration,
+AT/src/main/resources/db/migration/V2__add_unchecked_timestamp.sql,SQL,0,X.migration,,,,,0,0,0,X.migration,
+AT/src/main/resources/db/migration/V3__add_weight_table.sql,SQL,0,X.migration,,,,,0,0,0,X.migration,
+AT/src/main/resources/db/migration/V4__indexes.sql,SQL,0,X.migration,,,,,0,0,0,X.migration,
+AT/src/main/resources/db/migration/V5__add_receivable_network.sql,SQL,0,X.migration,,,,,0,0,0,X.migration,
+AT/src/main/resources/db/migration/V6__add_transaction_timestamp.sql,SQL,0,X.migration,,,,,0,0,0,X.migration,
+AT/src/main/resources/db/migration/V7__enforce_transaction_timestamp.sql,SQL,0,X.migration,,,,,0,0,0,X.migration,
+AT/src/main/resources/db/migration/V8__add_transaction_block_type.sql,SQL,0,X.migration,,,,,0,0,0,X.migration,
+AT/src/main/resources/db/migration/V9__add_weight_last_vote_timestamp.sql,SQL,0,X.migration,,,,,0,0,0,X.migration,
+AT/src/main/resources/logback-spring.xml,XML,0,X.config,,,,,0,0,0,X.config,
+AT/src/test/kotlin/cash/atto/node/ApplicationTestConfiguration.kt,Kotlin,1,X.test,3,0,43,43,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/CgroupCpuMetricProviderTest.kt,Kotlin,1,X.test,39,32,156,156,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/CucumberConfiguration.kt,Kotlin,1,X.test,14,1,74,74,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/CucumberTest.kt,Kotlin,1,X.test,2,0,8,8,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/DemandDrivenWorkerTest.kt,Kotlin,1,X.test,12,11,106,106,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/GlobalRequestInterceptorTest.kt,Kotlin,1,X.test,9,6,56,56,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/HealthCheckCommandTest.kt,Kotlin,1,X.test,14,10,52,52,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/IPv6Test.kt,Kotlin,1,X.test,8,3,51,51,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/NativeImageMetadataTest.kt,Kotlin,1,X.test,11,6,99,99,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/Neighbour.kt,Kotlin,1,X.test,1,0,7,7,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/NodeController.kt,Kotlin,1,X.test,3,0,23,23,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/NodeHolder.kt,Kotlin,1,X.test,16,0,59,59,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/NodeStepDefinition.kt,Kotlin,1,X.test,19,0,218,218,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/OpenAPITest.kt,Kotlin,1,X.test,9,6,57,57,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/PropertyHolder.kt,Kotlin,1,X.test,13,0,69,69,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/TestApplication.kt,Kotlin,1,X.test,2,0,5,5,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/Waiter.kt,Kotlin,1,X.test,6,0,33,33,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/account/AccountCachedRepositoryTest.kt,Kotlin,1,X.test,24,10,245,245,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/account/AccountControllerTest.kt,Kotlin,1,X.test,24,20,239,239,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/account/AccountServiceTest.kt,Kotlin,1,X.test,10,6,147,147,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/account/entry/AccountEntryControllerQueryTest.kt,Kotlin,1,X.test,17,13,129,129,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/bootstrap/BootstrapControllerTest.kt,Kotlin,1,X.test,65,53,308,308,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/bootstrap/BootstrapLoadMonitorTest.kt,Kotlin,1,X.test,49,42,196,196,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/bootstrap/discovery/BootstrapHeadBroadcasterTest.kt,Kotlin,1,X.test,17,14,109,109,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/bootstrap/discovery/DependencyDiscovererTest.kt,Kotlin,1,X.test,30,24,260,260,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/bootstrap/discovery/DiscoveryQueueTest.kt,Kotlin,1,X.test,73,62,494,494,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/bootstrap/discovery/DiscoveryTestController.kt,Kotlin,1,X.test,7,1,46,46,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/bootstrap/discovery/GapDiscovererTest.kt,Kotlin,1,X.test,79,61,459,459,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/bootstrap/discovery/GapSessionTest.kt,Kotlin,1,X.test,31,20,263,263,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/bootstrap/discovery/LastDiscovererTest.kt,Kotlin,1,X.test,25,13,234,234,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/bootstrap/discovery/SendDiscovererTest.kt,Kotlin,1,X.test,19,15,290,290,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/bootstrap/unchecked/UncheckedTransactionInserterTest.kt,Kotlin,1,X.test,15,9,160,160,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/bootstrap/unchecked/UncheckedTransactionProcessorTest.kt,Kotlin,1,X.test,25,15,210,210,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/bootstrap/unchecked/UncheckedTransactionServiceTest.kt,Kotlin,1,X.test,4,3,20,20,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/election/ElectionBootstrapRecoveryTest.kt,Kotlin,1,X.test,23,7,440,440,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/election/ElectionProcessorTest.kt,Kotlin,1,X.test,60,38,1059,1059,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/election/ElectionTest.kt,Kotlin,1,X.test,101,85,826,826,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/election/ElectionVoterTest.kt,Kotlin,1,X.test,74,55,606,606,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/election/FinalVoteRecorderTest.kt,Kotlin,1,X.test,12,6,113,113,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/election/PublicKeyHeightElectionTest.kt,Kotlin,1,X.test,53,33,280,280,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/election/VoteTimestampRecorderTest.kt,Kotlin,1,X.test,16,9,164,164,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/network/HandshakeCallbackServiceTest.kt,Kotlin,1,X.test,32,22,205,205,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/network/InboundPeerAuthenticationTest.kt,Kotlin,1,X.test,16,7,175,175,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/network/MutableConnectedPeers.kt,Kotlin,1,X.test,8,0,24,24,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/network/NetworkInfoContributorTest.kt,Kotlin,1,X.test,8,7,57,57,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/network/NetworkMessagePublisherTest.kt,Kotlin,1,X.test,4,4,32,32,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/network/NetworkProcessorTest.kt,Kotlin,1,X.test,37,20,373,373,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/network/NetworkSerializerTest.kt,Kotlin,1,X.test,6,0,22,22,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/network/NodeConnectionManagerTest.kt,Kotlin,1,X.test,28,21,201,201,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/network/OutboundConnectionAttemptTest.kt,Kotlin,1,X.test,7,6,43,43,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/network/PeerHttpIsolationTest.kt,Kotlin,1,X.test,6,4,138,138,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/network/PeerNettyClientTest.kt,Kotlin,1,X.test,38,35,531,531,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/network/PeerNettyServerTest.kt,Kotlin,1,X.test,11,10,202,202,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/network/PeerNettyTlsTest.kt,Kotlin,1,X.test,14,6,293,293,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/network/PeerUriValidatorTest.kt,Kotlin,1,X.test,13,0,39,39,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/network/ReactorPeerSessionTest.kt,Kotlin,1,X.test,10,9,78,78,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/network/guardian/GuardianTest.kt,Kotlin,1,X.test,85,53,429,429,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/network/guardian/PeerBansTest.kt,Kotlin,1,X.test,14,12,61,61,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/network/peer/PeerStepDefinition.kt,Kotlin,1,X.test,22,3,167,167,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/receivable/ReceivableCachedRepositoryTest.kt,Kotlin,1,X.test,26,12,234,234,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/receivable/ReceivableControllerTest.kt,Kotlin,1,X.test,43,41,304,304,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/signature/MeteredAttoSignerTest.kt,Kotlin,1,X.test,20,12,179,179,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/signature/NettyRemoteSignerTest.kt,Kotlin,1,X.test,27,30,251,251,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/signature/SignerTest.kt,Kotlin,1,X.test,29,9,212,212,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/transaction/LedgerTransactionTest.kt,Kotlin,1,X.test,19,13,302,302,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/transaction/PendingTransactionRegistryTest.kt,Kotlin,1,X.test,6,4,44,44,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/transaction/TransactionControllerElectionRejectionTest.kt,Kotlin,1,X.test,6,4,225,225,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/transaction/TransactionControllerQueryTest.kt,Kotlin,1,X.test,17,13,142,142,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/transaction/TransactionMetricProviderTest.kt,Kotlin,1,X.test,5,3,76,76,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/transaction/TransactionNetworkProviderTest.kt,Kotlin,1,X.test,31,20,247,247,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/transaction/TransactionPublicationControllerTest.kt,Kotlin,1,X.test,36,15,389,389,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/transaction/TransactionQueueTest.kt,Kotlin,1,X.test,32,27,219,219,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/transaction/TransactionRebroadcasterTest.kt,Kotlin,1,X.test,17,12,109,109,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/transaction/TransactionStepDefinition.kt,Kotlin,1,X.test,27,0,210,210,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/transaction/prioritization/TransactionPrioritizerTest.kt,Kotlin,1,X.test,80,56,779,779,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/transaction/validation/TransactionValidationManagerTest.kt,Kotlin,1,X.test,27,24,171,171,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/transaction/validation/validator/BlockValidatorTest.kt,Kotlin,1,X.test,21,15,152,152,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/transaction/validation/validator/ChangeValidatorTest.kt,Kotlin,1,X.test,12,6,88,88,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/transaction/validation/validator/PreviousValidatorTest.kt,Kotlin,1,X.test,10,4,84,84,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/transaction/validation/validator/ReceiveValidatorTest.kt,Kotlin,1,X.test,29,15,168,168,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/transaction/validation/validator/SendValidatorTest.kt,Kotlin,1,X.test,10,4,83,83,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/unchecked/UncheckedTransactionController.kt,Kotlin,1,X.test,3,0,30,30,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/unchecked/UncheckedTransactionStepDefinition.kt,Kotlin,1,X.test,34,1,192,192,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/vote/VoteCleanerTest.kt,Kotlin,1,X.test,19,15,165,165,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/vote/VoteQueueTest.kt,Kotlin,1,X.test,13,9,83,83,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/vote/VoteRebroadcasterTest.kt,Kotlin,1,X.test,4,3,57,57,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/vote/VoteServiceTest.kt,Kotlin,1,X.test,18,15,190,190,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/vote/keep/VoteKeepStepDefinition.kt,Kotlin,1,X.test,3,0,35,35,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/vote/keeping/VoteKeeperTest.kt,Kotlin,1,X.test,19,14,171,171,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/vote/prioritization/VotePrioritizerTest.kt,Kotlin,1,X.test,17,12,176,176,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/vote/weight/VoteWeighterTest.kt,Kotlin,1,X.test,27,10,212,212,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/node/vote/weight/WeightServiceTest.kt,Kotlin,1,X.test,15,9,84,84,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/protocol/AttoBootstrapTransactionPushTest.kt,Kotlin,1,X.test,5,0,15,15,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/protocol/AttoKeepAliveTest.kt,Kotlin,1,X.test,8,3,32,32,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/protocol/AttoMessageIngressTestSupport.kt,Kotlin,1,X.test,11,0,85,85,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/protocol/AttoMessageTest.kt,Kotlin,1,X.test,2,0,7,7,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/protocol/AttoTransactionPushTest.kt,Kotlin,1,X.test,5,0,15,15,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/protocol/AttoTransactionRequestTest.kt,Kotlin,1,X.test,5,0,15,15,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/protocol/AttoTransactionResponseTest.kt,Kotlin,1,X.test,5,0,15,15,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/protocol/AttoTransactionStreamRequestTest.kt,Kotlin,1,X.test,15,6,63,63,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/protocol/AttoTransactionStreamResponseTest.kt,Kotlin,1,X.test,9,3,59,59,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/protocol/AttoVotePushTest.kt,Kotlin,1,X.test,5,0,15,15,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/protocol/AttoVoteRequestTest.kt,Kotlin,1,X.test,5,0,16,16,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/protocol/AttoVoteResponseTest.kt,Kotlin,1,X.test,5,0,16,16,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/protocol/AttoVoteStreamCancelTest.kt,Kotlin,1,X.test,5,0,15,15,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/protocol/AttoVoteStreamRequestTest.kt,Kotlin,1,X.test,5,0,15,15,0,0,0,X.test,
+AT/src/test/kotlin/cash/atto/protocol/AttoVoteStreamResponseTest.kt,Kotlin,1,X.test,5,0,16,16,0,0,0,X.test,
+AT/src/test/resources/application-default.yaml,YAML,0,X.test,,,,,0,0,0,X.test,
+AT/src/test/resources/features/bootstrap.feature,.feature,0,X.test,,,,,0,0,0,X.test,
+AT/src/test/resources/features/peering.feature,.feature,0,X.test,,,,,0,0,0,X.test,
+AT/src/test/resources/features/transaction.feature,.feature,0,X.test,,,,,0,0,0,X.test,
+AT/src/test/resources/junit-platform.properties,.properties,0,X.test,,,,,0,0,0,X.test,
+ATC/.codex,Data or metadata,0,X.empty,,,,,0,0,0,X.empty,
+ATC/.editorconfig,Data or metadata,0,X.asset,,,,,0,0,0,X.asset,"Non-implementation artifact. See path, format and blob digest"
+ATC/.github/dependabot.yaml,YAML,0,X.ci,,,,,0,0,0,X.ci,
+ATC/.github/workflows/issue-clean-up.yaml,YAML,0,X.ci,,,,,0,0,0,X.ci,
+ATC/.github/workflows/pipeline.yaml,YAML,0,X.ci,,,,,0,0,0,X.ci,
+ATC/.github/workflows/pull-requests.yaml,YAML,0,X.ci,,,,,0,0,0,X.ci,
+ATC/.gitignore,Data or metadata,0,X.config,,,,,0,0,0,X.config,
+ATC/CODEOWNERS,Data or metadata,0,X.doc,,,,,0,0,0,X.doc,
+ATC/LICENSE,Data or metadata,0,X.doc,,,,,0,0,0,X.doc,
+ATC/PUBLICKEY,Data or metadata,0,X.asset,,,,,0,0,0,X.asset,"Non-implementation artifact. See path, format and blob digest"
+ATC/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+ATC/build.gradle.kts,Kotlin script,0,X.build,,,,,0,0,0,X.build,
+ATC/buildSrc/build.gradle.kts,Kotlin script,0,X.build,,,,,0,0,0,X.build,
+ATC/buildSrc/src/main/kotlin/AttoNpmPackageExternalization.kt,Kotlin,1,X.build,65,0,499,499,0,0,0,X.build,
+ATC/commons-core/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+ATC/commons-core/benchmarks/kotlin/cash/atto/commons/AttoAddressBenchmark.kt,Kotlin,1,X.bench,4,0,19,19,0,0,0,X.bench,
+ATC/commons-core/benchmarks/kotlin/cash/atto/commons/AttoHashBenchmark.kt,Kotlin,1,X.bench,3,0,13,13,0,0,0,X.bench,
+ATC/commons-core/benchmarks/kotlin/cash/atto/commons/AttoKeysBenchmark.kt,Kotlin,1,X.bench,4,0,19,19,0,0,0,X.bench,
+ATC/commons-core/benchmarks/kotlin/cash/atto/commons/AttoMnemonicsBenchmark.kt,Kotlin,1,X.bench,4,0,17,17,0,0,0,X.bench,
+ATC/commons-core/benchmarks/kotlin/cash/atto/commons/AttoSeedBenchmark.kt,Kotlin,1,X.bench,3,0,13,13,0,0,0,X.bench,
+ATC/commons-core/benchmarks/kotlin/cash/atto/commons/AttoSignatureBenchmark.kt,Kotlin,1,X.bench,4,0,21,21,0,0,0,X.bench,
+ATC/commons-core/benchmarks/kotlin/cash/atto/commons/AttoWorkBenchmark.kt,Kotlin,1,X.bench,3,0,28,28,0,0,0,X.bench,
+ATC/commons-core/build.gradle.kts,Kotlin script,0,X.build,,,,,0,0,0,X.build,
+ATC/commons-core/src/commonMain/kotlin/cash/atto/commons/AttoAccount.kt,Kotlin,1,X.api,10,0,163,163,0,0,0,X.api,"No required consumer after dropping client, backup and seed paths"
+ATC/commons-core/src/commonMain/kotlin/cash/atto/commons/AttoAccountEntry.kt,Kotlin,1,X.api,5,0,29,29,0,0,0,X.api,"No required consumer after dropping client, backup and seed paths"
+ATC/commons-core/src/commonMain/kotlin/cash/atto/commons/AttoJob.kt,Kotlin,1,X.dead,6,3,33,33,0,0,0,X.dead,"No required consumer after dropping client, backup and seed paths"
+ATC/commons-core/src/commonMain/kotlin/cash/atto/commons/AttoJson.kt,Kotlin,1,X.api,2,0,6,6,0,0,0,X.api,"No required consumer after dropping client, backup and seed paths"
+ATC/commons-core/src/commonMain/kotlin/cash/atto/commons/AttoKeyIndex.kt,Kotlin,1,X.wallet,12,0,56,56,0,0,0,X.wallet,"No required consumer after dropping client, backup and seed paths"
+ATC/commons-core/src/commonMain/kotlin/cash/atto/commons/AttoMnemonic.kt,Kotlin,1,X.wallet,27,0,121,121,0,0,0,X.wallet,"No required consumer after dropping client, backup and seed paths"
+ATC/commons-core/src/commonMain/kotlin/cash/atto/commons/AttoMnemonicDictionary.kt,Kotlin,1,X.wallet,2,0,2056,2056,0,0,0,X.wallet,"No required consumer after dropping client, backup and seed paths"
+ATC/commons-core/src/commonMain/kotlin/cash/atto/commons/AttoSeed.kt,Kotlin,1,X.wallet,15,0,57,57,0,0,0,X.wallet,"No required consumer after dropping client, backup and seed paths"
+ATC/commons-core/src/commonMain/kotlin/cash/atto/commons/AttoSocketAddress.kt,Kotlin,1,X.dead,5,0,19,19,0,0,0,X.dead,"No required consumer after dropping client, backup and seed paths"
+ATC/commons-core/src/commonMain/kotlin/cash/atto/commons/AttoVoterWeight.kt,Kotlin,1,X.api,2,0,8,8,0,0,0,X.api,"No required consumer after dropping client, backup and seed paths"
+ATC/commons-core/src/commonMain/kotlin/cash/atto/commons/utils/JsExportForJs.kt,Kotlin,1,X.build,2,0,9,9,0,0,0,X.build,"No required consumer after dropping client, backup and seed paths"
+ATC/commons-core/src/commonTest/kotlin/cash/atto/commons/AttoAccountEntryTest.kt,Kotlin,1,X.test,7,6,46,46,0,0,0,X.test,
+ATC/commons-core/src/commonTest/kotlin/cash/atto/commons/AttoAccountTest.kt,Kotlin,1,X.test,27,24,198,198,0,0,0,X.test,
+ATC/commons-core/src/commonTest/kotlin/cash/atto/commons/AttoAddressTest.kt,Kotlin,1,X.test,19,17,50,50,0,0,0,X.test,
+ATC/commons-core/src/commonTest/kotlin/cash/atto/commons/AttoAlgorithmTest.kt,Kotlin,1,X.test,5,3,15,15,0,0,0,X.test,
+ATC/commons-core/src/commonTest/kotlin/cash/atto/commons/AttoAmountTest.kt,Kotlin,1,X.test,25,17,91,91,0,0,0,X.test,
+ATC/commons-core/src/commonTest/kotlin/cash/atto/commons/AttoBlockTest.kt,Kotlin,1,X.test,20,15,225,225,0,0,0,X.test,
+ATC/commons-core/src/commonTest/kotlin/cash/atto/commons/AttoBufferExtensionsTest.kt,Kotlin,1,X.test,17,3,59,59,0,0,0,X.test,
+ATC/commons-core/src/commonTest/kotlin/cash/atto/commons/AttoHashTest.kt,Kotlin,1,X.test,12,11,41,41,0,0,0,X.test,
+ATC/commons-core/src/commonTest/kotlin/cash/atto/commons/AttoJobTest.kt,Kotlin,1,X.test,11,9,67,67,0,0,0,X.test,
+ATC/commons-core/src/commonTest/kotlin/cash/atto/commons/AttoJsonTest.kt,Kotlin,1,X.test,8,6,39,39,0,0,0,X.test,
+ATC/commons-core/src/commonTest/kotlin/cash/atto/commons/AttoKeyTest.kt,Kotlin,1,X.test,14,9,63,63,0,0,0,X.test,
+ATC/commons-core/src/commonTest/kotlin/cash/atto/commons/AttoMnemonicTest.kt,Kotlin,1,X.test,12,7,55,55,0,0,0,X.test,
+ATC/commons-core/src/commonTest/kotlin/cash/atto/commons/AttoReceivableTest.kt,Kotlin,1,X.test,7,6,44,44,0,0,0,X.test,
+ATC/commons-core/src/commonTest/kotlin/cash/atto/commons/AttoSeedTest.kt,Kotlin,1,X.test,6,5,27,27,0,0,0,X.test,
+ATC/commons-core/src/commonTest/kotlin/cash/atto/commons/AttoSignatureTest.kt,Kotlin,1,X.test,25,10,118,118,0,0,0,X.test,
+ATC/commons-core/src/commonTest/kotlin/cash/atto/commons/AttoTransactionTest.kt,Kotlin,1,X.test,27,16,184,184,0,0,0,X.test,
+ATC/commons-core/src/commonTest/kotlin/cash/atto/commons/AttoVoteTest.kt,Kotlin,1,X.test,9,0,53,53,0,0,0,X.test,
+ATC/commons-core/src/commonTest/kotlin/cash/atto/commons/AttoWorkTargetTest.kt,Kotlin,1,X.test,2,0,11,11,0,0,0,X.test,
+ATC/commons-core/src/commonTest/kotlin/cash/atto/commons/AttoWorkTest.kt,Kotlin,1,X.test,14,3,96,96,0,0,0,X.test,
+ATC/commons-core/src/commonTest/kotlin/cash/atto/commons/TestExtensions.kt,Kotlin,1,X.test,1,0,2,2,0,0,0,X.test,
+ATC/commons-core/src/commonTest/kotlin/cash/atto/commons/compatibility/LegacyExtensionCompatibilityTest.kt,Kotlin,1,X.test,4,3,34,34,0,0,0,X.test,
+ATC/commons-core/src/jsMain/kotlin/cash/atto/commons/AccountUpdate.js.kt,Kotlin,1,X.target,8,0,51,51,0,0,0,X.target,JVM production source sets only
+ATC/commons-core/src/jsMain/kotlin/cash/atto/commons/AttoHasher.js.kt,Kotlin,1,X.target,4,0,15,15,0,0,0,X.target,JVM production source sets only
+ATC/commons-core/src/jsMain/kotlin/cash/atto/commons/AttoMnemonic.js.kt,Kotlin,1,X.target,3,0,10,10,0,0,0,X.target,JVM production source sets only
+ATC/commons-core/src/jsMain/kotlin/cash/atto/commons/AttoPrivateKey.js.kt,Kotlin,1,X.target,4,0,28,28,0,0,0,X.target,JVM production source sets only
+ATC/commons-core/src/jsMain/kotlin/cash/atto/commons/AttoSeed.js.kt,Kotlin,1,X.target,8,0,39,39,0,0,0,X.target,JVM production source sets only
+ATC/commons-core/src/jsMain/kotlin/cash/atto/commons/AttoSignature.js.kt,Kotlin,1,X.target,3,0,26,26,0,0,0,X.target,JVM production source sets only
+ATC/commons-core/src/jsMain/kotlin/cash/atto/commons/AttoSigner.js.kt,Kotlin,1,X.target,6,0,42,42,0,0,0,X.target,JVM production source sets only
+ATC/commons-core/src/jsMain/kotlin/cash/atto/commons/AttoWorkTarget.js.kt,Kotlin,1,X.target,2,0,4,4,0,0,0,X.target,JVM production source sets only
+ATC/commons-core/src/jsMain/kotlin/cash/atto/commons/Extensions.kt,Kotlin,1,X.target,4,0,26,26,0,0,0,X.target,JVM production source sets only
+ATC/commons-core/src/jsMain/kotlin/cash/atto/commons/utils/BLAKE2b.kt,Kotlin,1,X.target,6,0,12,12,0,0,0,X.target,JVM production source sets only
+ATC/commons-core/src/jsMain/kotlin/cash/atto/commons/utils/JsExportForJs.js.kt,Kotlin,1,X.target,1,0,3,3,0,0,0,X.target,JVM production source sets only
+ATC/commons-core/src/jsMain/kotlin/cash/atto/commons/utils/SecureRandom.js.kt,Kotlin,1,X.target,4,0,10,10,0,0,0,X.target,JVM production source sets only
+ATC/commons-core/src/jsMain/kotlin/cash/atto/commons/utils/SubtleCrypto.kt,Kotlin,1,X.target,12,0,57,57,0,0,0,X.target,JVM production source sets only
+ATC/commons-core/src/jsTest/kotlin/cash/atto/commons/AccountUpdateTest.kt,Kotlin,1,X.test,8,0,60,60,0,0,0,X.test,
+ATC/commons-core/src/jvmMain/kotlin/cash/atto/commons/AttoJvmExtensions.kt,Kotlin,1,X.dead,6,0,21,21,0,0,0,X.dead,"No required consumer after dropping client, backup and seed paths"
+ATC/commons-core/src/jvmMain/kotlin/cash/atto/commons/AttoMnemonic.jvm.kt,Kotlin,1,X.wallet,8,0,19,19,0,0,0,X.wallet,"No required consumer after dropping client, backup and seed paths"
+ATC/commons-core/src/jvmMain/kotlin/cash/atto/commons/AttoPrivateKey.jvm.kt,Kotlin,1,X.wallet,7,0,18,18,0,0,0,X.wallet,"No required consumer after dropping client, backup and seed paths"
+ATC/commons-core/src/jvmMain/kotlin/cash/atto/commons/AttoPublicKey.jvm.kt,Kotlin,1,X.api,3,0,4,4,0,0,0,X.api,"No required consumer after dropping client, backup and seed paths"
+ATC/commons-core/src/jvmMain/kotlin/cash/atto/commons/AttoSeed.jvm.kt,Kotlin,1,X.wallet,5,0,17,17,0,0,0,X.wallet,"No required consumer after dropping client, backup and seed paths"
+ATC/commons-core/src/jvmMain/kotlin/cash/atto/commons/AttoTransaction.jvm.kt,Kotlin,1,X.api,4,0,6,6,0,0,0,X.api,"No required consumer after dropping client, backup and seed paths"
+ATC/commons-core/src/jvmMain/kotlin/cash/atto/commons/AttoVote.jvm.kt,Kotlin,1,X.api,3,0,5,5,0,0,0,X.api,"No required consumer after dropping client, backup and seed paths"
+ATC/commons-core/src/jvmMain/kotlin/cash/atto/commons/utils/JsExportForJs.jvm.kt,Kotlin,1,X.build,1,0,3,3,0,0,0,X.build,"No required consumer after dropping client, backup and seed paths"
+ATC/commons-core/src/jvmTest/kotlin/cash/atto/commons/AttoBlockingCryptoTest.kt,Kotlin,1,X.test,10,9,61,61,0,0,0,X.test,
+ATC/commons-core/src/wasmJsMain/kotlin/cash/atto/commons/AttoHasher.wasmJs.kt,Kotlin,1,X.target,6,0,16,16,0,0,0,X.target,JVM production source sets only
+ATC/commons-core/src/wasmJsMain/kotlin/cash/atto/commons/AttoMnemonic.wasmJs.kt,Kotlin,1,X.target,5,0,12,12,0,0,0,X.target,JVM production source sets only
+ATC/commons-core/src/wasmJsMain/kotlin/cash/atto/commons/AttoPrivateKey.wasmJs.kt,Kotlin,1,X.target,7,0,31,31,0,0,0,X.target,JVM production source sets only
+ATC/commons-core/src/wasmJsMain/kotlin/cash/atto/commons/AttoSeed.wasmJs.kt,Kotlin,1,X.target,10,0,38,38,0,0,0,X.target,JVM production source sets only
+ATC/commons-core/src/wasmJsMain/kotlin/cash/atto/commons/AttoSignature.wasmJs.kt,Kotlin,1,X.target,5,0,29,29,0,0,0,X.target,JVM production source sets only
+ATC/commons-core/src/wasmJsMain/kotlin/cash/atto/commons/AttoSigner.wasmJs.kt,Kotlin,1,X.target,8,0,45,45,0,0,0,X.target,JVM production source sets only
+ATC/commons-core/src/wasmJsMain/kotlin/cash/atto/commons/Extensions.kt,Kotlin,1,X.target,4,0,36,36,0,0,0,X.target,JVM production source sets only
+ATC/commons-core/src/wasmJsMain/kotlin/cash/atto/commons/utils/BLAKE2b.kt,Kotlin,1,X.target,6,0,12,12,0,0,0,X.target,JVM production source sets only
+ATC/commons-core/src/wasmJsMain/kotlin/cash/atto/commons/utils/JsExportForJs.wasmJs.kt,Kotlin,1,X.target,1,0,3,3,0,0,0,X.target,JVM production source sets only
+ATC/commons-core/src/wasmJsMain/kotlin/cash/atto/commons/utils/SecureRandom.wasmJs.kt,Kotlin,1,X.target,5,0,12,12,0,0,0,X.target,JVM production source sets only
+ATC/commons-core/src/wasmJsMain/kotlin/cash/atto/commons/utils/SubtleCrypto.kt,Kotlin,1,X.target,14,0,64,64,0,0,0,X.target,JVM production source sets only
+ATC/commons-js/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+ATC/commons-js/build.gradle.kts,Kotlin script,0,X.build,,,,,0,0,0,X.build,
+ATC/commons-js/src/commonMain/kotlin/cash/atto/commons/js/Placeholder.kt,Kotlin,1,X.other,1,1,3,3,0,0,0,X.other,Outside node build.gradle.kts:60-63 and retained JVM dependency closure
+ATC/commons-js/src/jsMain/resources/index.d.ts,TypeScript,0,X.tool,,,,,0,0,0,X.tool,
+ATC/commons-js/src/jsMain/resources/index.mjs,JavaScript,0,X.tool,,,,,0,0,0,X.tool,
+ATC/commons-node-remote/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+ATC/commons-node-remote/build.gradle.kts,Kotlin script,0,X.build,,,,,0,0,0,X.build,
+ATC/commons-node-remote/src/commonMain/kotlin/cash/atto/commons/node/AttoNodeClientAsyncBuilder.kt,Kotlin,1,X.other,4,0,13,13,0,0,0,X.other,Outside node build.gradle.kts:60-63 and retained JVM dependency closure
+ATC/commons-node-remote/src/commonMain/kotlin/cash/atto/commons/node/AttoNodeClientRemote.kt,Kotlin,1,X.other,29,0,160,160,0,0,0,X.other,Outside node build.gradle.kts:60-63 and retained JVM dependency closure
+ATC/commons-node-remote/src/jvmMain/kotlin/cash/atto/commons/node/AttoNodeClientAsyncBuilder.jvm.kt,Kotlin,1,X.other,7,0,25,25,0,0,0,X.other,Outside node build.gradle.kts:60-63 and retained JVM dependency closure
+ATC/commons-node-remote/src/webMain/kotlin/cash/atto/commons/node/AttoNodeClientAsyncBuilder.web.kt,Kotlin,1,X.other,5,0,14,14,0,0,0,X.other,Outside node build.gradle.kts:60-63 and retained JVM dependency closure
+ATC/commons-node/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+ATC/commons-node/build.gradle.kts,Kotlin script,0,X.build,,,,,0,0,0,X.build,
+ATC/commons-node/src/commonMain/kotlin/cash/atto/commons/node/AttoNodeClient.kt,Kotlin,1,X.api,1,0,4,4,0,0,0,X.api,Imports originate in REST controllers. Node-to-node messages live in AT/protocol
+ATC/commons-node/src/commonMain/kotlin/cash/atto/commons/node/AttoNodeClientAsync.kt,Kotlin,1,X.api,4,0,12,12,0,0,0,X.api,Imports originate in REST controllers. Node-to-node messages live in AT/protocol
+ATC/commons-node/src/commonMain/kotlin/cash/atto/commons/node/AttoNodeOperations.kt,Kotlin,1,X.api,29,0,108,108,0,0,0,X.api,Imports originate in REST controllers. Node-to-node messages live in AT/protocol
+ATC/commons-node/src/commonMain/kotlin/cash/atto/commons/node/NodeExtensions.kt,Kotlin,1,X.api,17,0,96,96,0,0,0,X.api,Imports originate in REST controllers. Node-to-node messages live in AT/protocol
+ATC/commons-node/src/commonMain/kotlin/cash/atto/commons/node/monitor/AttoAccountEntryMonitor.kt,Kotlin,1,X.api,3,0,19,19,0,0,0,X.api,Imports originate in REST controllers. Node-to-node messages live in AT/protocol
+ATC/commons-node/src/commonMain/kotlin/cash/atto/commons/node/monitor/AttoAccountEntryMonitorAsync.kt,Kotlin,1,X.api,3,0,12,12,0,0,0,X.api,Imports originate in REST controllers. Node-to-node messages live in AT/protocol
+ATC/commons-node/src/commonMain/kotlin/cash/atto/commons/node/monitor/AttoAccountEntryMonitorAsyncBuilder.kt,Kotlin,1,X.api,2,0,10,10,0,0,0,X.api,Imports originate in REST controllers. Node-to-node messages live in AT/protocol
+ATC/commons-node/src/commonMain/kotlin/cash/atto/commons/node/monitor/AttoAccountMonitor.kt,Kotlin,1,X.api,20,0,103,103,0,0,0,X.api,Imports originate in REST controllers. Node-to-node messages live in AT/protocol
+ATC/commons-node/src/commonMain/kotlin/cash/atto/commons/node/monitor/AttoAccountMonitorAsync.kt,Kotlin,1,X.api,4,0,12,12,0,0,0,X.api,Imports originate in REST controllers. Node-to-node messages live in AT/protocol
+ATC/commons-node/src/commonMain/kotlin/cash/atto/commons/node/monitor/AttoAccountMonitorAsyncBuilder.kt,Kotlin,1,X.api,2,0,9,9,0,0,0,X.api,Imports originate in REST controllers. Node-to-node messages live in AT/protocol
+ATC/commons-node/src/commonMain/kotlin/cash/atto/commons/node/monitor/AttoHeightMonitor.kt,Kotlin,1,X.api,12,0,86,86,0,0,0,X.api,Imports originate in REST controllers. Node-to-node messages live in AT/protocol
+ATC/commons-node/src/commonMain/kotlin/cash/atto/commons/node/monitor/AttoTransactionMonitor.kt,Kotlin,1,X.api,3,0,19,19,0,0,0,X.api,Imports originate in REST controllers. Node-to-node messages live in AT/protocol
+ATC/commons-node/src/commonMain/kotlin/cash/atto/commons/node/monitor/AttoTransactionMonitorAsync.kt,Kotlin,1,X.api,4,0,13,13,0,0,0,X.api,Imports originate in REST controllers. Node-to-node messages live in AT/protocol
+ATC/commons-node/src/commonMain/kotlin/cash/atto/commons/node/monitor/AttoTransactionMonitorAsyncBuilder.kt,Kotlin,1,X.api,2,0,10,10,0,0,0,X.api,Imports originate in REST controllers. Node-to-node messages live in AT/protocol
+ATC/commons-node/src/commonTest/kotlin/cash/atto/commons/node/StreamConsumptionTest.kt,Kotlin,1,X.test,16,15,79,79,0,0,0,X.test,
+ATC/commons-node/src/commonTest/kotlin/cash/atto/commons/node/monitor/AttoMonitorFilteringTest.kt,Kotlin,1,X.test,29,0,132,132,0,0,0,X.test,
+ATC/commons-node/src/jsMain/kotlin/cash/atto/commons/node/monitor/AttoAccountEntryMonitorAsyncBuilder.js.kt,Kotlin,1,X.target,4,0,23,23,0,0,0,X.target,JVM production source sets only
+ATC/commons-node/src/jsMain/kotlin/cash/atto/commons/node/monitor/AttoTransactionMonitorAsyncBuilder.js.kt,Kotlin,1,X.target,4,0,23,23,0,0,0,X.target,JVM production source sets only
+ATC/commons-node/src/jvmMain/java/cash/atto/commons/node/AttoNodeClientAsync.jvm.kt,Kotlin,1,X.api,24,0,176,176,0,0,0,X.api,Imports originate in REST controllers. Node-to-node messages live in AT/protocol
+ATC/commons-node/src/jvmMain/java/cash/atto/commons/node/monitor/AttoAccountEntryMonitorAsync.jvm.kt,Kotlin,1,X.api,4,0,34,34,0,0,0,X.api,Imports originate in REST controllers. Node-to-node messages live in AT/protocol
+ATC/commons-node/src/jvmMain/java/cash/atto/commons/node/monitor/AttoAccountEntryMonitorAsyncBuilder.jvm.kt,Kotlin,1,X.api,6,0,28,28,0,0,0,X.api,Imports originate in REST controllers. Node-to-node messages live in AT/protocol
+ATC/commons-node/src/jvmMain/java/cash/atto/commons/node/monitor/AttoAccountMonitorAsync.jvm.kt,Kotlin,1,X.api,9,0,49,49,0,0,0,X.api,Imports originate in REST controllers. Node-to-node messages live in AT/protocol
+ATC/commons-node/src/jvmMain/java/cash/atto/commons/node/monitor/AttoAccountMonitorAsyncBuilder.jvm.kt,Kotlin,1,X.api,4,0,18,18,0,0,0,X.api,Imports originate in REST controllers. Node-to-node messages live in AT/protocol
+ATC/commons-node/src/jvmMain/java/cash/atto/commons/node/monitor/AttoTransactionMonitorAsync.jvm.kt,Kotlin,1,X.api,5,0,38,38,0,0,0,X.api,Imports originate in REST controllers. Node-to-node messages live in AT/protocol
+ATC/commons-node/src/jvmMain/java/cash/atto/commons/node/monitor/AttoTransactionMonitorAsyncBuilder.jvm.kt,Kotlin,1,X.api,6,0,28,28,0,0,0,X.api,Imports originate in REST controllers. Node-to-node messages live in AT/protocol
+ATC/commons-node/src/wasmJsMain/kotlin/cash/atto/commons/node/monitor/AttoAccountEntryMonitorAsyncBuilder.wasmJs.kt,Kotlin,1,X.target,4,0,21,21,0,0,0,X.target,JVM production source sets only
+ATC/commons-node/src/wasmJsMain/kotlin/cash/atto/commons/node/monitor/AttoTransactionMonitorAsyncBuilder.wasmJs.kt,Kotlin,1,X.target,4,0,21,21,0,0,0,X.target,JVM production source sets only
+ATC/commons-node/src/webMain/kotlin/cash/atto/commons/node/AttoNodeClientAsync.web.kt,Kotlin,1,X.target,24,0,191,191,0,0,0,X.target,JVM production source sets only
+ATC/commons-node/src/webMain/kotlin/cash/atto/commons/node/monitor/AttoAccountEntryMonitorAsync.web.kt,Kotlin,1,X.target,5,0,35,35,0,0,0,X.target,JVM production source sets only
+ATC/commons-node/src/webMain/kotlin/cash/atto/commons/node/monitor/AttoAccountMonitorAsync.web.kt,Kotlin,1,X.target,9,0,51,51,0,0,0,X.target,JVM production source sets only
+ATC/commons-node/src/webMain/kotlin/cash/atto/commons/node/monitor/AttoAccountMonitorAsyncBuilder.web.kt,Kotlin,1,X.target,2,0,13,13,0,0,0,X.target,JVM production source sets only
+ATC/commons-node/src/webMain/kotlin/cash/atto/commons/node/monitor/AttoTransactionMonitorAsync.web.kt,Kotlin,1,X.target,5,0,35,35,0,0,0,X.target,JVM production source sets only
+ATC/commons-npm-bundle/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+ATC/commons-npm-bundle/build.gradle.kts,Kotlin script,0,X.build,,,,,0,0,0,X.build,
+ATC/commons-npm-bundle/src/jsMain/kotlin/cash/atto/commons/npm/NpmBundle.kt,Kotlin,1,X.other,1,0,2,2,0,0,0,X.other,Outside node build.gradle.kts:60-63 and retained JVM dependency closure
+ATC/commons-signer-remote/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+ATC/commons-signer-remote/build.gradle.kts,Kotlin script,0,X.build,,,,,0,0,0,X.build,
+ATC/commons-signer-remote/src/commonMain/kotlin/cash/atto/commons/node/HttpSignerRemote.kt,Kotlin,1,X.other,32,0,196,196,0,0,0,X.other,Outside node build.gradle.kts:60-63 and retained JVM dependency closure
+ATC/commons-signer-remote/src/commonTest/kotlin/cash/atto/commons/node/HttpSignerRemote.kt,Kotlin,1,X.test,23,9,166,166,0,0,0,X.test,
+ATC/commons-signer-remote/src/commonTest/kotlin/cash/atto/commons/node/MocktRemoteSigner.kt,Kotlin,1,X.test,10,0,108,108,0,0,0,X.test,
+ATC/commons-signer-remote/src/jvmTest/kotlin/cash/atto/commons/node/AttoWalletManagerTest.jvm.kt,Kotlin,1,X.test,2,0,7,7,0,0,0,X.test,
+ATC/commons-spring-boot-starter/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+ATC/commons-spring-boot-starter/build.gradle.kts,Kotlin script,0,X.build,,,,,0,0,0,X.build,
+ATC/commons-spring-boot-starter/src/main/kotlin/cash/atto/commons/spring/AttoAutoConfiguration.kt,Kotlin,1,X.api,2,0,27,27,0,0,0,X.api,"HTTP codecs, client flow helpers or API schema support"
+ATC/commons-spring-boot-starter/src/main/kotlin/cash/atto/commons/spring/Extensions.kt,Kotlin,1,X.api,8,6,55,55,0,0,0,X.api,"HTTP codecs, client flow helpers or API schema support"
+ATC/commons-spring-boot-starter/src/main/kotlin/cash/atto/commons/spring/conversion/AttoR2dbcCustomConversionsAutoConfiguration.kt,Kotlin,1,X.dead,2,0,17,17,0,0,0,X.dead,ConditionalOnMissingBean fallback. Node supplies its own R2dbcCustomConversions
+ATC/commons-spring-boot-starter/src/main/kotlin/cash/atto/commons/spring/schema/AttoSchemas.kt,Kotlin,1,X.api,4,0,126,126,0,0,0,X.api,"HTTP codecs, client flow helpers or API schema support"
+ATC/commons-spring-boot-starter/src/main/kotlin/cash/atto/commons/spring/schema/AttoSpringDocOpenApiAutoConfiguration.kt,Kotlin,1,X.api,30,0,315,315,0,0,0,X.api,"HTTP codecs, client flow helpers or API schema support"
+ATC/commons-spring-boot-starter/src/main/resources/META-INF/spring/org.springframework.boot.autoconfigure.AutoConfiguration.imports,.imports,0,X.config,,,,,0,0,0,X.config,
+ATC/commons-spring-boot-starter/src/test/kotlin/cash/atto/commons/spring/AttoSpringDocOpenApiAutoConfigurationTest.kt,Kotlin,1,X.test,5,0,39,39,0,0,0,X.test,
+ATC/commons-spring-boot-starter/src/test/kotlin/cash/atto/commons/spring/ExtensionsTest.kt,Kotlin,1,X.test,19,12,88,88,0,0,0,X.test,
+ATC/commons-test/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+ATC/commons-test/build.gradle.kts,Kotlin script,0,X.build,,,,,0,0,0,X.build,
+ATC/commons-test/src/commonMain/kotlin/cash/atto/commons/node/AttoMockWorker.kt,Kotlin,1,X.test,9,0,33,33,0,0,0,X.test,
+ATC/commons-test/src/commonMain/kotlin/cash/atto/commons/node/AttoNodeMock.kt,Kotlin,1,X.test,13,0,67,67,0,0,0,X.test,
+ATC/commons-test/src/commonMain/kotlin/cash/atto/commons/node/AttoNodeMockAsync.kt,Kotlin,1,X.test,4,0,15,15,0,0,0,X.test,
+ATC/commons-test/src/commonMain/kotlin/cash/atto/commons/node/AttoNodeMockAsyncBuilder.kt,Kotlin,1,X.test,10,0,18,18,0,0,0,X.test,
+ATC/commons-test/src/commonMain/kotlin/cash/atto/commons/node/AttoWorkerMockAsync.kt,Kotlin,1,X.test,4,0,14,14,0,0,0,X.test,
+ATC/commons-test/src/commonMain/kotlin/cash/atto/commons/node/AttoWorkerMockAsyncBuilder.kt,Kotlin,1,X.test,5,0,11,11,0,0,0,X.test,
+ATC/commons-test/src/jsMain/resources/index.d.ts,TypeScript,0,X.tool,,,,,0,0,0,X.tool,
+ATC/commons-test/src/jsMain/resources/index.mjs,JavaScript,0,X.tool,,,,,0,0,0,X.tool,
+ATC/commons-test/src/jvmMain/kotlin/cash/atto/commons/node/AttoNodeMock.jvm.kt,Kotlin,1,X.test,12,0,96,96,0,0,0,X.test,
+ATC/commons-test/src/jvmMain/kotlin/cash/atto/commons/node/AttoNodeMockAsync.jvm.kt,Kotlin,1,X.test,7,0,29,29,0,0,0,X.test,
+ATC/commons-test/src/jvmMain/kotlin/cash/atto/commons/node/AttoNodeMockAsyncBuilder.jvm.kt,Kotlin,1,X.test,13,0,54,54,0,0,0,X.test,
+ATC/commons-test/src/jvmMain/kotlin/cash/atto/commons/node/AttoWorkerMock.jvm.kt,Kotlin,1,X.test,8,0,61,61,0,0,0,X.test,
+ATC/commons-test/src/jvmMain/kotlin/cash/atto/commons/node/AttoWorkerMockAsync.jvm.kt,Kotlin,1,X.test,6,0,26,26,0,0,0,X.test,
+ATC/commons-test/src/jvmMain/kotlin/cash/atto/commons/node/AttoWorkerMockAsyncBuilder.jvm.kt,Kotlin,1,X.test,9,0,30,30,0,0,0,X.test,
+ATC/commons-test/src/jvmMain/kotlin/cash/atto/commons/node/TestcontainersRuntime.jvm.kt,Kotlin,1,X.test,3,0,19,19,0,0,0,X.test,
+ATC/commons-test/src/jvmTest/kotlin/cash/atto/commons/node/AttoMockJvmApiTest.kt,Kotlin,1,X.test,4,3,33,33,0,0,0,X.test,
+ATC/commons-test/src/jvmTest/kotlin/cash/atto/commons/node/TestcontainersRuntimeJvmTest.kt,Kotlin,1,X.test,4,3,30,30,0,0,0,X.test,
+ATC/commons-test/src/webMain/kotlin/cash/atto/commons/node/AttoNodeMock.web.kt,Kotlin,1,X.test,37,0,172,172,0,0,0,X.test,
+ATC/commons-test/src/webMain/kotlin/cash/atto/commons/node/AttoNodeMockAsync.web.kt,Kotlin,1,X.test,7,0,21,21,0,0,0,X.test,
+ATC/commons-test/src/webMain/kotlin/cash/atto/commons/node/AttoNodeMockAsyncBuilder.web.kt,Kotlin,1,X.test,13,0,49,49,0,0,0,X.test,
+ATC/commons-test/src/webMain/kotlin/cash/atto/commons/node/AttoWorkerMock.web.kt,Kotlin,1,X.test,20,0,85,85,0,0,0,X.test,
+ATC/commons-test/src/webMain/kotlin/cash/atto/commons/node/AttoWorkerMockAsync.web.kt,Kotlin,1,X.test,6,0,16,16,0,0,0,X.test,
+ATC/commons-test/src/webMain/kotlin/cash/atto/commons/node/AttoWorkerMockAsyncBuilder.web.kt,Kotlin,1,X.test,8,0,27,27,0,0,0,X.test,
+ATC/commons-test/src/webMain/kotlin/cash/atto/commons/node/TestcontainersRuntime.web.kt,Kotlin,1,X.test,21,0,151,151,0,0,0,X.test,
+ATC/commons-test/src/webTest/kotlin/cash/atto/commons/node/TestcontainersRuntimeTest.kt,Kotlin,1,X.test,19,18,116,116,0,0,0,X.test,
+ATC/commons-transport/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+ATC/commons-transport/build.gradle.kts,Kotlin script,0,X.build,,,,,0,0,0,X.build,
+ATC/commons-transport/src/commonMain/kotlin/cash/atto/commons/transport/AttoHttpTransport.kt,Kotlin,1,X.other,16,0,138,138,0,0,0,X.other,Outside node build.gradle.kts:60-63 and retained JVM dependency closure
+ATC/commons-transport/src/commonTest/kotlin/cash/atto/commons/transport/AttoHttpTransportTest.kt,Kotlin,1,X.test,12,0,74,74,0,0,0,X.test,
+ATC/commons-wallet/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+ATC/commons-wallet/build.gradle.kts,Kotlin script,0,X.build,,,,,0,0,0,X.build,
+ATC/commons-wallet/src/commonMain/kotlin/cash/atto/commons/wallet/AttoAccountEntryRepository.kt,Kotlin,1,X.other,13,0,54,54,0,0,0,X.other,Outside node build.gradle.kts:60-63 and retained JVM dependency closure
+ATC/commons-wallet/src/commonMain/kotlin/cash/atto/commons/wallet/AttoTransactionRepository.kt,Kotlin,1,X.other,13,0,54,54,0,0,0,X.other,Outside node build.gradle.kts:60-63 and retained JVM dependency closure
+ATC/commons-wallet/src/commonMain/kotlin/cash/atto/commons/wallet/AttoWallet.kt,Kotlin,1,X.other,78,55,414,414,0,0,0,X.other,Outside node build.gradle.kts:60-63 and retained JVM dependency closure
+ATC/commons-wallet/src/commonMain/kotlin/cash/atto/commons/wallet/AttoWalletAsync.kt,Kotlin,1,X.other,3,0,11,11,0,0,0,X.other,Outside node build.gradle.kts:60-63 and retained JVM dependency closure
+ATC/commons-wallet/src/commonMain/kotlin/cash/atto/commons/wallet/AttoWalletAsyncBuilder.kt,Kotlin,1,X.other,6,0,29,29,0,0,0,X.other,Outside node build.gradle.kts:60-63 and retained JVM dependency closure
+ATC/commons-wallet/src/commonMain/kotlin/cash/atto/commons/wallet/AttoWalletManager.kt,Kotlin,1,X.other,40,0,205,205,0,0,0,X.other,Outside node build.gradle.kts:60-63 and retained JVM dependency closure
+ATC/commons-wallet/src/commonMain/kotlin/cash/atto/commons/wallet/AttoWalletViewer.kt,Kotlin,1,X.other,19,0,150,150,0,0,0,X.other,Outside node build.gradle.kts:60-63 and retained JVM dependency closure
+ATC/commons-wallet/src/commonMain/kotlin/cash/atto/commons/wallet/AttoWorkCache.kt,Kotlin,1,X.other,9,0,18,18,0,0,0,X.other,Outside node build.gradle.kts:60-63 and retained JVM dependency closure
+ATC/commons-wallet/src/commonTest/kotlin/cash/atto/commons/wallet/AttoWalletTest.kt,Kotlin,1,X.test,15,1,103,103,0,0,0,X.test,
+ATC/commons-wallet/src/commonTest/kotlin/cash/atto/commons/wallet/AttoWalletValidationTest.kt,Kotlin,1,X.test,46,0,269,269,0,0,0,X.test,
+ATC/commons-wallet/src/jsMain/kotlin/cash/atto/commons/wallet/AttoWalletAsync.js.kt,Kotlin,1,X.other,17,0,69,69,0,0,0,X.other,Outside node build.gradle.kts:60-63 and retained JVM dependency closure
+ATC/commons-wallet/src/jsMain/kotlin/cash/atto/commons/wallet/AttoWalletAsyncBuilder.js.kt,Kotlin,1,X.other,9,0,68,68,0,0,0,X.other,Outside node build.gradle.kts:60-63 and retained JVM dependency closure
+ATC/commons-wallet/src/jvmMain/kotlin/cash/atto/commons/wallet/AttoWalletAsync.jvm.kt,Kotlin,1,X.other,17,0,71,71,0,0,0,X.other,Outside node build.gradle.kts:60-63 and retained JVM dependency closure
+ATC/commons-wallet/src/jvmMain/kotlin/cash/atto/commons/wallet/AttoWalletAsyncBuilder.jvm.kt,Kotlin,1,X.other,12,0,82,82,0,0,0,X.other,Outside node build.gradle.kts:60-63 and retained JVM dependency closure
+ATC/commons-wallet/src/wasmJsMain/kotlin/cash/atto/commons/wallet/AttoWalletAsync.wasmJs.kt,Kotlin,1,X.other,17,0,69,69,0,0,0,X.other,Outside node build.gradle.kts:60-63 and retained JVM dependency closure
+ATC/commons-wallet/src/wasmJsMain/kotlin/cash/atto/commons/wallet/AttoWalletAsyncBuilder.wasmJs.kt,Kotlin,1,X.other,9,0,62,62,0,0,0,X.other,Outside node build.gradle.kts:60-63 and retained JVM dependency closure
+ATC/commons-worker-opencl/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+ATC/commons-worker-opencl/build.gradle.kts,Kotlin script,0,X.build,,,,,0,0,0,X.build,
+ATC/commons-worker-opencl/src/commonMain/kotlin/cash/atto/commons/worker/AttoWorkerOpencl.kt,Kotlin,1,X.other,3,0,6,6,0,0,0,X.other,Outside node build.gradle.kts:60-63 and retained JVM dependency closure
+ATC/commons-worker-opencl/src/jvmBenchmark/kotlin/cash/atto/commons/AttoWorkerOpenClBenchmark.kt,Kotlin,1,X.bench,6,0,38,38,0,0,0,X.bench,
+ATC/commons-worker-opencl/src/jvmMain/kotlin/cash/atto/commons/worker/AttoWorkerOpenCL.jvm.kt,Kotlin,1,X.other,24,0,123,123,0,0,0,X.other,Outside node build.gradle.kts:60-63 and retained JVM dependency closure
+ATC/commons-worker-opencl/src/jvmMain/resources/kernels/work.cl,OpenCL,0,X.other,,,,,0,0,0,X.other,OpenCL worker outside the selected node role
+ATC/commons-worker-opencl/src/jvmTest/kotlin/cash/atto/commons/worker/AttoWorkerOpenclTest.kt,Kotlin,1,X.test,4,0,23,23,0,0,0,X.test,
+ATC/commons-worker-remote/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+ATC/commons-worker-remote/build.gradle.kts,Kotlin script,0,X.build,,,,,0,0,0,X.build,
+ATC/commons-worker-remote/src/commonMain/kotlin/cash/atto/commons/worker/AttoWorkerAsyncBuilder.kt,Kotlin,1,X.other,9,0,19,19,0,0,0,X.other,Outside node build.gradle.kts:60-63 and retained JVM dependency closure
+ATC/commons-worker-remote/src/commonMain/kotlin/cash/atto/commons/worker/AttoWorkerRemote.kt,Kotlin,1,X.other,8,0,40,40,0,0,0,X.other,Outside node build.gradle.kts:60-63 and retained JVM dependency closure
+ATC/commons-worker-remote/src/jvmMain/kotlin/cash/atto/commons/worker/AttoWorkerAsyncBuilder.jvm.kt,Kotlin,1,X.other,14,0,49,49,0,0,0,X.other,Outside node build.gradle.kts:60-63 and retained JVM dependency closure
+ATC/commons-worker-remote/src/webMain/kotlin/cash/atto/commons/worker/AttoWorkerAsyncBuilder.web.kt,Kotlin,1,X.other,10,0,34,34,0,0,0,X.other,Outside node build.gradle.kts:60-63 and retained JVM dependency closure
+ATC/commons-worker-web/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+ATC/commons-worker-web/build.gradle.kts,Kotlin script,0,X.build,,,,,0,0,0,X.build,
+ATC/commons-worker-web/src/commonMain/kotlin/cash/atto/commons/worker/AttoWorkerWeb.kt,Kotlin,1,X.other,12,0,31,31,0,0,0,X.other,Outside node build.gradle.kts:60-63 and retained JVM dependency closure
+ATC/commons-worker-web/src/webMain/kotlin/cash/atto/commons/worker/AttoWorkerWebGL.web.kt,Kotlin,1,X.other,95,0,609,609,0,0,0,X.other,Outside node build.gradle.kts:60-63 and retained JVM dependency closure
+ATC/commons-worker-web/src/webMain/kotlin/cash/atto/commons/worker/AttoWorkerWebGPU.web.kt,Kotlin,1,X.other,128,0,694,694,0,0,0,X.other,Outside node build.gradle.kts:60-63 and retained JVM dependency closure
+ATC/commons-worker-web/src/webTest/kotlin/cash/atto/commons/worker/AttoWorkerWebGLTest.kt,Kotlin,1,X.test,4,0,30,30,0,0,0,X.test,
+ATC/commons-worker-web/src/webTest/kotlin/cash/atto/commons/worker/AttoWorkerWebGPUTest.kt,Kotlin,1,X.test,4,0,30,30,0,0,0,X.test,
+ATC/commons-worker-web/src/webTest/kotlin/cash/atto/commons/worker/AttoWorkerWebTest.kt,Kotlin,1,X.test,4,0,30,30,0,0,0,X.test,
+ATC/commons-worker/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+ATC/commons-worker/build.gradle.kts,Kotlin script,0,X.build,,,,,0,0,0,X.build,
+ATC/commons-worker/src/commonMain/kotlin/cash/atto/commons/worker/AttoWorker.kt,Kotlin,1,X.seed,7,0,29,29,0,0,0,X.seed,"Only use in AT is createGenesis at TransactionConfiguration.kt:141, outside LIVE"
+ATC/commons-worker/src/commonMain/kotlin/cash/atto/commons/worker/AttoWorkerAsync.kt,Kotlin,1,X.seed,3,0,11,11,0,0,0,X.seed,"Only use in AT is createGenesis at TransactionConfiguration.kt:141, outside LIVE"
+ATC/commons-worker/src/commonMain/kotlin/cash/atto/commons/worker/AttoWorkerCache.kt,Kotlin,1,X.seed,24,0,106,106,0,0,0,X.seed,"Only use in AT is createGenesis at TransactionConfiguration.kt:141, outside LIVE"
+ATC/commons-worker/src/commonMain/kotlin/cash/atto/commons/worker/AttoWorkerCpu.kt,Kotlin,1,X.seed,12,0,113,113,0,0,0,X.seed,"Only use in AT is createGenesis at TransactionConfiguration.kt:141, outside LIVE"
+ATC/commons-worker/src/commonMain/kotlin/cash/atto/commons/worker/AttoWorkerEvaluation.kt,Kotlin,1,X.seed,29,3,161,161,0,0,0,X.seed,"Only use in AT is createGenesis at TransactionConfiguration.kt:141, outside LIVE"
+ATC/commons-worker/src/commonMain/kotlin/cash/atto/commons/worker/AttoWorkerOperations.kt,Kotlin,1,X.seed,5,0,33,33,0,0,0,X.seed,"Only use in AT is createGenesis at TransactionConfiguration.kt:141, outside LIVE"
+ATC/commons-worker/src/commonMain/kotlin/cash/atto/commons/worker/AttoWorkerRetry.kt,Kotlin,1,X.seed,8,0,46,46,0,0,0,X.seed,"Only use in AT is createGenesis at TransactionConfiguration.kt:141, outside LIVE"
+ATC/commons-worker/src/commonTest/kotlin/cash/atto/commons/worker/AttoWorkerCpuTest.kt,Kotlin,1,X.test,6,0,40,40,0,0,0,X.test,
+ATC/commons-worker/src/commonTest/kotlin/cash/atto/commons/worker/AttoWorkerEvaluationTest.kt,Kotlin,1,X.test,12,6,64,64,0,0,0,X.test,
+ATC/commons-worker/src/commonTest/kotlin/cash/atto/commons/worker/AttoWorkerOperationsTest.kt,Kotlin,1,X.test,6,0,34,34,0,0,0,X.test,
+ATC/commons-worker/src/jsMain/kotlin/cash/atto/commons/worker/AttoWorkerAsync.js.kt,Kotlin,1,X.target,5,0,30,30,0,0,0,X.target,JVM production source sets only
+ATC/commons-worker/src/jsMain/kotlin/cash/atto/commons/worker/AttoWorkerCpu.js.kt,Kotlin,1,X.target,1,0,2,2,0,0,0,X.target,JVM production source sets only
+ATC/commons-worker/src/jvmBenchmark/kotlin/cash/atto/commons/AttoWorkerCpuBenchmark.kt,Kotlin,1,X.bench,3,0,19,19,0,0,0,X.bench,
+ATC/commons-worker/src/jvmMain/kotlin/cash/atto/commons/worker/AttoWorkerAsync.jvm.kt,Kotlin,1,X.seed,6,0,31,31,0,0,0,X.seed,"Only use in AT is createGenesis at TransactionConfiguration.kt:141, outside LIVE"
+ATC/commons-worker/src/jvmMain/kotlin/cash/atto/commons/worker/AttoWorkerCpu.jvm.kt,Kotlin,1,X.seed,1,0,2,2,0,0,0,X.seed,"Only use in AT is createGenesis at TransactionConfiguration.kt:141, outside LIVE"
+ATC/commons-worker/src/wasmJsMain/kotlin/cash/atto/commons/worker/AttoWorkerAsync.wasmJs.kt,Kotlin,1,X.target,5,0,29,29,0,0,0,X.target,JVM production source sets only
+ATC/commons-worker/src/wasmJsMain/kotlin/cash/atto/commons/worker/AttoWorkerCpu.wasmJs.kt,Kotlin,1,X.target,1,0,2,2,0,0,0,X.target,JVM production source sets only
+ATC/examples/java-client/.mvn/wrapper/maven-wrapper.properties,.properties,0,X.example,,,,,0,0,0,X.example,
+ATC/examples/java-client/README.md,Markdown,0,X.example,,,,,0,0,0,X.example,
+ATC/examples/java-client/mvnw,Data or metadata,0,X.example,,,,,0,0,0,X.example,
+ATC/examples/java-client/mvnw.cmd,.cmd,0,X.example,,,,,0,0,0,X.example,
+ATC/examples/java-client/pom.xml,XML,0,X.example,,,,,0,0,0,X.example,
+ATC/examples/java-client/src/main/java/cash/atto/Main.java,Java,1,X.example,35,23,156,156,0,0,0,X.example,
+ATC/examples/js-client/README.md,Markdown,0,X.example,,,,,0,0,0,X.example,
+ATC/examples/js-client/main.mjs,JavaScript,0,X.example,,,,,0,0,0,X.example,
+ATC/examples/js-client/package.json,JSON,0,X.example,,,,,0,0,0,X.example,
+ATC/gradle.properties,.properties,0,X.config,,,,,0,0,0,X.config,
+ATC/gradle/libs.versions.toml,TOML,0,X.build,,,,,0,0,0,X.build,
+ATC/gradle/wrapper/gradle-wrapper.jar,.jar,0,X.build,,,,,0,0,0,X.build,
+ATC/gradle/wrapper/gradle-wrapper.properties,.properties,0,X.build,,,,,0,0,0,X.build,
+ATC/gradlew,Data or metadata,0,X.build,,,,,0,0,0,X.build,
+ATC/gradlew.bat,.bat,0,X.build,,,,,0,0,0,X.build,
+ATC/karma.config.d/puppeteer-chrome.js,JavaScript,0,X.tool,,,,,0,0,0,X.tool,
+ATC/kotlin-js-store/wasm/yarn.lock,.lock,0,X.config,,,,,0,0,0,X.config,
+ATC/kotlin-js-store/yarn.lock,.lock,0,X.config,,,,,0,0,0,X.config,
+ATC/release.config.cjs,JavaScript,0,X.tool,,,,,0,0,0,X.tool,
+ATC/settings.gradle.kts,Kotlin script,0,X.build,,,,,0,0,0,X.build,

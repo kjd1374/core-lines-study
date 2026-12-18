@@ -1,0 +1,82 @@
+{
+  "A1": {
+    "after": [
+      41760,
+      130883
+    ],
+    "before": [
+      42269,
+      132035
+    ],
+    "changed_rows": 59,
+    "first_jsonl_sha256": "add0bdd7989300a082d8e17222b5c03e612c1484ee6a703319bedff586d6617c",
+    "numerical_changes": 59,
+    "paths": 3024,
+    "reviewed_jsonl_sha256": "6dd845b69579e17bd12430f1a764a9f1e07f0998bfa6a1a2b7b0ae4050d2ac78",
+    "role_changes": 59
+  },
+  "A2": {
+    "after": [
+      77893,
+      126123
+    ],
+    "before": [
+      78794,
+      131218
+    ],
+    "changed_rows": 156,
+    "first_jsonl_sha256": "f6134218666889bafda7d31bddab4dae775df32cf7bb08e55960674fb743dae5",
+    "numerical_changes": 72,
+    "paths": 7607,
+    "reviewed_jsonl_sha256": "d12ee814ee744c89a525607767cce91298a1e1da859430e955cf4c4f97762b9b",
+    "role_changes": 147
+  },
+  "AT": {
+    "after": [
+      8987,
+      10221
+    ],
+    "before": [
+      9242,
+      10524
+    ],
+    "changed_rows": 61,
+    "first_jsonl_sha256": "f60882ef6935bf13405877e19e11e60691d630183a990d298d18d8ca418654f1",
+    "numerical_changes": 61,
+    "paths": 613,
+    "reviewed_jsonl_sha256": "fe86f15d511557ba965e5229b86f61061be8d7c3e3eaee6d80975de1fd7a2f7a",
+    "role_changes": 61
+  },
+  "C2": {
+    "after": [
+      26627,
+      44792
+    ],
+    "before": [
+      26832,
+      45102
+    ],
+    "changed_rows": 24,
+    "first_jsonl_sha256": "f0dd29a2f3062c976c9f78220f4a3f4a0a73f3c03a04cb89d29b983023111cc2",
+    "numerical_changes": 19,
+    "paths": 4817,
+    "reviewed_jsonl_sha256": "1bdf5e9219f7bb7937c6d239da326c1a3c2f42e30dc49647e65c25abbad5d23b",
+    "role_changes": 24
+  },
+  "D1": {
+    "after": [
+      37172,
+      73109
+    ],
+    "before": [
+      37420,
+      74228
+    ],
+    "changed_rows": 58,
+    "first_jsonl_sha256": "c2e2f76818846cf11744c6d2dc4186e5154219f63cf5d4e9c1ab80399e5d22f6",
+    "numerical_changes": 54,
+    "paths": 3101,
+    "reviewed_jsonl_sha256": "916246b2d198eb05fea14658d7dec003620a677b96118c21b9a15b618ff2fb8d",
+    "role_changes": 56
+  }
+}

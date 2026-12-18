@@ -1,0 +1,1567 @@
+source_path,format,lexed,file_role,blank,comment,code,excluded,definite,additional,upper,role_codes,notes
+A1/.cargo/config.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+A1/.cargo/release-version,Data or metadata,0,X.asset,,,,,0,0,0,X.asset,"Non-implementation artifact. See path, format and blob digest"
+A1/.ci/bench_bft_sync.sh,Shell,0,X.ci,,,,,0,0,0,X.ci,
+A1/.ci/bench_cdn_sync.sh,Shell,0,X.ci,,,,,0,0,0,X.ci,
+A1/.ci/bench_p2p_sync.sh,Shell,0,X.ci,,,,,0,0,0,X.ci,
+A1/.ci/bench_rest_api.sh,Shell,0,X.ci,,,,,0,0,0,X.ci,
+A1/.ci/generate_ledger.sh,Shell,0,X.ci,,,,,0,0,0,X.ci,
+A1/.ci/rest_api_helper.py,Python,1,X.ci,33,12,112,112,0,0,0,X.ci,
+A1/.ci/test_db_backup.sh,Shell,0,X.ci,,,,,0,0,0,X.ci,
+A1/.ci/test_deployment_freeze.sh,Shell,0,X.ci,,,,,0,0,0,X.ci,
+A1/.ci/test_dev_on_prod_restart.sh,Shell,0,X.ci,,,,,0,0,0,X.ci,
+A1/.ci/test_devnet.sh,Shell,0,X.ci,,,,,0,0,0,X.ci,
+A1/.ci/test_full_upgrade.sh,Shell,0,X.ci,,,,,0,0,0,X.ci,
+A1/.ci/test_partial_upgrade.sh,Shell,0,X.ci,,,,,0,0,0,X.ci,
+A1/.ci/test_reset_minority.sh,Shell,0,X.ci,,,,,0,0,0,X.ci,
+A1/.ci/test_restart_all.sh,Shell,0,X.ci,,,,,0,0,0,X.ci,
+A1/.ci/test_restart_majority.sh,Shell,0,X.ci,,,,,0,0,0,X.ci,
+A1/.ci/test_simple_node.sh,Shell,0,X.ci,,,,,0,0,0,X.ci,
+A1/.ci/test_upgrade_required.sh,Shell,0,X.ci,,,,,0,0,0,X.ci,
+A1/.ci/utils.sh,Shell,0,X.ci,,,,,0,0,0,X.ci,
+A1/.config/nextest.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+A1/.github/ISSUE_TEMPLATE.md,Markdown,0,X.ci,,,,,0,0,0,X.ci,
+A1/.github/ISSUE_TEMPLATE/bug.md,Markdown,0,X.ci,,,,,0,0,0,X.ci,
+A1/.github/ISSUE_TEMPLATE/config.yml,YAML,0,X.ci,,,,,0,0,0,X.ci,
+A1/.github/ISSUE_TEMPLATE/documentation.md,Markdown,0,X.ci,,,,,0,0,0,X.ci,
+A1/.github/ISSUE_TEMPLATE/feature.md,Markdown,0,X.ci,,,,,0,0,0,X.ci,
+A1/.github/ISSUE_TEMPLATE/proposal.md,Markdown,0,X.ci,,,,,0,0,0,X.ci,
+A1/.github/PULL_REQUEST_TEMPLATE.md,Markdown,0,X.ci,,,,,0,0,0,X.ci,
+A1/.github/actions/job-home/action.yml,YAML,0,X.ci,,,,,0,0,0,X.ci,
+A1/.github/actions/rust-cache-prune/action.yml,YAML,0,X.ci,,,,,0,0,0,X.ci,
+A1/.github/dependabot.yml,YAML,0,X.ci,,,,,0,0,0,X.ci,
+A1/.github/merge-fixup.sh,Shell,0,X.ci,,,,,0,0,0,X.ci,
+A1/.github/merge-fixup.test.sh,Shell,0,X.ci,,,,,0,0,0,X.ci,
+A1/.github/workflows/benchmarks.yml,YAML,0,X.ci,,,,,0,0,0,X.ci,
+A1/.github/workflows/bump-advisories.yml,YAML,0,X.ci,,,,,0,0,0,X.ci,
+A1/.github/workflows/bump-snarkvm.yml,YAML,0,X.ci,,,,,0,0,0,X.ci,
+A1/.github/workflows/ci.yml,YAML,0,X.ci,,,,,0,0,0,X.ci,
+A1/.github/workflows/gauntlet-report.yml,YAML,0,X.ci,,,,,0,0,0,X.ci,
+A1/.github/workflows/load-test.yml,YAML,0,X.ci,,,,,0,0,0,X.ci,
+A1/.github/workflows/merge-into-staging.yml,YAML,0,X.ci,,,,,0,0,0,X.ci,
+A1/.github/workflows/mirror-staging.yml,YAML,0,X.ci,,,,,0,0,0,X.ci,
+A1/.github/workflows/release-test.yml,YAML,0,X.ci,,,,,0,0,0,X.ci,
+A1/.github/workflows/release.yml,YAML,0,X.ci,,,,,0,0,0,X.ci,
+A1/.github/workflows/stress-test.yml,YAML,0,X.ci,,,,,0,0,0,X.ci,
+A1/.github/workflows/sync-test.yml,YAML,0,X.ci,,,,,0,0,0,X.ci,
+A1/.gitignore,Data or metadata,0,X.config,,,,,0,0,0,X.config,
+A1/.resources/license_header,Data or metadata,0,X.asset,,,,,0,0,0,X.asset,"Non-implementation artifact. See path, format and blob digest"
+A1/.resources/snarkOS-banner.png,.png,0,X.asset,,,,,0,0,0,X.asset,"Non-implementation artifact. See path, format and blob digest"
+A1/.rustfmt.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+A1/.rusty-hook.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+A1/AGENTS.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/BRANCHING_AND_RELEASING.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/CI.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/Cargo.lock,.lock,0,X.config,,,,,0,0,0,X.config,
+A1/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+A1/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/account/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+A1/account/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/account/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/build.rs,Rust,1,X.build,7,18,23,23,0,0,0,X.build,
+A1/build_ubuntu.sh,Shell,0,X.tool,,,,,0,0,0,X.tool,
+A1/cli/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+A1/cli/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/cli/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/cli/build.rs,Rust,1,X.build,5,15,21,21,0,0,0,X.build,
+A1/cli/src/commands/account.rs,Rust,1,X.tool,106,83,605,605,0,0,0,X.tool,Other command or developer helper | Line comments inside Rust attributes. Use the second scan on flagged lines
+A1/cli/src/commands/account/sign.rs,Rust,1,X.tool,15,24,43,43,0,0,0,X.tool,Other command or developer helper
+A1/cli/src/commands/clean.rs,Rust,1,X.tool,28,34,100,100,0,0,0,X.tool,Other command or developer helper
+A1/cli/src/commands/developer/decrypt.rs,Rust,1,X.tool,26,27,113,113,0,0,0,X.tool,Other command or developer helper
+A1/cli/src/commands/developer/deploy.rs,Rust,1,X.tool,43,62,254,254,0,0,0,X.tool,Other command or developer helper
+A1/cli/src/commands/developer/deployment_freeze.rs,Rust,1,X.tool,44,76,488,488,0,0,0,X.tool,Other command or developer helper
+A1/cli/src/commands/developer/execute.rs,Rust,1,X.tool,50,47,293,293,0,0,0,X.tool,Other command or developer helper
+A1/cli/src/commands/developer/mod.rs,Rust,1,X.tool,98,138,593,593,0,0,0,X.tool,Other command or developer helper
+A1/cli/src/commands/developer/scan.rs,Rust,1,X.tool,86,95,359,359,0,0,0,X.tool,Other command or developer helper | Line comments inside Rust attributes. Use the second scan on flagged lines
+A1/cli/src/commands/developer/transfer_private.rs,Rust,1,X.tool,23,42,143,143,0,0,0,X.tool,Other command or developer helper
+A1/cli/src/commands/update.rs,Rust,1,X.tool,7,16,41,41,0,0,0,X.tool,Other command or developer helper
+A1/cli/src/helpers/bech32m.rs,Rust,1,X.tool,8,38,27,27,0,0,0,X.tool,Other command or developer helper
+A1/cli/src/helpers/dev.rs,Rust,1,X.tool,13,20,25,25,0,0,0,X.tool,Other command or developer helper
+A1/cli/src/helpers/updater.rs,Rust,1,X.tool,22,16,95,95,0,0,0,X.tool,Other command or developer helper
+A1/cli/tests/e2e.rs,Rust,1,X.test,10,13,25,25,0,0,0,X.test,
+A1/clippy.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+A1/deny.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+A1/display/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+A1/display/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/display/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/display/src/lib.rs,Rust,1,X.api,27,32,127,127,0,0,0,X.api,
+A1/display/src/pages/logs.rs,Rust,1,X.api,15,12,48,48,0,0,0,X.api,
+A1/display/src/pages/mod.rs,Rust,1,X.api,6,11,5,5,0,0,0,X.api,
+A1/display/src/pages/overview.rs,Rust,1,X.api,22,13,93,93,0,0,0,X.api,
+A1/display/src/tabs.rs,Rust,1,X.api,7,11,19,19,0,0,0,X.api,
+A1/ledger-distribution/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+A1/ledger-distribution/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/ledger-distribution/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/ledger-distribution/src/blocks_bucket.rs,Rust,1,X.other,57,59,246,246,0,0,0,X.other,Separate distribution service. Node CDN consumption is counted
+A1/ledger-distribution/src/bucket.rs,Rust,1,X.other,24,35,105,105,0,0,0,X.other,Separate distribution service. Node CDN consumption is counted
+A1/ledger-distribution/src/ledger.rs,Rust,1,X.other,14,30,58,58,0,0,0,X.other,Separate distribution service. Node CDN consumption is counted
+A1/ledger-distribution/src/lib.rs,Rust,1,X.other,10,11,13,13,0,0,0,X.other,Separate distribution service. Node CDN consumption is counted
+A1/ledger-distribution/src/main.rs,Rust,1,X.other,25,30,102,102,0,0,0,X.other,Separate distribution service. Node CDN consumption is counted
+A1/ledger-distribution/src/rest.rs,Rust,1,X.other,15,19,56,56,0,0,0,X.other,Separate distribution service. Node CDN consumption is counted
+A1/ledger-distribution/src/sync.rs,Rust,1,X.other,32,54,201,201,0,0,0,X.other,Separate distribution service. Node CDN consumption is counted
+A1/ledger-distribution/tests/common/mod.rs,Rust,1,X.test,30,45,219,219,0,0,0,X.test,
+A1/ledger-distribution/tests/recovery.rs,Rust,1,X.test,49,59,309,309,0,0,0,X.test,
+A1/ledger-distribution/tests/round_trip.rs,Rust,1,X.test,21,22,69,69,0,0,0,X.test,
+A1/node/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+A1/node/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/node/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/node/bft/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+A1/node/bft/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/node/bft/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/node/bft/events/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+A1/node/bft/events/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/node/bft/events/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/node/bft/events/benches/serialization.rs,Rust,1,X.bench,24,44,94,94,0,0,0,X.bench,
+A1/node/bft/events/src/committee_prop_tests.rs,Rust,1,X.test,27,14,116,116,0,0,0,X.test,Test suite or test support module
+A1/node/bft/examples/README.md,Markdown,0,X.example,,,,,0,0,0,X.example,
+A1/node/bft/examples/assets/index.html,HTML,0,X.example,,,,,0,0,0,X.example,
+A1/node/bft/examples/monitor.rs,Rust,1,X.example,9,15,19,19,0,0,0,X.example,
+A1/node/bft/examples/simple_node.rs,Rust,1,X.example,69,139,439,439,0,0,0,X.example,
+A1/node/bft/examples/start-nodes.sh,Shell,0,X.example,,,,,0,0,0,X.example,
+A1/node/bft/ledger-service/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+A1/node/bft/ledger-service/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/node/bft/ledger-service/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/node/bft/ledger-service/src/mock.rs,Rust,1,X.test,59,82,327,327,0,0,0,X.test,Test helper feature or test-only module
+A1/node/bft/ledger-service/src/prover.rs,Rust,1,X.other,38,44,135,135,0,0,0,X.other,Alternative non-validator role
+A1/node/bft/ledger-service/src/translucent.rs,Rust,1,X.test,42,44,147,147,0,0,0,X.test,Test helper feature or test-only module
+A1/node/bft/src/helpers/storage/shuttle_tests.rs,Rust,1,X.test,40,45,235,235,0,0,0,X.test,Test suite or test support module
+A1/node/bft/src/test_helpers.rs,Rust,1,X.test,12,20,54,54,0,0,0,X.test,Test suite or test support module
+A1/node/bft/storage-service/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+A1/node/bft/storage-service/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/node/bft/storage-service/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/node/bft/storage-service/src/memory.rs,Rust,1,X.test,25,70,144,144,0,0,0,X.test,Test storage module per sibling lib.rs
+A1/node/bft/storage-service/src/tests.rs,Rust,1,X.test,93,95,361,361,0,0,0,X.test,Test suite or test support module
+A1/node/bft/tests/bft_e2e.rs,Rust,1,X.test,47,46,197,197,0,0,0,X.test,
+A1/node/bft/tests/common/mod.rs,Rust,1,X.test,6,11,5,5,0,0,0,X.test,
+A1/node/bft/tests/common/primary.rs,Rust,1,X.test,45,71,324,324,0,0,0,X.test,
+A1/node/bft/tests/common/test_peer.rs,Rust,1,X.test,26,22,106,106,0,0,0,X.test,
+A1/node/bft/tests/common/utils.rs,Rust,1,X.test,25,49,160,160,0,0,0,X.test,
+A1/node/bft/tests/components/mod.rs,Rust,1,X.test,5,11,3,3,0,0,0,X.test,
+A1/node/bft/tests/components/pending.rs,Rust,1,X.test,6,15,11,11,0,0,0,X.test,
+A1/node/bft/tests/components/worker.rs,Rust,1,X.test,35,56,111,111,0,0,0,X.test,
+A1/node/bft/tests/gateway_e2e.rs,Rust,1,X.test,25,24,65,65,0,0,0,X.test,
+A1/node/bft/tests/gateway_noise.rs,Rust,1,X.test,148,134,791,791,0,0,0,X.test,
+A1/node/bft/tests/narwhal_e2e.rs,Rust,1,X.test,31,34,108,108,0,0,0,X.test,
+A1/node/cdn/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+A1/node/cdn/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/node/cdn/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/node/cdn/build.rs,Rust,1,X.build,5,15,21,21,0,0,0,X.build,
+A1/node/consensus/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+A1/node/consensus/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/node/consensus/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/node/metrics/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+A1/node/metrics/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/node/metrics/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/node/metrics/build.rs,Rust,1,X.build,5,15,22,22,0,0,0,X.build,
+A1/node/metrics/docker-compose.yml,YAML,0,X.config,,,,,0,0,0,X.config,
+A1/node/metrics/prometheus.yml,YAML,0,X.config,,,,,0,0,0,X.config,
+A1/node/metrics/provisioning/dashboards/dashboards.yml,YAML,0,X.config,,,,,0,0,0,X.config,
+A1/node/metrics/provisioning/dashboards/snarkos.json,JSON,0,X.config,,,,,0,0,0,X.config,
+A1/node/metrics/provisioning/datasources/datasource.yml,YAML,0,X.config,,,,,0,0,0,X.config,
+A1/node/metrics/src/lib.rs,Rust,1,X.monitor,56,65,381,381,0,0,0,X.monitor,
+A1/node/metrics/src/names.rs,Rust,1,X.monitor,15,74,153,153,0,0,0,X.monitor,
+A1/node/network/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+A1/node/network/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/node/network/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/node/network/build.rs,Rust,1,X.build,4,11,3,3,0,0,0,X.build,
+A1/node/rest/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+A1/node/rest/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/node/rest/MIGRATING_TO_V2.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/node/rest/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/node/rest/benches/handlers.rs,Rust,1,X.bench,60,103,293,293,0,0,0,X.bench,
+A1/node/rest/build.rs,Rust,1,X.build,5,15,22,22,0,0,0,X.build,
+A1/node/rest/src/helpers/auth.rs,Rust,1,X.api,23,23,87,87,0,0,0,X.api,
+A1/node/rest/src/helpers/error.rs,Rust,1,X.api,37,61,239,239,0,0,0,X.api,
+A1/node/rest/src/helpers/mod.rs,Rust,1,X.api,6,11,6,6,0,0,0,X.api,
+A1/node/rest/src/helpers/path.rs,Rust,1,X.api,14,14,77,77,0,0,0,X.api,
+A1/node/rest/src/history_compat.rs,Rust,1,X.api,64,219,561,561,0,0,0,X.api,
+A1/node/rest/src/lib.rs,Rust,1,X.api,305,288,1854,1854,0,0,0,X.api,
+A1/node/rest/src/routes.rs,Rust,1,X.api,254,614,1780,1780,0,0,0,X.api,
+A1/node/rest/src/version.rs,Rust,1,X.api,11,19,30,30,0,0,0,X.api,
+A1/node/router/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+A1/node/router/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/node/router/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/node/router/messages/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+A1/node/router/messages/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/node/router/messages/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/node/router/messages/src/samples.rs,Rust,1,X.test,10,16,29,29,0,0,0,X.test,Test helper feature or test-only module
+A1/node/router/src/test_helpers.rs,Rust,1,X.test,52,52,261,261,0,0,0,X.test,Test suite or test support module
+A1/node/router/tests/banning.rs,Rust,1,X.test,16,25,56,56,0,0,0,X.test,
+A1/node/router/tests/cleanups.rs,Rust,1,X.test,23,28,57,57,0,0,0,X.test,
+A1/node/router/tests/common/mod.rs,Rust,1,X.test,6,16,12,12,0,0,0,X.test,
+A1/node/router/tests/connect.rs,Rust,1,X.test,53,54,177,177,0,0,0,X.test,
+A1/node/router/tests/disconnect.rs,Rust,1,X.test,27,30,78,78,0,0,0,X.test,
+A1/node/router/tests/heartbeat.rs,Rust,1,X.test,42,26,119,119,0,0,0,X.test,
+A1/node/router/tests/message_behind_handshake.rs,Rust,1,X.test,32,41,134,134,0,0,0,X.test,
+A1/node/router/tests/status_version.rs,Rust,1,X.test,9,13,32,32,0,0,0,X.test,
+A1/node/src/bootstrap_client/codec.rs,Rust,1,X.other,24,23,93,93,0,0,0,X.other,Alternative non-validator role
+A1/node/src/bootstrap_client/handshake.rs,Rust,1,X.other,55,74,342,342,0,0,0,X.other,Alternative non-validator role
+A1/node/src/bootstrap_client/mod.rs,Rust,1,X.other,29,42,158,158,0,0,0,X.other,Alternative non-validator role
+A1/node/src/bootstrap_client/network.rs,Rust,1,X.other,30,31,153,153,0,0,0,X.other,Alternative non-validator role
+A1/node/src/client/mod.rs,Rust,1,X.other,58,157,544,544,0,0,0,X.other,Alternative non-validator role
+A1/node/src/client/router.rs,Rust,1,X.other,51,63,308,308,0,0,0,X.other,Alternative non-validator role
+A1/node/src/prover/mod.rs,Rust,1,X.other,37,62,218,218,0,0,0,X.other,Alternative non-validator role
+A1/node/src/prover/router.rs,Rust,1,X.other,43,57,246,246,0,0,0,X.other,Alternative non-validator role
+A1/node/sync/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+A1/node/sync/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/node/sync/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/node/sync/communication-service/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+A1/node/sync/communication-service/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/node/sync/communication-service/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/node/sync/locators/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+A1/node/sync/locators/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/node/sync/locators/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/node/sync/locators/block-locators.png,.png,0,X.asset,,,,,0,0,0,X.asset,"Non-implementation artifact. See path, format and blob digest"
+A1/node/tcp/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+A1/node/tcp/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/node/tcp/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/node/tests/banning.rs,Rust,1,X.test,10,16,27,27,0,0,0,X.test,
+A1/node/tests/block_status.rs,Rust,1,X.test,29,34,125,125,0,0,0,X.test,
+A1/node/tests/bootstrap_handshake.rs,Rust,1,X.test,32,31,126,126,0,0,0,X.test,
+A1/node/tests/common/mod.rs,Rust,1,X.test,12,17,36,36,0,0,0,X.test,
+A1/node/tests/common/node.rs,Rust,1,X.test,11,13,84,84,0,0,0,X.test,
+A1/node/tests/common/test_peer.rs,Rust,1,X.test,49,36,206,206,0,0,0,X.test,
+A1/node/tests/disconnect.rs,Rust,1,X.test,35,44,135,135,0,0,0,X.test,
+A1/node/tests/handshake.rs,Rust,1,X.test,51,74,203,203,0,0,0,X.test,
+A1/node/tests/peering.rs,Rust,1,X.test,16,19,50,50,0,0,0,X.test,
+A1/node/tests/pruned_serving.rs,Rust,1,X.test,22,29,122,122,0,0,0,X.test,
+A1/rust-toolchain.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+A1/scripts/backup.sh,Shell,0,X.tool,,,,,0,0,0,X.tool,
+A1/scripts/chaotic-network-runner.sh,Shell,0,X.tool,,,,,0,0,0,X.tool,
+A1/scripts/check_sources.py,Python,1,X.tool,17,1,55,55,0,0,0,X.tool,Repository maintenance script
+A1/scripts/checkout-latest-release.sh,Shell,0,X.tool,,,,,0,0,0,X.tool,
+A1/scripts/delay-network.sh,Shell,0,X.tool,,,,,0,0,0,X.tool,
+A1/scripts/devnet.sh,Shell,0,X.tool,,,,,0,0,0,X.tool,
+A1/scripts/lint.sh,Shell,0,X.tool,,,,,0,0,0,X.tool,
+A1/scripts/run-core-client.sh,Shell,0,X.tool,,,,,0,0,0,X.tool,
+A1/scripts/run-outer-client.sh,Shell,0,X.tool,,,,,0,0,0,X.tool,
+A1/scripts/run-prover.sh,Shell,0,X.tool,,,,,0,0,0,X.tool,
+A1/scripts/run-validator.sh,Shell,0,X.tool,,,,,0,0,0,X.tool,
+A1/utilities/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+A1/utilities/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/utilities/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+A1/utilities/src/locks/counted.rs,Rust,1,X.target,28,24,83,83,0,0,0,X.target,Non-default locktick instrumentation
+A1/utilities/src/shuttle_test.rs,Rust,1,X.test,33,85,192,192,0,0,0,X.test,Test suite or test support module
+A1/utilities/src/test_fixture.rs,Rust,1,X.test,36,49,163,163,0,0,0,X.test,Test suite or test support module
+A1/utilities/src/time/virtual_clock.rs,Rust,1,X.test,46,72,240,240,0,0,0,X.test,Test helper feature or test-only module
+AV/.cargo/config.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/.cargo/release-version,Data or metadata,0,X.asset,,,,,0,0,0,X.asset,"Non-implementation artifact. See path, format and blob digest"
+AV/.claude/.gitignore,Data or metadata,0,X.ci,,,,,0,0,0,X.ci,
+AV/.claude/CLAUDE.md,Markdown,0,X.ci,,,,,0,0,0,X.ci,
+AV/.claude/skills/README.md,Markdown,0,X.ci,,,,,0,0,0,X.ci,
+AV/.claude/skills/snarkvm-fix/SKILL.md,Markdown,0,X.ci,,,,,0,0,0,X.ci,
+AV/.claude/skills/snarkvm-github/SKILL.md,Markdown,0,X.ci,,,,,0,0,0,X.ci,
+AV/.claude/skills/snarkvm-github/scripts/fetch-issue.sh,Shell,0,X.ci,,,,,0,0,0,X.ci,
+AV/.claude/skills/snarkvm-github/scripts/fetch-pr.sh,Shell,0,X.ci,,,,,0,0,0,X.ci,
+AV/.claude/skills/snarkvm-github/scripts/refresh-threads.sh,Shell,0,X.ci,,,,,0,0,0,X.ci,
+AV/.claude/skills/snarkvm-github/templates/handoff.md,Markdown,0,X.ci,,,,,0,0,0,X.ci,
+AV/.claude/skills/snarkvm-github/templates/state-issue.md,Markdown,0,X.ci,,,,,0,0,0,X.ci,
+AV/.claude/skills/snarkvm-github/templates/state-pr.md,Markdown,0,X.ci,,,,,0,0,0,X.ci,
+AV/.claude/skills/snarkvm-review/SKILL.md,Markdown,0,X.ci,,,,,0,0,0,X.ci,
+AV/.codecov.yml,YAML,0,X.config,,,,,0,0,0,X.config,
+AV/.config/nextest.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/.gitattributes,Data or metadata,0,X.config,,,,,0,0,0,X.config,
+AV/.github/ISSUE_TEMPLATE.md,Markdown,0,X.ci,,,,,0,0,0,X.ci,
+AV/.github/ISSUE_TEMPLATE/bug.md,Markdown,0,X.ci,,,,,0,0,0,X.ci,
+AV/.github/ISSUE_TEMPLATE/config.yml,YAML,0,X.ci,,,,,0,0,0,X.ci,
+AV/.github/ISSUE_TEMPLATE/documentation.md,Markdown,0,X.ci,,,,,0,0,0,X.ci,
+AV/.github/ISSUE_TEMPLATE/feature.md,Markdown,0,X.ci,,,,,0,0,0,X.ci,
+AV/.github/ISSUE_TEMPLATE/proposal.md,Markdown,0,X.ci,,,,,0,0,0,X.ci,
+AV/.github/PULL_REQUEST_TEMPLATE.md,Markdown,0,X.ci,,,,,0,0,0,X.ci,
+AV/.github/actions/rust-cache-prune/action.yml,YAML,0,X.ci,,,,,0,0,0,X.ci,
+AV/.github/copilot-instructions.md,Markdown,0,X.ci,,,,,0,0,0,X.ci,
+AV/.github/dependabot.yml,YAML,0,X.ci,,,,,0,0,0,X.ci,
+AV/.github/workflows/benchmarks.yml,YAML,0,X.ci,,,,,0,0,0,X.ci,
+AV/.github/workflows/bump-advisories.yml,YAML,0,X.ci,,,,,0,0,0,X.ci,
+AV/.github/workflows/ci.yml,YAML,0,X.ci,,,,,0,0,0,X.ci,
+AV/.github/workflows/gpu-test.yml,YAML,0,X.ci,,,,,0,0,0,X.ci,
+AV/.github/workflows/merge-into-staging.yml,YAML,0,X.ci,,,,,0,0,0,X.ci,
+AV/.github/workflows/mirror-staging.yml,YAML,0,X.ci,,,,,0,0,0,X.ci,
+AV/.github/workflows/sync-snarkvm-documentation.yml,YAML,0,X.ci,,,,,0,0,0,X.ci,
+AV/.github/workflows/sync-snarkvm-to-welcome-documentation.yml,YAML,0,X.ci,,,,,0,0,0,X.ci,
+AV/.github/workflows/synthesizer-integration.yml,YAML,0,X.ci,,,,,0,0,0,X.ci,
+AV/.gitignore,Data or metadata,0,X.config,,,,,0,0,0,X.config,
+AV/.resources/license_header,Data or metadata,0,X.asset,,,,,0,0,0,X.asset,"Non-implementation artifact. See path, format and blob digest"
+AV/.resources/snarkVM-banner.png,.png,0,X.asset,,,,,0,0,0,X.asset,"Non-implementation artifact. See path, format and blob digest"
+AV/.rustfmt.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/AGENTS.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/BRANCHING_AND_RELEASING.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/CI.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/CONTRIBUTING.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/Cargo.lock,.lock,0,X.config,,,,,0,0,0,X.config,
+AV/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/SECURITY.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/algorithms/.rustfmt.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/algorithms/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/algorithms/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/algorithms/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/algorithms/benches/crypto_hash/poseidon.rs,Rust,1,X.bench,12,11,36,36,0,0,0,X.bench,
+AV/algorithms/benches/fft/fft.rs,Rust,1,X.bench,24,23,73,73,0,0,0,X.bench,
+AV/algorithms/benches/msm/variable_base.rs,Rust,1,X.bench,21,26,155,155,0,0,0,X.bench,
+AV/algorithms/benches/snark/varuna.rs,Rust,1,X.bench,67,12,351,351,0,0,0,X.bench,
+AV/algorithms/benches/snark/varuna_verifier.rs,Rust,1,X.bench,30,29,127,127,0,0,0,X.bench,
+AV/algorithms/cuda/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/algorithms/cuda/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/algorithms/cuda/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/algorithms/cuda/build.rs,Rust,1,X.build,17,52,145,145,0,0,0,X.build,
+AV/algorithms/cuda/cuda/batchinv.cu,CUDA,1,X.target,38,97,304,304,0,0,0,X.target,"Alternate network, accelerator, browser or non-persistent target"
+AV/algorithms/cuda/cuda/div.cu,CUDA,1,X.target,21,38,67,67,0,0,0,X.target,"Alternate network, accelerator, browser or non-persistent target"
+AV/algorithms/cuda/cuda/polynomial.cuh,CUDA,1,X.target,32,52,149,149,0,0,0,X.target,"Alternate network, accelerator, browser or non-persistent target"
+AV/algorithms/cuda/cuda/snarkvm.cu,CUDA,1,X.target,119,339,1166,1166,0,0,0,X.target,"Alternate network, accelerator, browser or non-persistent target"
+AV/algorithms/cuda/cuda/snarkvm_api.cu,CUDA,1,X.target,38,70,321,321,0,0,0,X.target,"Alternate network, accelerator, browser or non-persistent target"
+AV/algorithms/cuda/src/device_poly.rs,Rust,1,X.target,73,95,563,563,0,0,0,X.target,"Alternate network, accelerator, browser or non-persistent target"
+AV/algorithms/cuda/src/lib.c,C,1,X.target,3,11,0,0,0,0,0,X.target,"Alternate network, accelerator, browser or non-persistent target"
+AV/algorithms/cuda/src/lib.rs,Rust,1,X.target,93,186,790,790,0,0,0,X.target,"Alternate network, accelerator, browser or non-persistent target"
+AV/algorithms/cuda/src/resident.rs,Rust,1,X.target,37,106,204,204,0,0,0,X.target,"Alternate network, accelerator, browser or non-persistent target"
+AV/algorithms/cuda/src/resident_evals.rs,Rust,1,X.target,29,69,203,203,0,0,0,X.target,"Alternate network, accelerator, browser or non-persistent target"
+AV/algorithms/examples/msm.rs,Rust,1,X.example,20,18,65,65,0,0,0,X.example,
+AV/algorithms/src/crypto_hash/resources/blake2-kat.json,JSON,0,X.config,,,,,0,0,0,X.config,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 0 and Squeeze 0.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 0 and Squeeze 1.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 0 and Squeeze 2.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 0 and Squeeze 3.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 0 and Squeeze 4.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 0 and Squeeze 5.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 0 and Squeeze 6.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 0 and Squeeze 7.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 0 and Squeeze 8.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 0 and Squeeze 9.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 1 and Squeeze 0.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 1 and Squeeze 1.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 1 and Squeeze 2.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 1 and Squeeze 3.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 1 and Squeeze 4.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 1 and Squeeze 5.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 1 and Squeeze 6.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 1 and Squeeze 7.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 1 and Squeeze 8.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 1 and Squeeze 9.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 2 and Squeeze 0.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 2 and Squeeze 1.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 2 and Squeeze 2.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 2 and Squeeze 3.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 2 and Squeeze 4.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 2 and Squeeze 5.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 2 and Squeeze 6.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 2 and Squeeze 7.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 2 and Squeeze 8.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 2 and Squeeze 9.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 3 and Squeeze 0.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 3 and Squeeze 1.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 3 and Squeeze 2.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 3 and Squeeze 3.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 3 and Squeeze 4.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 3 and Squeeze 5.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 3 and Squeeze 6.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 3 and Squeeze 7.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 3 and Squeeze 8.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 3 and Squeeze 9.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 4 and Squeeze 0.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 4 and Squeeze 1.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 4 and Squeeze 2.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 4 and Squeeze 3.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 4 and Squeeze 4.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 4 and Squeeze 5.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 4 and Squeeze 6.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 4 and Squeeze 7.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 4 and Squeeze 8.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 4 and Squeeze 9.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 5 and Squeeze 0.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 5 and Squeeze 1.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 5 and Squeeze 2.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 5 and Squeeze 3.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 5 and Squeeze 4.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 5 and Squeeze 5.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 5 and Squeeze 6.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 5 and Squeeze 7.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 5 and Squeeze 8.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 5 and Squeeze 9.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 6 and Squeeze 0.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 6 and Squeeze 1.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 6 and Squeeze 2.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 6 and Squeeze 3.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 6 and Squeeze 4.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 6 and Squeeze 5.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 6 and Squeeze 6.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 6 and Squeeze 7.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 6 and Squeeze 8.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 6 and Squeeze 9.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 7 and Squeeze 0.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 7 and Squeeze 1.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 7 and Squeeze 2.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 7 and Squeeze 3.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 7 and Squeeze 4.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 7 and Squeeze 5.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 7 and Squeeze 6.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 7 and Squeeze 7.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 7 and Squeeze 8.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 7 and Squeeze 9.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 8 and Squeeze 0.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 8 and Squeeze 1.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 8 and Squeeze 2.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 8 and Squeeze 3.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 8 and Squeeze 4.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 8 and Squeeze 5.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 8 and Squeeze 6.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 8 and Squeeze 7.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 8 and Squeeze 8.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 8 and Squeeze 9.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 9 and Squeeze 0.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 9 and Squeeze 1.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 9 and Squeeze 2.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 9 and Squeeze 3.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 9 and Squeeze 4.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 9 and Squeeze 5.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 9 and Squeeze 6.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 9 and Squeeze 7.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 9 and Squeeze 8.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Absorb 9 and Squeeze 9.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Ark for rate 2 and optimize_for_weights false.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Ark for rate 2 and optimize_for_weights true.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Ark for rate 3 and optimize_for_weights false.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Ark for rate 3 and optimize_for_weights true.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Ark for rate 4 and optimize_for_weights false.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Ark for rate 4 and optimize_for_weights true.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Ark for rate 5 and optimize_for_weights false.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Ark for rate 5 and optimize_for_weights true.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Ark for rate 6 and optimize_for_weights false.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Ark for rate 6 and optimize_for_weights true.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Ark for rate 7 and optimize_for_weights false.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Ark for rate 7 and optimize_for_weights true.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Ark for rate 8 and optimize_for_weights false.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Ark for rate 8 and optimize_for_weights true.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Fq rate 2 absorb and squeeze.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Fq rate 2 chain.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_Fq rate 4 absorb and squeeze.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_MDS for rate 2 and optimize_for_weights false.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_MDS for rate 2 and optimize_for_weights true.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_MDS for rate 3 and optimize_for_weights false.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_MDS for rate 3 and optimize_for_weights true.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_MDS for rate 4 and optimize_for_weights false.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_MDS for rate 4 and optimize_for_weights true.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_MDS for rate 5 and optimize_for_weights false.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_MDS for rate 5 and optimize_for_weights true.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_MDS for rate 6 and optimize_for_weights false.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_MDS for rate 6 and optimize_for_weights true.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_MDS for rate 7 and optimize_for_weights false.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_MDS for rate 7 and optimize_for_weights true.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_MDS for rate 8 and optimize_for_weights false.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_MDS for rate 8 and optimize_for_weights true.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_first sample.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/resources/poseidon/snarkvm_algorithms_crypto_hash_tests_second sample.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/crypto_hash/tests.rs,Rust,1,X.test,12,13,101,101,0,0,0,X.test,Test suite or test support module
+AV/algorithms/src/fft/tests.rs,Rust,1,X.test,50,33,260,260,0,0,0,X.test,Test suite or test support module
+AV/algorithms/src/msm/tests.rs,Rust,1,X.test,16,11,40,40,0,0,0,X.test,Test suite or test support module
+AV/algorithms/src/polycommit/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/algorithms/src/polycommit/test_templates.rs,Rust,1,X.test,76,22,643,643,0,0,0,X.test,Test suite or test support module
+AV/algorithms/src/r1cs/optional_vec.rs,Rust,1,X.test,15,25,59,59,0,0,0,X.test,Parent module gates this helper to tests
+AV/algorithms/src/r1cs/test_constraint_system.rs,Rust,1,X.test,80,30,397,397,0,0,0,X.test,Test suite or test support module
+AV/algorithms/src/snark/varuna/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/algorithms/src/snark/varuna/ahp/prover/constraint_system.rs,Rust,1,X.other,21,17,90,90,0,0,0,X.other,Prover-side round implementation
+AV/algorithms/src/snark/varuna/ahp/prover/message.rs,Rust,1,X.other,12,20,59,59,0,0,0,X.other,Prover-side round implementation
+AV/algorithms/src/snark/varuna/ahp/prover/mod.rs,Rust,1,X.other,9,11,10,10,0,0,0,X.other,Prover-side round implementation
+AV/algorithms/src/snark/varuna/ahp/prover/oracles.rs,Rust,1,X.other,31,39,107,107,0,0,0,X.other,Prover-side round implementation
+AV/algorithms/src/snark/varuna/ahp/prover/round_functions/fifth.rs,Rust,1,X.other,14,16,71,71,0,0,0,X.other,Prover-side round implementation
+AV/algorithms/src/snark/varuna/ahp/prover/round_functions/first.rs,Rust,1,X.other,21,26,140,140,0,0,0,X.other,Prover-side round implementation
+AV/algorithms/src/snark/varuna/ahp/prover/round_functions/fourth.rs,Rust,1,X.other,88,133,857,857,0,0,0,X.other,Prover-side round implementation
+AV/algorithms/src/snark/varuna/ahp/prover/round_functions/mod.rs,Rust,1,X.other,31,13,172,172,0,0,0,X.other,Prover-side round implementation
+AV/algorithms/src/snark/varuna/ahp/prover/round_functions/prepare_third.rs,Rust,1,X.other,20,28,156,156,0,0,0,X.other,Prover-side round implementation
+AV/algorithms/src/snark/varuna/ahp/prover/round_functions/second.rs,Rust,1,X.other,28,17,119,119,0,0,0,X.other,Prover-side round implementation
+AV/algorithms/src/snark/varuna/ahp/prover/round_functions/third.rs,Rust,1,X.other,49,63,416,416,0,0,0,X.other,Prover-side round implementation
+AV/algorithms/src/snark/varuna/ahp/prover/state.rs,Rust,1,X.other,34,52,145,145,0,0,0,X.other,Prover-side round implementation
+AV/algorithms/src/snark/varuna/data_structures/test_circuit.rs,Rust,1,X.test,22,18,100,100,0,0,0,X.test,Test suite or test support module
+AV/algorithms/src/snark/varuna/resources/circuit_0/challenges.input,.input,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/snark/varuna/resources/circuit_0/domain/C.txt,Text,0,X.asset,,,,,0,0,0,X.asset,"Non-implementation artifact. See path, format and blob digest"
+AV/algorithms/src/snark/varuna/resources/circuit_0/domain/K.txt,Text,0,X.asset,,,,,0,0,0,X.asset,"Non-implementation artifact. See path, format and blob digest"
+AV/algorithms/src/snark/varuna/resources/circuit_0/domain/R.txt,Text,0,X.asset,,,,,0,0,0,X.asset,"Non-implementation artifact. See path, format and blob digest"
+AV/algorithms/src/snark/varuna/resources/circuit_0/instance.input,.input,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/snark/varuna/resources/circuit_0/polynomials/g_1.txt,Text,0,X.asset,,,,,0,0,0,X.asset,"Non-implementation artifact. See path, format and blob digest"
+AV/algorithms/src/snark/varuna/resources/circuit_0/polynomials/g_a.txt,Text,0,X.asset,,,,,0,0,0,X.asset,"Non-implementation artifact. See path, format and blob digest"
+AV/algorithms/src/snark/varuna/resources/circuit_0/polynomials/g_b.txt,Text,0,X.asset,,,,,0,0,0,X.asset,"Non-implementation artifact. See path, format and blob digest"
+AV/algorithms/src/snark/varuna/resources/circuit_0/polynomials/g_c.txt,Text,0,X.asset,,,,,0,0,0,X.asset,"Non-implementation artifact. See path, format and blob digest"
+AV/algorithms/src/snark/varuna/resources/circuit_0/polynomials/h_0.txt,Text,0,X.asset,,,,,0,0,0,X.asset,"Non-implementation artifact. See path, format and blob digest"
+AV/algorithms/src/snark/varuna/resources/circuit_0/polynomials/h_1.txt,Text,0,X.asset,,,,,0,0,0,X.asset,"Non-implementation artifact. See path, format and blob digest"
+AV/algorithms/src/snark/varuna/resources/circuit_0/polynomials/h_2.txt,Text,0,X.asset,,,,,0,0,0,X.asset,"Non-implementation artifact. See path, format and blob digest"
+AV/algorithms/src/snark/varuna/resources/circuit_0/polynomials/w_lde.txt,Text,0,X.asset,,,,,0,0,0,X.asset,"Non-implementation artifact. See path, format and blob digest"
+AV/algorithms/src/snark/varuna/resources/circuit_0/polynomials/z_lde.txt,Text,0,X.asset,,,,,0,0,0,X.asset,"Non-implementation artifact. See path, format and blob digest"
+AV/algorithms/src/snark/varuna/resources/circuit_0/witness.input,.input,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/algorithms/src/snark/varuna/tests.rs,Rust,1,X.test,230,155,1400,1400,0,0,0,X.test,Test suite or test support module
+AV/algorithms/tests/device_poly.rs,Rust,1,X.test,15,25,98,98,0,0,0,X.test,
+AV/algorithms/tests/resident.rs,Rust,1,X.test,19,28,108,108,0,0,0,X.test,
+AV/circuit/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/circuit/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/circuit/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/circuit/account/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/circuit/account/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/circuit/account/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/circuit/account/src/signature/helpers/mod.rs,Rust,1,mixed,5,11,4,4,0,0,0,P.shared X.dedup,Identical counted source in AV/circuit/account/src/compute_key/helpers/mod.rs
+AV/circuit/account/tests/snapshots/compute_key_is_equal.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/account/tests/snapshots/compute_key_is_not_equal.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/account/tests/snapshots/compute_key_ternary.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/account/tests/snapshots/from_private_key.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/account/tests/snapshots/main.rs,Rust,1,X.test,30,35,172,172,0,0,0,X.test,
+AV/circuit/account/tests/snapshots/signature_is_equal.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/account/tests/snapshots/signature_is_not_equal.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/account/tests/snapshots/signature_ternary.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/account/tests/snapshots/to_address.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/account/tests/snapshots/verify.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/algorithms/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/circuit/algorithms/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/circuit/algorithms/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/circuit/algorithms/tests/snapshots/main.rs,Rust,1,X.test,24,41,168,168,0,0,0,X.test,
+AV/circuit/algorithms/tests/snapshots/pedersen128_commit.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/algorithms/tests/snapshots/pedersen128_commit_uncompressed.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/algorithms/tests/snapshots/pedersen128_hash.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/algorithms/tests/snapshots/pedersen128_hash_uncompressed.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/algorithms/tests/snapshots/pedersen64_commit.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/algorithms/tests/snapshots/pedersen64_commit_uncompressed.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/algorithms/tests/snapshots/pedersen64_hash.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/algorithms/tests/snapshots/pedersen64_hash_uncompressed.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/collections/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/circuit/collections/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/circuit/collections/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/circuit/environment/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/circuit/environment/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/circuit/environment/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/circuit/environment/benches/linear_combination.rs,Rust,1,X.bench,18,11,64,64,0,0,0,X.bench,
+AV/circuit/environment/src/helpers/snapshot.rs,Rust,1,X.test,52,105,554,554,0,0,0,X.test,Parent module gates this helper to tests
+AV/circuit/environment/src/testnet_circuit.rs,Rust,1,X.target,65,67,288,288,0,0,0,X.target,"Alternate network, accelerator, browser or non-persistent target"
+AV/circuit/environment/witness/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/circuit/environment/witness/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/circuit/environment/witness/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/circuit/network/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/circuit/network/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/circuit/network/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/circuit/network/src/testnet_v0.rs,Rust,1,X.target,115,116,421,421,0,0,0,X.target,"Alternate network, accelerator, browser or non-persistent target"
+AV/circuit/program/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/circuit/program/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/circuit/program/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/circuit/types/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/circuit/types/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/circuit/types/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/circuit/types/address/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/circuit/types/address/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/circuit/types/address/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/circuit/types/address/tests/snapshots/is_equal.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/address/tests/snapshots/is_greater_than.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/address/tests/snapshots/is_greater_than_or_equal.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/address/tests/snapshots/is_less_than.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/address/tests/snapshots/is_less_than_or_equal.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/address/tests/snapshots/is_not_equal.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/address/tests/snapshots/main.rs,Rust,1,X.test,11,18,42,42,0,0,0,X.test,
+AV/circuit/types/address/tests/snapshots/ternary.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/boolean/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/circuit/types/boolean/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/circuit/types/boolean/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/circuit/types/boolean/benches/and.rs,Rust,1,X.bench,12,11,27,27,0,0,0,X.bench,
+AV/circuit/types/boolean/tests/snapshots/and.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/boolean/tests/snapshots/is_equal.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/boolean/tests/snapshots/is_not_equal.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/boolean/tests/snapshots/main.rs,Rust,1,X.test,12,18,43,43,0,0,0,X.test,
+AV/circuit/types/boolean/tests/snapshots/nand.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/boolean/tests/snapshots/nor.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/boolean/tests/snapshots/not.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/boolean/tests/snapshots/or.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/boolean/tests/snapshots/ternary.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/boolean/tests/snapshots/xor.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/field/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/circuit/types/field/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/circuit/types/field/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/circuit/types/field/tests/snapshots/add.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/field/tests/snapshots/div.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/field/tests/snapshots/div_unchecked.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/field/tests/snapshots/double.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/field/tests/snapshots/even_square_root.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/field/tests/snapshots/from_bits_be.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/field/tests/snapshots/from_bits_le.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/field/tests/snapshots/from_boolean.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/field/tests/snapshots/inverse.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/field/tests/snapshots/is_equal.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/field/tests/snapshots/is_greater_than.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/field/tests/snapshots/is_greater_than_or_equal.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/field/tests/snapshots/is_less_than.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/field/tests/snapshots/is_less_than_or_equal.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/field/tests/snapshots/is_not_equal.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/field/tests/snapshots/is_one.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/field/tests/snapshots/is_zero.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/field/tests/snapshots/main.rs,Rust,1,X.test,36,58,263,263,0,0,0,X.test,
+AV/circuit/types/field/tests/snapshots/mul.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/field/tests/snapshots/neg.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/field/tests/snapshots/one.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/field/tests/snapshots/pow.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/field/tests/snapshots/square.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/field/tests/snapshots/square_root.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/field/tests/snapshots/sub.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/field/tests/snapshots/ternary.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/field/tests/snapshots/to_bits_be.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/field/tests/snapshots/to_bits_le.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/field/tests/snapshots/to_lower_bits_be.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/field/tests/snapshots/to_lower_bits_le.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/field/tests/snapshots/to_upper_bits_be.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/field/tests/snapshots/to_upper_bits_be_greatest.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/field/tests/snapshots/to_upper_bits_le.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/field/tests/snapshots/zero.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/group/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/circuit/types/group/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/circuit/types/group/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/circuit/types/group/tests/snapshots/add.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/group/tests/snapshots/double.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/group/tests/snapshots/from_bits_be.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/group/tests/snapshots/from_bits_le.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/group/tests/snapshots/from_x_coordinate.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/group/tests/snapshots/from_x_coordinate_flagged.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/group/tests/snapshots/from_xy_coordinates.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/group/tests/snapshots/from_xy_coordinates_unchecked.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/group/tests/snapshots/generator.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/group/tests/snapshots/is_equal.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/group/tests/snapshots/is_in_group.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/group/tests/snapshots/is_not_equal.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/group/tests/snapshots/is_zero.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/group/tests/snapshots/main.rs,Rust,1,X.test,36,56,263,263,0,0,0,X.test,
+AV/circuit/types/group/tests/snapshots/mul.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/group/tests/snapshots/mul_bits.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/group/tests/snapshots/mul_by_cofactor.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/group/tests/snapshots/neg.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/group/tests/snapshots/sub.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/group/tests/snapshots/ternary.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/group/tests/snapshots/to_bits_be.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/group/tests/snapshots/to_bits_le.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/group/tests/snapshots/to_field.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/group/tests/snapshots/to_x_coordinate.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/group/tests/snapshots/to_y_coordinate.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/group/tests/snapshots/zero.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/integers/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/circuit/types/integers/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/circuit/types/integers/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/circuit/types/integers/tests/snapshots/abs_checked.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/integers/tests/snapshots/abs_wrapped.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/integers/tests/snapshots/add_checked.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/integers/tests/snapshots/add_wrapped.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/integers/tests/snapshots/and.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/integers/tests/snapshots/div_checked.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/integers/tests/snapshots/div_wrapped.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/integers/tests/snapshots/is_equal.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/integers/tests/snapshots/is_greater_than.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/integers/tests/snapshots/is_greater_than_or_equal.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/integers/tests/snapshots/is_less_than.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/integers/tests/snapshots/is_less_than_or_equal.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/integers/tests/snapshots/is_not_equal.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/integers/tests/snapshots/main.rs,Rust,1,X.test,33,48,265,265,0,0,0,X.test,
+AV/circuit/types/integers/tests/snapshots/modulo.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/integers/tests/snapshots/mul_checked.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/integers/tests/snapshots/mul_wrapped.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/integers/tests/snapshots/neg.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/integers/tests/snapshots/not.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/integers/tests/snapshots/or.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/integers/tests/snapshots/pow_checked.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/integers/tests/snapshots/pow_wrapped.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/integers/tests/snapshots/rem_checked.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/integers/tests/snapshots/rem_wrapped.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/integers/tests/snapshots/shl_checked.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/integers/tests/snapshots/shl_wrapped.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/integers/tests/snapshots/shr_checked.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/integers/tests/snapshots/shr_wrapped.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/integers/tests/snapshots/sub_checked.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/integers/tests/snapshots/sub_wrapped.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/integers/tests/snapshots/ternary.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/integers/tests/snapshots/xor.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/scalar/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/circuit/types/scalar/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/circuit/types/scalar/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/circuit/types/scalar/tests/snapshots/add.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/scalar/tests/snapshots/from_bits_be.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/scalar/tests/snapshots/from_bits_le.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/scalar/tests/snapshots/from_field.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/scalar/tests/snapshots/from_field_lossy.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/scalar/tests/snapshots/is_equal.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/scalar/tests/snapshots/is_greater_than.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/scalar/tests/snapshots/is_greater_than_or_equal.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/scalar/tests/snapshots/is_less_than.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/scalar/tests/snapshots/is_less_than_or_equal.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/scalar/tests/snapshots/is_not_equal.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/scalar/tests/snapshots/is_one.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/scalar/tests/snapshots/is_zero.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/scalar/tests/snapshots/main.rs,Rust,1,X.test,22,37,144,144,0,0,0,X.test,
+AV/circuit/types/scalar/tests/snapshots/one.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/scalar/tests/snapshots/ternary.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/scalar/tests/snapshots/to_bits_be.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/scalar/tests/snapshots/to_bits_le.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/scalar/tests/snapshots/zero.snap,.snap,0,X.test,,,,,0,0,0,X.test,
+AV/circuit/types/string/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/circuit/types/string/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/circuit/types/string/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/circuit/types/string/src/helpers/mod.rs,Rust,1,mixed,5,11,4,4,0,0,0,P.shared X.dedup,Identical counted source in AV/circuit/account/src/compute_key/helpers/mod.rs
+AV/clippy.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/console/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/console/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/console/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/console/account/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/console/account/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/console/account/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/console/account/benches/account.rs,Rust,1,X.bench,17,11,38,38,0,0,0,X.bench,
+AV/console/algorithms/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/console/algorithms/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/console/algorithms/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/console/algorithms/benches/bhp.rs,Rust,1,X.bench,23,12,60,60,0,0,0,X.bench,
+AV/console/algorithms/benches/ecdsa.rs,Rust,1,X.bench,24,20,64,64,0,0,0,X.bench,
+AV/console/algorithms/benches/elligator2.rs,Rust,1,X.bench,10,11,21,21,0,0,0,X.bench,
+AV/console/algorithms/benches/keccak.rs,Rust,1,X.bench,14,11,30,30,0,0,0,X.bench,
+AV/console/algorithms/benches/poseidon.rs,Rust,1,X.bench,17,11,49,49,0,0,0,X.bench,
+AV/console/algorithms/examples/bhp_expectations.rs,Rust,1,X.example,10,19,55,55,0,0,0,X.example,
+AV/console/algorithms/src/bhp/hasher/tests.rs,Rust,1,X.test,22,21,283,283,0,0,0,X.test,Test suite or test support module
+AV/console/algorithms/src/blake2xs/resources/blake2-kat.json,JSON,0,X.config,,,,,0,0,0,X.config,
+AV/console/algorithms/src/ecdsa/tests.rs,Rust,1,X.test,19,21,49,49,0,0,0,X.test,Test suite or test support module
+AV/console/algorithms/src/poseidon/resources/test_grain_lfsr/first_sample.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_grain_lfsr/second_sample.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_hash/rate_2_test_0.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_hash/rate_2_test_1.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_hash/rate_2_test_2.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_hash/rate_2_test_3.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_hash/rate_2_test_4.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_hash/rate_4_test_0.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_hash/rate_4_test_1.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_hash/rate_4_test_2.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_hash/rate_4_test_3.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_hash/rate_4_test_4.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_hash/rate_4_test_5.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_hash/rate_4_test_6.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_hash/rate_4_test_7.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_hash/rate_8_test_0.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_hash/rate_8_test_1.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_hash/rate_8_test_10.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_hash/rate_8_test_2.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_hash/rate_8_test_3.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_hash/rate_8_test_4.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_hash/rate_8_test_5.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_hash/rate_8_test_6.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_hash/rate_8_test_7.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_hash/rate_8_test_8.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_hash/rate_8_test_9.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_parameters/rate_2_ark.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_parameters/rate_2_mds.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_parameters/rate_3_ark.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_parameters/rate_3_mds.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_parameters/rate_4_ark.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_parameters/rate_4_mds.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_parameters/rate_5_ark.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_parameters/rate_5_mds.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_parameters/rate_6_ark.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_parameters/rate_6_mds.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_parameters/rate_7_ark.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_parameters/rate_7_mds.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_parameters/rate_8_ark.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_parameters/rate_8_mds.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_0_squeeze_0.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_0_squeeze_1.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_0_squeeze_2.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_0_squeeze_3.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_0_squeeze_4.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_0_squeeze_5.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_0_squeeze_6.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_0_squeeze_7.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_0_squeeze_8.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_0_squeeze_9.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_1_squeeze_0.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_1_squeeze_1.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_1_squeeze_2.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_1_squeeze_3.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_1_squeeze_4.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_1_squeeze_5.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_1_squeeze_6.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_1_squeeze_7.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_1_squeeze_8.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_1_squeeze_9.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_2_squeeze_0.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_2_squeeze_1.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_2_squeeze_2.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_2_squeeze_3.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_2_squeeze_4.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_2_squeeze_5.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_2_squeeze_6.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_2_squeeze_7.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_2_squeeze_8.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_2_squeeze_9.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_3_squeeze_0.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_3_squeeze_1.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_3_squeeze_2.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_3_squeeze_3.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_3_squeeze_4.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_3_squeeze_5.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_3_squeeze_6.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_3_squeeze_7.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_3_squeeze_8.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_3_squeeze_9.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_4_squeeze_0.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_4_squeeze_1.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_4_squeeze_2.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_4_squeeze_3.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_4_squeeze_4.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_4_squeeze_5.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_4_squeeze_6.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_4_squeeze_7.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_4_squeeze_8.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_4_squeeze_9.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_5_squeeze_0.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_5_squeeze_1.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_5_squeeze_2.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_5_squeeze_3.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_5_squeeze_4.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_5_squeeze_5.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_5_squeeze_6.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_5_squeeze_7.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_5_squeeze_8.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_5_squeeze_9.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_6_squeeze_0.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_6_squeeze_1.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_6_squeeze_2.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_6_squeeze_3.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_6_squeeze_4.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_6_squeeze_5.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_6_squeeze_6.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_6_squeeze_7.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_6_squeeze_8.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_6_squeeze_9.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_7_squeeze_0.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_7_squeeze_1.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_7_squeeze_2.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_7_squeeze_3.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_7_squeeze_4.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_7_squeeze_5.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_7_squeeze_6.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_7_squeeze_7.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_7_squeeze_8.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_7_squeeze_9.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_8_squeeze_0.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_8_squeeze_1.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_8_squeeze_2.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_8_squeeze_3.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_8_squeeze_4.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_8_squeeze_5.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_8_squeeze_6.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_8_squeeze_7.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_8_squeeze_8.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_8_squeeze_9.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_9_squeeze_0.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_9_squeeze_1.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_9_squeeze_2.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_9_squeeze_3.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_9_squeeze_4.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_9_squeeze_5.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_9_squeeze_6.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_9_squeeze_7.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_9_squeeze_8.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/algorithms/src/poseidon/resources/test_sponge/absorb_9_squeeze_9.snap,.snap,0,X.fixture,,,,,0,0,0,X.fixture,
+AV/console/collections/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/console/collections/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/console/collections/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/console/collections/benches/kary_merkle_tree.rs,Rust,1,X.bench,18,21,56,56,0,0,0,X.bench,
+AV/console/collections/benches/merkle_tree.rs,Rust,1,X.bench,32,76,227,227,0,0,0,X.bench,
+AV/console/collections/src/kary_merkle_tree/tests/mod.rs,Rust,1,X.test,104,83,479,479,0,0,0,X.test,
+AV/console/collections/src/merkle_tree/helpers/print_merkle_tree.rs,Rust,1,X.test,31,44,82,82,0,0,0,X.test,Parent module gates this helper to tests
+AV/console/collections/src/merkle_tree/tests/append.rs,Rust,1,X.test,104,275,526,526,0,0,0,X.test,
+AV/console/collections/src/merkle_tree/tests/empty_hash.rs,Rust,1,X.test,17,28,62,62,0,0,0,X.test,
+AV/console/collections/src/merkle_tree/tests/mod.rs,Rust,1,X.test,15,21,68,68,0,0,0,X.test,
+AV/console/collections/src/merkle_tree/tests/remove.rs,Rust,1,X.test,37,39,150,150,0,0,0,X.test,
+AV/console/collections/src/merkle_tree/tests/state.rs,Rust,1,X.test,46,34,130,130,0,0,0,X.test,
+AV/console/collections/src/merkle_tree/tests/test_print.rs,Rust,1,X.test,26,16,48,48,0,0,0,X.test,
+AV/console/collections/src/merkle_tree/tests/update.rs,Rust,1,X.test,64,76,275,275,0,0,0,X.test,
+AV/console/collections/src/merkle_tree/tests/update_many.rs,Rust,1,X.test,85,99,345,345,0,0,0,X.test,
+AV/console/network/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/console/network/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/console/network/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/console/network/environment/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/console/network/environment/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/console/network/environment/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/console/network/src/testnet_v0.rs,Rust,1,X.target,109,141,537,537,0,0,0,X.target,"Alternate network, accelerator, browser or non-persistent target"
+AV/console/network/tests/consensus_heights.rs,Rust,1,X.test,7,12,7,7,0,0,0,X.test,
+AV/console/network/tests/inclusion_proving_key_fallback.rs,Rust,1,X.test,12,18,35,35,0,0,0,X.test,
+AV/console/network/tests/load_inclusion_proving_key.rs,Rust,1,X.test,16,19,53,53,0,0,0,X.test,
+AV/console/program/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/console/program/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/console/program/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/console/program/benches/dynamic_data.rs,Rust,1,X.bench,16,13,77,77,0,0,0,X.bench,
+AV/console/program/src/data/record/helpers/mod.rs,Rust,1,mixed,4,11,2,2,0,0,0,P.shared X.dedup,Identical counted source in AV/circuit/program/src/data/record/helpers/mod.rs
+AV/console/types/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/console/types/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/console/types/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/console/types/address/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/console/types/address/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/console/types/address/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/console/types/benches/group.rs,Rust,1,X.bench,19,11,55,55,0,0,0,X.bench,
+AV/console/types/boolean/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/console/types/boolean/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/console/types/boolean/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/console/types/field/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/console/types/field/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/console/types/field/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/console/types/group/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/console/types/group/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/console/types/group/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/console/types/integers/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/console/types/integers/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/console/types/integers/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/console/types/scalar/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/console/types/scalar/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/console/types/scalar/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/console/types/string/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/console/types/string/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/console/types/string/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/curves/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/curves/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/curves/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/curves/benches/bls12_377/ec.rs,Rust,1,X.bench,45,11,152,152,0,0,0,X.bench,
+AV/curves/benches/bls12_377/fq.rs,Rust,1,X.bench,65,13,234,234,0,0,0,X.bench,
+AV/curves/benches/bls12_377/fq12.rs,Rust,1,X.bench,37,12,127,127,0,0,0,X.bench,
+AV/curves/benches/bls12_377/fq2.rs,Rust,1,X.bench,33,11,101,101,0,0,0,X.bench,
+AV/curves/benches/bls12_377/fr.rs,Rust,1,X.bench,65,13,234,234,0,0,0,X.bench,
+AV/curves/benches/bls12_377/mod.rs,Rust,1,X.bench,4,11,6,6,0,0,0,X.bench,
+AV/curves/benches/bls12_377/pairing.rs,Rust,1,X.bench,22,11,71,71,0,0,0,X.bench,
+AV/curves/benches/curves.rs,Rust,1,X.bench,12,11,81,81,0,0,0,X.bench,
+AV/curves/documentation/config.json,JSON,0,X.config,,,,,0,0,0,X.config,
+AV/curves/documentation/the_aleo_curves/00_overview.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/curves/documentation/the_aleo_curves/01_edwards_bls12.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/curves/documentation/the_aleo_curves/02_bls12-377.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/curves/examples/montgomery_to_weierstrass.rs,Rust,1,X.example,10,17,24,24,0,0,0,X.example,
+AV/curves/src/bls12_377/tests.rs,Rust,1,X.test,288,222,2032,2032,0,0,0,X.test,Test suite or test support module
+AV/curves/src/edwards_bls12/resources/gnark_subgroup_vectors.txt,Text,0,X.asset,,,,,0,0,0,X.asset,"Non-implementation artifact. See path, format and blob digest"
+AV/curves/src/edwards_bls12/tests.rs,Rust,1,X.test,99,71,443,443,0,0,0,X.test,Test suite or test support module
+AV/curves/src/templates/short_weierstrass_jacobian/tests.rs,Rust,1,X.test,40,63,210,210,0,0,0,X.test,Test suite or test support module
+AV/curves/src/templates/twisted_edwards_extended/mod.rs,Rust,1,mixed,6,11,6,6,0,0,0,P.shared X.dedup X.test,Identical counted source in AV/curves/src/templates/short_weierstrass_jacobian/mod.rs
+AV/curves/src/templates/twisted_edwards_extended/tests.rs,Rust,1,X.test,42,46,215,215,0,0,0,X.test,Test suite or test support module
+AV/curves/src/traits/tests_field.rs,Rust,1,X.test,136,90,648,648,0,0,0,X.test,Test suite or test support module
+AV/curves/src/traits/tests_group.rs,Rust,1,X.test,24,52,116,116,0,0,0,X.test,Test suite or test support module
+AV/curves/src/traits/tests_projective.rs,Rust,1,X.test,58,31,181,181,0,0,0,X.test,Test suite or test support module
+AV/curves/src/traits/tests_sqrt.rs,Rust,1,X.test,41,42,274,274,0,0,0,X.test,Test suite or test support module
+AV/deny.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/fields/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/fields/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/fields/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/fields/benches/fields.rs,Rust,1,X.bench,30,13,144,144,0,0,0,X.bench,
+AV/fields/src/ifma/tests.rs,Rust,1,X.test,49,65,446,446,0,0,0,X.test,Test suite or test support module
+AV/fields/tests/poseidon_default_matrices.rs,Rust,1,X.test,77,131,505,505,0,0,0,X.test,
+AV/fields/tests/poseidon_sparse_rounds.rs,Rust,1,X.test,12,18,118,118,0,0,0,X.test,
+AV/ledger/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/ledger/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/ledger/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/ledger/authority/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/ledger/authority/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/ledger/authority/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/ledger/benches/advance.rs,Rust,1,X.bench,21,14,102,102,0,0,0,X.bench,
+AV/ledger/benches/block.rs,Rust,1,X.bench,21,25,53,53,0,0,0,X.bench,
+AV/ledger/benches/bonded_mapping.rs,Rust,1,X.bench,17,24,72,72,0,0,0,X.bench,
+AV/ledger/benches/common/mod.rs,Rust,1,X.bench,19,14,47,47,0,0,0,X.bench,
+AV/ledger/benches/dag.rs,Rust,1,X.bench,20,25,49,49,0,0,0,X.bench,
+AV/ledger/benches/prepare_advance_multirecord/main.rs,Rust,1,X.bench,54,30,302,302,0,0,0,X.bench,
+AV/ledger/benches/prove.rs,Rust,1,X.bench,18,18,45,45,0,0,0,X.bench,
+AV/ledger/benches/store.rs,Rust,1,X.bench,27,12,83,83,0,0,0,X.bench,
+AV/ledger/benches/transaction.rs,Rust,1,X.bench,40,123,93,93,0,0,0,X.bench,
+AV/ledger/benches/transaction_common/mod.rs,Rust,1,X.bench,16,40,67,67,0,0,0,X.bench,
+AV/ledger/benches/verify_transaction.rs,Rust,1,X.bench,27,38,123,123,0,0,0,X.bench,
+AV/ledger/block/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/ledger/block/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/ledger/block/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/ledger/block/src/transaction/deployment/bytes.rs,Rust,1,X.package,16,49,99,99,0,0,0,X.package,
+AV/ledger/block/src/transaction/deployment/mod.rs,Rust,1,X.package,65,122,366,366,0,0,0,X.package,
+AV/ledger/block/src/transaction/deployment/serialize.rs,Rust,1,X.package,17,30,89,89,0,0,0,X.package,
+AV/ledger/block/src/transaction/deployment/string.rs,Rust,1,X.package,8,14,17,17,0,0,0,X.package,
+AV/ledger/committee/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/ledger/committee/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/ledger/committee/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/ledger/committee/committees.png,.png,0,X.asset,,,,,0,0,0,X.asset,"Non-implementation artifact. See path, format and blob digest"
+AV/ledger/committee/src/prop_tests.rs,Rust,1,X.test,33,13,161,161,0,0,0,X.test,Test suite or test support module
+AV/ledger/narwhal/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/ledger/narwhal/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/ledger/narwhal/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/ledger/narwhal/batch-certificate/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/ledger/narwhal/batch-certificate/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/ledger/narwhal/batch-certificate/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/ledger/narwhal/batch-header/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/ledger/narwhal/batch-header/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/ledger/narwhal/batch-header/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/ledger/narwhal/data/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/ledger/narwhal/data/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/ledger/narwhal/data/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/ledger/narwhal/subdag/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/ledger/narwhal/subdag/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/ledger/narwhal/subdag/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/ledger/narwhal/transmission-id/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/ledger/narwhal/transmission-id/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/ledger/narwhal/transmission-id/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/ledger/narwhal/transmission/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/ledger/narwhal/transmission/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/ledger/narwhal/transmission/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/ledger/puzzle/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/ledger/puzzle/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/ledger/puzzle/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/ledger/puzzle/benches/puzzle.rs,Rust,1,X.bench,20,15,58,58,0,0,0,X.bench,
+AV/ledger/puzzle/epoch/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/ledger/puzzle/epoch/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/ledger/puzzle/epoch/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/ledger/puzzle/epoch/docs/resources/k-ary-tree.png,.png,0,X.doc,,,,,0,0,0,X.doc,
+AV/ledger/puzzle/epoch/docs/resources/merkle-puzzle.png,.png,0,X.doc,,,,,0,0,0,X.doc,
+AV/ledger/puzzle/epoch/docs/resources/synthesis-puzzle.png,.png,0,X.doc,,,,,0,0,0,X.doc,
+AV/ledger/puzzle/epoch/docs/spec.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/ledger/query/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/ledger/query/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/ledger/query/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/ledger/query/src/lib.rs,Rust,1,X.api,6,11,8,8,0,0,0,X.api,"Client query, transaction-construction view or outward lookup wrappers"
+AV/ledger/query/src/query.rs,Rust,1,X.api,46,39,211,211,0,0,0,X.api,"Client query, transaction-construction view or outward lookup wrappers"
+AV/ledger/query/src/query/rest.rs,Rust,1,X.api,115,136,562,562,0,0,0,X.api,"Client query, transaction-construction view or outward lookup wrappers"
+AV/ledger/query/src/query/static_.rs,Rust,1,X.api,24,23,86,86,0,0,0,X.api,"Client query, transaction-construction view or outward lookup wrappers"
+AV/ledger/query/src/traits.rs,Rust,1,X.api,12,19,16,16,0,0,0,X.api,"Client query, transaction-construction view or outward lookup wrappers"
+AV/ledger/src/find.rs,Rust,1,X.api,20,37,130,130,0,0,0,X.api,"Client query, transaction-construction view or outward lookup wrappers"
+AV/ledger/src/helpers/supply.rs,Rust,1,X.dead,8,22,26,26,0,0,0,X.dead,Exported helper with no observed runtime caller
+AV/ledger/src/iterators.rs,Rust,1,X.api,23,30,46,46,0,0,0,X.api,"Client query, transaction-construction view or outward lookup wrappers"
+AV/ledger/src/test_helpers.rs,Rust,1,X.test,31,52,226,226,0,0,0,X.test,Test suite or test support module
+AV/ledger/src/test_helpers/chain_builder.rs,Rust,1,X.test,86,107,371,371,0,0,0,X.test,Test suite or test support module
+AV/ledger/src/tests.rs,Rust,1,X.test,618,588,2721,2721,0,0,0,X.test,Test suite or test support module
+AV/ledger/src/tests/pending_blocks.rs,Rust,1,X.test,42,54,100,100,0,0,0,X.test,
+AV/ledger/store/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/ledger/store/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/ledger/store/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/ledger/store/src/helpers/memory/block.rs,Rust,1,X.target,32,60,167,167,0,0,0,X.target,"Alternate network, accelerator, browser or non-persistent target"
+AV/ledger/store/src/helpers/memory/consensus.rs,Rust,1,X.target,10,20,36,36,0,0,0,X.target,"Alternate network, accelerator, browser or non-persistent target"
+AV/ledger/store/src/helpers/memory/internal/map.rs,Rust,1,X.target,154,333,599,599,0,0,0,X.target,"Alternate network, accelerator, browser or non-persistent target"
+AV/ledger/store/src/helpers/memory/internal/mod.rs,Rust,1,X.target,5,11,4,4,0,0,0,X.target,"Alternate network, accelerator, browser or non-persistent target"
+AV/ledger/store/src/helpers/memory/internal/nested_map.rs,Rust,1,X.target,173,384,742,742,0,0,0,X.target,"Alternate network, accelerator, browser or non-persistent target"
+AV/ledger/store/src/helpers/memory/mod.rs,Rust,1,X.target,9,11,12,12,0,0,0,X.target,"Alternate network, accelerator, browser or non-persistent target"
+AV/ledger/store/src/helpers/memory/program.rs,Rust,1,X.target,33,43,118,118,0,0,0,X.target,"Alternate network, accelerator, browser or non-persistent target"
+AV/ledger/store/src/helpers/memory/transaction.rs,Rust,1,X.target,47,77,227,227,0,0,0,X.target,"Alternate network, accelerator, browser or non-persistent target"
+AV/ledger/store/src/helpers/memory/transition.rs,Rust,1,X.target,50,81,232,232,0,0,0,X.target,"Alternate network, accelerator, browser or non-persistent target"
+AV/ledger/store/src/helpers/rocksdb/internal/tests.rs,Rust,1,X.test,51,46,201,201,0,0,0,X.test,Test suite or test support module
+AV/ledger/store/src/helpers/test_helpers/map/check_atomic_writes_are_batched.rs,Rust,1,X.test,19,28,25,25,0,0,0,X.test,Test suite or test support module
+AV/ledger/store/src/helpers/test_helpers/map/check_atomic_writes_can_be_aborted.rs,Rust,1,X.test,15,22,18,18,0,0,0,X.test,Test suite or test support module
+AV/ledger/store/src/helpers/test_helpers/map/check_contains_key.rs,Rust,1,X.test,21,17,35,35,0,0,0,X.test,Test suite or test support module
+AV/ledger/store/src/helpers/test_helpers/map/check_insert_and_get_speculative.rs,Rust,1,X.test,15,29,27,27,0,0,0,X.test,Test suite or test support module
+AV/ledger/store/src/helpers/test_helpers/map/check_iterators_match.rs,Rust,1,X.test,28,21,49,49,0,0,0,X.test,Test suite or test support module
+AV/ledger/store/src/helpers/test_helpers/map/check_remove_and_get_speculative.rs,Rust,1,X.test,17,31,23,23,0,0,0,X.test,Test suite or test support module
+AV/ledger/store/src/helpers/test_helpers/map/mod.rs,Rust,1,X.test,10,12,18,18,0,0,0,X.test,Test suite or test support module
+AV/ledger/store/src/helpers/test_helpers/mod.rs,Rust,1,X.test,5,11,2,2,0,0,0,X.test,Test suite or test support module
+AV/ledger/store/src/helpers/test_helpers/nested_map/check_atomic_writes_are_batched.rs,Rust,1,X.test,19,28,25,25,0,0,0,X.test,Test suite or test support module
+AV/ledger/store/src/helpers/test_helpers/nested_map/check_atomic_writes_can_be_aborted.rs,Rust,1,X.test,15,22,18,18,0,0,0,X.test,Test suite or test support module
+AV/ledger/store/src/helpers/test_helpers/nested_map/check_contains_key.rs,Rust,1,X.test,22,17,36,36,0,0,0,X.test,Test suite or test support module
+AV/ledger/store/src/helpers/test_helpers/nested_map/check_get_map.rs,Rust,1,X.test,39,21,71,71,0,0,0,X.test,Test suite or test support module
+AV/ledger/store/src/helpers/test_helpers/nested_map/check_insert_and_get_value_speculative.rs,Rust,1,X.test,15,28,27,27,0,0,0,X.test,Test suite or test support module
+AV/ledger/store/src/helpers/test_helpers/nested_map/check_iterators_match.rs,Rust,1,X.test,28,21,50,50,0,0,0,X.test,Test suite or test support module
+AV/ledger/store/src/helpers/test_helpers/nested_map/check_remove_and_get_value_speculative.rs,Rust,1,X.test,17,31,23,23,0,0,0,X.test,Test suite or test support module
+AV/ledger/store/src/helpers/test_helpers/nested_map/mod.rs,Rust,1,X.test,11,12,20,20,0,0,0,X.test,Test suite or test support module
+AV/ledger/store/tests/secondary.rs,Rust,1,X.test,21,23,48,48,0,0,0,X.test,
+AV/ledger/test-helpers/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/ledger/test-helpers/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/ledger/test-helpers/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/ledger/test-helpers/src/genesis_fixture.rs,Rust,1,X.test,15,23,65,65,0,0,0,X.test,Test suite or test support module
+AV/ledger/test-helpers/src/lib.rs,Rust,1,X.test,103,209,637,637,0,0,0,X.test,Test suite or test support module
+AV/ledger/testchain-generator/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/ledger/testchain-generator/src/main.rs,Rust,1,X.test,40,33,143,143,0,0,0,X.test,Test suite or test support module
+AV/ledger/tests/block_cache.rs,Rust,1,X.test,67,60,184,184,0,0,0,X.test,
+AV/metrics/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/metrics/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/metrics/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/metrics/src/lib.rs,Rust,1,X.monitor,23,67,92,92,0,0,0,X.monitor,
+AV/parameters/.rustfmt.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/parameters/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/parameters/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/parameters/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/parameters/examples/inclusion.rs,Rust,1,X.example,43,52,173,173,0,0,0,X.example,
+AV/parameters/examples/setup.rs,Rust,1,X.example,33,35,189,189,0,0,0,X.example,
+AV/parameters/examples/srs_shared_keys.rs,Rust,1,X.example,15,30,69,69,0,0,0,X.example,
+AV/parameters/examples/translation.rs,Rust,1,X.example,32,30,167,167,0,0,0,X.example,
+AV/parameters/scripts/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/parameters/scripts/mainnet/aleo_protocol_controls.sh,Shell,0,X.tool,,,,,0,0,0,X.tool,
+AV/parameters/scripts/mainnet/credits.sh,Shell,0,X.tool,,,,,0,0,0,X.tool,
+AV/parameters/scripts/mainnet/inclusion.sh,Shell,0,X.tool,,,,,0,0,0,X.tool,
+AV/parameters/scripts/mainnet/translation.sh,Shell,0,X.tool,,,,,0,0,0,X.tool,
+AV/parameters/scripts/testnet/aleo_protocol_controls.sh,Shell,0,X.tool,,,,,0,0,0,X.tool,
+AV/parameters/scripts/testnet/credits.sh,Shell,0,X.tool,,,,,0,0,0,X.tool,
+AV/parameters/scripts/testnet/inclusion.sh,Shell,0,X.tool,,,,,0,0,0,X.tool,
+AV/parameters/scripts/testnet/translation.sh,Shell,0,X.tool,,,,,0,0,0,X.tool,
+AV/parameters/src/aleo_protocol_controls/aleo_protocol_controls.aleo,Aleo,1,X.generated,8,2,1665,1665,0,0,0,X.generated,Header L1-10 and sibling build.sh L29-36. Source in leo/src/main.leo
+AV/parameters/src/aleo_protocol_controls/leo/.gitignore,Data or metadata,0,X.config,,,,,0,0,0,X.config,
+AV/parameters/src/aleo_protocol_controls/leo/build.sh,Shell,0,X.tool,,,,,0,0,0,X.tool,
+AV/parameters/src/aleo_protocol_controls/leo/program.json,JSON,0,X.config,,,,,0,0,0,X.config,
+AV/parameters/src/aleo_protocol_controls/program.checksum,.checksum,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/aleo_protocol_controls/submit_votes.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/aleo_protocol_controls/submit_votes.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/beta-h.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/beta-h.usrs,.usrs,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/block.genesis,.genesis,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits/bond_public.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits/bond_public.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits/bond_validator.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits/bond_validator.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits/claim_unbond_public.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits/claim_unbond_public.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits/fee_private.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits/fee_private.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits/fee_public.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits/fee_public.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits/inclusion.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits/inclusion.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits/join.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits/join.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits/set_validator_state.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits/set_validator_state.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits/split.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits/split.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits/transfer_private.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits/transfer_private.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits/transfer_private_to_public.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits/transfer_private_to_public.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits/transfer_public.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits/transfer_public.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits/transfer_public_as_signer.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits/transfer_public_as_signer.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits/transfer_public_to_private.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits/transfer_public_to_private.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits/translation_credits.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits/translation_credits.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits/unbond_public.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits/unbond_public.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits/upgrade.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits/upgrade.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits_v0/bond_public.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits_v0/bond_public.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits_v0/bond_validator.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits_v0/bond_validator.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits_v0/claim_unbond_public.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits_v0/claim_unbond_public.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits_v0/fee_private.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits_v0/fee_private.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits_v0/fee_public.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits_v0/fee_public.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits_v0/inclusion.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits_v0/inclusion.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits_v0/join.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits_v0/join.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits_v0/set_validator_state.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits_v0/set_validator_state.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits_v0/split.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits_v0/split.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits_v0/transfer_private.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits_v0/transfer_private.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits_v0/transfer_private_to_public.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits_v0/transfer_private_to_public.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits_v0/transfer_public.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits_v0/transfer_public.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits_v0/transfer_public_as_signer.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits_v0/transfer_public_as_signer.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits_v0/transfer_public_to_private.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits_v0/transfer_public_to_private.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits_v0/unbond_public.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits_v0/unbond_public.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits_v0/upgrade.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/credits_v0/upgrade.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/genesis_delegations.json,JSON,0,X.seed,,,,,0,0,0,X.seed,
+AV/parameters/src/mainnet/resources/genesis_public_balances.json,JSON,0,X.seed,,,,,0,0,0,X.seed,
+AV/parameters/src/mainnet/resources/genesis_validators.json,JSON,0,X.seed,,,,,0,0,0,X.seed,
+AV/parameters/src/mainnet/resources/neg-powers-of-beta.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/neg-powers-of-beta.usrs,.usrs,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/powers-of-beta-15.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/powers-of-beta-15.usrs,.usrs,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/powers-of-beta-16.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/powers-of-beta-17.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/powers-of-beta-18.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/powers-of-beta-19.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/powers-of-beta-20.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/powers-of-beta-21.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/powers-of-beta-22.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/powers-of-beta-23.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/powers-of-beta-24.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/powers-of-beta-25.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/powers-of-beta-26.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/powers-of-beta-27.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/powers-of-beta-28.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/powers-of-beta-gamma.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/powers-of-beta-gamma.usrs,.usrs,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/restrictions.json,JSON,0,X.config,,,,,0,0,0,X.config,
+AV/parameters/src/mainnet/resources/shifted-powers-of-beta-15.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/shifted-powers-of-beta-15.usrs,.usrs,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/shifted-powers-of-beta-16.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/shifted-powers-of-beta-16.usrs,.usrs,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/shifted-powers-of-beta-17.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/shifted-powers-of-beta-18.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/shifted-powers-of-beta-19.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/shifted-powers-of-beta-20.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/shifted-powers-of-beta-21.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/shifted-powers-of-beta-22.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/shifted-powers-of-beta-23.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/shifted-powers-of-beta-24.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/shifted-powers-of-beta-25.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/shifted-powers-of-beta-26.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/shifted-powers-of-beta-27.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/mainnet/resources/shifted-powers-of-beta-28.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/genesis.rs,Rust,1,X.target,7,11,15,15,0,0,0,X.target,"Alternate network, accelerator, browser or non-persistent target"
+AV/parameters/src/testnet/mod.rs,Rust,1,X.target,20,50,171,171,0,0,0,X.target,"Alternate network, accelerator, browser or non-persistent target"
+AV/parameters/src/testnet/resources/aleo_protocol_controls/submit_votes.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/aleo_protocol_controls/submit_votes.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/block.genesis,.genesis,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits/bond_public.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits/bond_public.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits/bond_validator.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits/bond_validator.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits/claim_unbond_public.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits/claim_unbond_public.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits/fee_private.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits/fee_private.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits/fee_public.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits/fee_public.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits/inclusion.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits/inclusion.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits/inclusion_v0.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits/inclusion_v0.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits/join.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits/join.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits/set_validator_state.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits/set_validator_state.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits/split.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits/split.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits/transfer_private.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits/transfer_private.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits/transfer_private_to_public.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits/transfer_private_to_public.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits/transfer_public.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits/transfer_public.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits/transfer_public_as_signer.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits/transfer_public_as_signer.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits/transfer_public_to_private.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits/transfer_public_to_private.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits/translation_credits.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits/translation_credits.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits/unbond_public.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits/unbond_public.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits/upgrade.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits/upgrade.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits_v0/bond_public.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits_v0/bond_public.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits_v0/bond_validator.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits_v0/bond_validator.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits_v0/claim_unbond_public.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits_v0/claim_unbond_public.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits_v0/fee_private.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits_v0/fee_private.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits_v0/fee_public.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits_v0/fee_public.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits_v0/inclusion.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits_v0/inclusion.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits_v0/join.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits_v0/join.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits_v0/set_validator_state.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits_v0/set_validator_state.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits_v0/split.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits_v0/split.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits_v0/transfer_private.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits_v0/transfer_private.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits_v0/transfer_private_to_public.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits_v0/transfer_private_to_public.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits_v0/transfer_public.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits_v0/transfer_public.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits_v0/transfer_public_as_signer.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits_v0/transfer_public_as_signer.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits_v0/transfer_public_to_private.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits_v0/transfer_public_to_private.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits_v0/unbond_public.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits_v0/unbond_public.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits_v0/upgrade.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/credits_v0/upgrade.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/src/testnet/resources/genesis_delegations.json,JSON,0,X.seed,,,,,0,0,0,X.seed,
+AV/parameters/src/testnet/resources/genesis_public_balances.json,JSON,0,X.seed,,,,,0,0,0,X.seed,
+AV/parameters/src/testnet/resources/genesis_validators.json,JSON,0,X.seed,,,,,0,0,0,X.seed,
+AV/parameters/src/testnet/resources/restrictions.json,JSON,0,X.config,,,,,0,0,0,X.config,
+AV/parameters/translation_credits.metadata,.metadata,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/parameters/translation_credits.verifier,.verifier,0,X.asset,,,,,0,0,0,X.asset,"Parameter, checksum or bootstrap data"
+AV/rust-toolchain.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/rusty-hook.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/scripts/check_sources.py,Python,1,X.tool,17,1,55,55,0,0,0,X.tool,
+AV/synthesizer/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/synthesizer/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/synthesizer/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/synthesizer/benches/check_transaction_multirecord/main.rs,Rust,1,X.bench,42,37,269,269,0,0,0,X.bench,
+AV/synthesizer/benches/kary_merkle_tree.rs,Rust,1,X.bench,30,41,93,93,0,0,0,X.bench,
+AV/synthesizer/benches/total_deployment_verification.rs,Rust,1,X.bench,29,31,143,143,0,0,0,X.bench,
+AV/synthesizer/error/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/synthesizer/error/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/synthesizer/error/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/synthesizer/process/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/synthesizer/process/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/synthesizer/process/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/synthesizer/process/benches/check_deployment.rs,Rust,1,X.bench,28,39,109,109,0,0,0,X.bench,
+AV/synthesizer/process/benches/finalize_signature_verify.rs,Rust,1,X.bench,24,29,133,133,0,0,0,X.bench,
+AV/synthesizer/process/benches/stack_operations.rs,Rust,1,X.bench,27,44,108,108,0,0,0,X.bench,
+AV/synthesizer/process/src/authorize.rs,Rust,1,X.wallet,20,39,104,104,0,0,0,X.wallet,Transaction construction or client proof preparation
+AV/synthesizer/process/src/execute.rs,Rust,1,X.wallet,27,50,108,108,0,0,0,X.wallet,Transaction construction or client proof preparation
+AV/synthesizer/process/src/resources/off_curve_cast.deployment,.deployment,0,X.asset,,,,,0,0,0,X.asset,"Non-implementation artifact. See path, format and blob digest"
+AV/synthesizer/process/src/tests/mod.rs,Rust,1,X.test,4,11,6,6,0,0,0,X.test,
+AV/synthesizer/process/src/tests/test_call_graph.rs,Rust,1,X.test,64,55,366,366,0,0,0,X.test,
+AV/synthesizer/process/src/tests/test_credits.rs,Rust,1,X.test,457,481,2153,2153,0,0,0,X.test,
+AV/synthesizer/process/src/tests/test_execute.rs,Rust,1,X.test,564,622,2670,2670,0,0,0,X.test,
+AV/synthesizer/process/src/tests/test_serializers.rs,Rust,1,X.test,60,53,301,301,0,0,0,X.test,
+AV/synthesizer/process/src/tests/test_upgrade.rs,Rust,1,X.test,58,137,900,900,0,0,0,X.test,
+AV/synthesizer/process/src/tests/test_utils.rs,Rust,1,X.test,12,16,29,29,0,0,0,X.test,
+AV/synthesizer/process/src/trace/inclusion/assignment.rs,Rust,1,X.wallet,17,47,70,70,0,0,0,X.wallet,Transaction construction or client proof preparation
+AV/synthesizer/process/src/trace/inclusion/assignment_v0.rs,Rust,1,X.wallet,14,37,44,44,0,0,0,X.wallet,Transaction construction or client proof preparation
+AV/synthesizer/process/src/trace/inclusion/prepare.rs,Rust,1,X.wallet,26,43,126,126,0,0,0,X.wallet,Transaction construction or client proof preparation
+AV/synthesizer/process/src/trace/translation/prepare.rs,Rust,1,X.wallet,23,53,77,77,0,0,0,X.wallet,Transaction construction or client proof preparation
+AV/synthesizer/process/src/trace/translation/tests.rs,Rust,1,X.test,77,57,712,712,0,0,0,X.test,Test suite or test support module
+AV/synthesizer/program/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/synthesizer/program/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/synthesizer/program/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/synthesizer/program/tests/helpers/macros.rs,Rust,1,X.test,4,12,23,23,0,0,0,X.test,
+AV/synthesizer/program/tests/helpers/mod.rs,Rust,1,X.test,4,11,1,1,0,0,0,X.test,
+AV/synthesizer/program/tests/helpers/sample.rs,Rust,1,X.test,13,27,60,60,0,0,0,X.test,
+AV/synthesizer/program/tests/instruction/assert.rs,Rust,1,X.test,52,61,276,276,0,0,0,X.test,
+AV/synthesizer/program/tests/instruction/commit.rs,Rust,1,X.test,49,52,353,353,0,0,0,X.test,
+AV/synthesizer/program/tests/instruction/deserialize.rs,Rust,1,X.test,46,54,221,221,0,0,0,X.test,
+AV/synthesizer/program/tests/instruction/ecdsa.rs,Rust,1,X.test,49,47,348,348,0,0,0,X.test,
+AV/synthesizer/program/tests/instruction/hash.rs,Rust,1,X.test,51,47,407,407,0,0,0,X.test,
+AV/synthesizer/program/tests/instruction/is.rs,Rust,1,X.test,59,68,319,319,0,0,0,X.test,
+AV/synthesizer/program/tests/instruction/mod.rs,Rust,1,X.test,4,11,7,7,0,0,0,X.test,
+AV/synthesizer/program/tests/instruction/serialize.rs,Rust,1,X.test,45,54,224,224,0,0,0,X.test,
+AV/synthesizer/program/tests/lib.rs,Rust,1,X.test,5,11,5,5,0,0,0,X.test,
+AV/synthesizer/program/tests/types/equivalence.rs,Rust,1,X.test,61,46,201,201,0,0,0,X.test,
+AV/synthesizer/program/tests/types/mod.rs,Rust,1,X.test,4,11,1,1,0,0,0,X.test,
+AV/synthesizer/snark/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/synthesizer/snark/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/synthesizer/snark/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/synthesizer/src/vm/authorize.rs,Rust,1,X.wallet,14,29,116,116,0,0,0,X.wallet,Transaction construction or client proof preparation
+AV/synthesizer/src/vm/deploy.rs,Rust,1,X.wallet,10,33,77,77,0,0,0,X.wallet,Transaction construction or client proof preparation
+AV/synthesizer/src/vm/execute.rs,Rust,1,X.wallet,173,218,771,771,0,0,0,X.wallet,Transaction construction or client proof preparation
+AV/synthesizer/src/vm/tests/mod.rs,Rust,1,X.test,8,12,18,18,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/old_versions/test_v10.rs,Rust,1,X.test,67,41,302,302,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/old_versions/test_v11.rs,Rust,1,X.test,41,49,299,299,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/old_versions/test_v13.rs,Rust,1,X.test,269,173,1059,1059,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/old_versions/test_v14/amendments.rs,Rust,1,X.test,139,152,529,529,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/old_versions/test_v14/call_dynamic.rs,Rust,1,X.test,491,266,2267,2267,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/old_versions/test_v14/cast.rs,Rust,1,X.test,65,24,261,261,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/old_versions/test_v14/compare_calls_to_credits.rs,Rust,1,X.test,261,179,1235,1235,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/old_versions/test_v14/dynamic_futures.rs,Rust,1,X.test,523,164,2216,2216,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/old_versions/test_v14/dynamic_mapping_operations.rs,Rust,1,X.test,177,194,1343,1343,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/old_versions/test_v14/generators.rs,Rust,1,X.test,24,31,110,110,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/old_versions/test_v14/get_record_dynamic.rs,Rust,1,X.test,243,95,1037,1037,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/old_versions/test_v14/identifier_literal.rs,Rust,1,X.test,135,98,794,794,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/old_versions/test_v14/max_writes.rs,Rust,1,X.test,53,44,142,142,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/old_versions/test_v14/mixed.rs,Rust,1,X.test,156,66,443,443,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/old_versions/test_v14/mod.rs,Rust,1,X.test,23,88,30,30,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/old_versions/test_v14/program_size.rs,Rust,1,X.test,66,64,220,220,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/old_versions/test_v14/recursion.rs,Rust,1,X.test,105,78,593,593,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/old_versions/test_v14/restricted_keywords.rs,Rust,1,X.test,34,21,142,142,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/old_versions/test_v14/snark_verify.rs,Rust,1,X.test,103,69,736,736,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/old_versions/test_v14/translation.rs,Rust,1,X.test,320,140,1150,1150,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/old_versions/test_v8.rs,Rust,1,X.test,62,77,370,370,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/old_versions/test_v9.rs,Rust,1,X.test,438,377,2775,2775,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/test_deployment_freeze.rs,Rust,1,X.test,117,195,1121,1121,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/test_v15/closure_records.rs,Rust,1,X.test,225,141,770,770,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/test_v15/commit_raw.rs,Rust,1,X.test,27,38,119,119,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/test_v15/cost_for_call.rs,Rust,1,X.test,53,31,174,174,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/test_v15/mod.rs,Rust,1,X.test,12,17,14,14,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/test_v15/record_existence.rs,Rust,1,X.test,219,61,672,672,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/test_v15/restricted_keywords.rs,Rust,1,X.test,27,16,100,100,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/test_v15/views.rs,Rust,1,X.test,287,183,1121,1121,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/test_v16/block_spend_limit.rs,Rust,1,X.test,18,19,78,78,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/test_v16/component_checksum.rs,Rust,1,X.test,86,93,300,300,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/test_v16/construct_authorization/construct_authorization_flow.rs,Rust,1,X.test,33,97,194,194,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/test_v16/construct_authorization/mod.rs,Rust,1,X.test,36,40,125,125,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/test_v16/construct_authorization/program_source.rs,Rust,1,X.test,14,12,112,112,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/test_v16/mod.rs,Rust,1,X.test,10,15,10,10,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/test_v16/program_size.rs,Rust,1,X.test,36,39,84,84,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/test_v18/blockwide_synthesis_limit.rs,Rust,1,X.test,59,56,250,250,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/test_v18/mod.rs,Rust,1,X.test,8,16,7,7,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/test_v18/record_existence_stacks.rs,Rust,1,X.test,21,21,57,57,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/test_v18/scalar_outputs.rs,Rust,1,X.test,95,59,410,410,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/test_v20/mod.rs,Rust,1,X.test,7,15,4,4,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/test_v20/non_deterministic_dynamic_targets.rs,Rust,1,X.test,25,32,106,106,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/test_v20/plaintext_size.rs,Rust,1,X.test,64,44,280,280,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/test_v20/translated_type_checks.rs,Rust,1,X.test,46,53,301,301,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/test_v22/mod.rs,Rust,1,X.test,5,12,2,2,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/test_v22/rand_chacha_cost.rs,Rust,1,X.test,21,29,66,66,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/test_v23/mod.rs,Rust,1,X.test,5,12,2,2,0,0,0,X.test,
+AV/synthesizer/src/vm/tests/test_v23/static_call_constant_output.rs,Rust,1,X.test,24,27,92,92,0,0,0,X.test,
+AV/synthesizer/tests/README.md,Markdown,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/parser/command/command_fail.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/parser/command/command_pass.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/parser/instruction/instruction_fail.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/parser/instruction/instruction_pass.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/parser/instruction/operand_fail.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/parser/instruction/operand_pass.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/parser/program/backwards_branch.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/parser/program/branch_to_position.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/parser/program/duplicate_position.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/parser/program/external_struct.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/parser/program/finalize_entry.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/parser/program/hello.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/parser/program/max_positions.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/parser/program/special_constants.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/parser/program/too_many_positions.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/parser/program/unused_position.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/process/execute/abs.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/process/execute/absw.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/process/execute/add.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/process/execute/addw.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/process/execute/arrays.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/process/execute/casts.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/process/execute/external_struct.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/process/execute/external_struct2.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/process/execute/external_struct_fail.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/process/execute/external_struct_fail_name.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/process/execute/group_operations.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/process/execute/hash_into_struct.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/process/execute/linalg.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/process/execute/lossy_casts.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/process/execute/sign_verify.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/arrays_in_finalize.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/async_without_finalize_fail.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/bad_constructor_fail.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/branch_with_future.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/call_after_async_fail.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/child_and_parent.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/complex_finalization.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/count_usages.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/external_future_arg_access.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/external_read_with_local_fail.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/external_struct.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/external_struct_in_array.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/external_struct_in_external_record.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/external_struct_in_external_struct.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/external_struct_in_mapping.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/external_struct_in_record.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/external_struct_old_consensus.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/future_not_all_awaited_fail.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/future_not_all_passed_to_async_call_fail.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/future_out_of_order.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/future_with_external_struct.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/future_with_external_struct_complex.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/good_constructor.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/hello.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/ignore_finalize_fail.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/interleave_async_and_non_async.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/last_reg_is_not_future_fail.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/many_input_and_output.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/mapping_operations.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/mint_and_split.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/multi_external_struct.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/multiple_async_fail.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/nested_external_struct.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/no_import_external_read_fail.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/output_child_without_async_fail.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/program_callable.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/public_wallet.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/read_external_mapping.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/self_caller_and_signer_in_closure.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/test_branch.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/test_rand.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/timelock.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/unknown_external_mapping_fail.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/unknown_mapping_fail.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/unused_position.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/expectations/vm/execute_and_finalize/user_callable.out,.out,0,X.test,,,,,0,0,0,X.test,
+AV/synthesizer/tests/test_command_parse.rs,Rust,1,X.test,7,16,18,18,0,0,0,X.test,
+AV/synthesizer/tests/test_instruction_parse.rs,Rust,1,X.test,7,16,18,18,0,0,0,X.test,
+AV/synthesizer/tests/test_process_execute.rs,Rust,1,X.test,14,24,129,129,0,0,0,X.test,
+AV/synthesizer/tests/test_program_parse.rs,Rust,1,X.test,7,16,18,18,0,0,0,X.test,
+AV/synthesizer/tests/test_vm_execute_and_finalize.rs,Rust,1,X.test,64,97,601,601,0,0,0,X.test,
+AV/synthesizer/tests/tests/parser/command/command_fail.aleo,Aleo,1,X.test,0,0,17,17,0,0,0,X.test,
+AV/synthesizer/tests/tests/parser/command/command_pass.aleo,Aleo,1,X.test,0,0,15,15,0,0,0,X.test,
+AV/synthesizer/tests/tests/parser/instruction/instruction_fail.aleo,Aleo,1,X.test,0,0,12,12,0,0,0,X.test,
+AV/synthesizer/tests/tests/parser/instruction/instruction_pass.aleo,Aleo,1,X.test,0,0,65,65,0,0,0,X.test,
+AV/synthesizer/tests/tests/parser/instruction/operand_fail.aleo,Aleo,1,X.test,0,0,18,18,0,0,0,X.test,
+AV/synthesizer/tests/tests/parser/instruction/operand_pass.aleo,Aleo,1,X.test,0,0,21,21,0,0,0,X.test,
+AV/synthesizer/tests/tests/parser/program/backwards_branch.aleo,Aleo,1,X.test,2,0,7,7,0,0,0,X.test,
+AV/synthesizer/tests/tests/parser/program/duplicate_position.aleo,Aleo,1,X.test,2,0,7,7,0,0,0,X.test,
+AV/synthesizer/tests/tests/parser/program/external_struct.aleo,Aleo,1,X.test,2,0,7,7,0,0,0,X.test,
+AV/synthesizer/tests/tests/parser/program/finalize_entry.aleo,Aleo,1,X.test,4,1,26,26,0,0,0,X.test,
+AV/synthesizer/tests/tests/parser/program/hello.aleo,Aleo,1,X.test,1,1,6,6,0,0,0,X.test,
+AV/synthesizer/tests/tests/parser/program/max_positions.aleo,Aleo,1,X.test,2,0,260,260,0,0,0,X.test,
+AV/synthesizer/tests/tests/parser/program/special_constants.aleo,Aleo,1,X.test,1,0,4,4,0,0,0,X.test,
+AV/synthesizer/tests/tests/parser/program/too_many_positions.aleo,Aleo,1,X.test,2,0,261,261,0,0,0,X.test,
+AV/synthesizer/tests/tests/parser/program/unused_position.aleo,Aleo,1,X.test,2,0,6,6,0,0,0,X.test,
+AV/synthesizer/tests/tests/process/execute/abs.aleo,Aleo,1,X.test,12,155,21,21,0,0,0,X.test,
+AV/synthesizer/tests/tests/process/execute/absw.aleo,Aleo,1,X.test,11,154,21,21,0,0,0,X.test,
+AV/synthesizer/tests/tests/process/execute/add.aleo,Aleo,1,X.test,29,169,66,66,0,0,0,X.test,
+AV/synthesizer/tests/tests/process/execute/addw.aleo,Aleo,1,X.test,24,130,51,51,0,0,0,X.test,
+AV/synthesizer/tests/tests/process/execute/arrays.aleo,Aleo,1,X.test,6,9,18,18,0,0,0,X.test,
+AV/synthesizer/tests/tests/process/execute/casts.aleo,Aleo,1,X.test,2,13,9,9,0,0,0,X.test,
+AV/synthesizer/tests/tests/process/execute/external_struct.aleo,Aleo,1,X.test,26,33,67,67,0,0,0,X.test,
+AV/synthesizer/tests/tests/process/execute/external_struct2.aleo,Aleo,1,X.test,10,8,28,28,0,0,0,X.test,
+AV/synthesizer/tests/tests/process/execute/external_struct_fail.aleo,Aleo,1,X.test,8,6,13,13,0,0,0,X.test,
+AV/synthesizer/tests/tests/process/execute/external_struct_fail_name.aleo,Aleo,1,X.test,8,6,13,13,0,0,0,X.test,
+AV/synthesizer/tests/tests/process/execute/group_operations.aleo,Aleo,1,X.test,4,16,14,14,0,0,0,X.test,
+AV/synthesizer/tests/tests/process/execute/hash_into_struct.aleo,Aleo,1,X.test,4,4,16,16,0,0,0,X.test,
+AV/synthesizer/tests/tests/process/execute/linalg.aleo,Aleo,1,X.test,4,22,22,22,0,0,0,X.test,
+AV/synthesizer/tests/tests/process/execute/lossy_casts.aleo,Aleo,1,X.test,4,19,27,27,0,0,0,X.test,
+AV/synthesizer/tests/tests/process/execute/sign_verify.aleo,Aleo,1,X.test,7,52,24,24,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/arrays_in_finalize.aleo,Aleo,1,X.test,10,9,35,35,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/async_without_finalize_fail.aleo,Aleo,1,X.test,7,4,9,9,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/bad_constructor_fail.aleo,Aleo,1,X.test,6,7,8,8,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/branch_with_future.aleo,Aleo,1,X.test,15,23,57,57,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/call_after_async_fail.aleo,Aleo,1,X.test,12,5,26,26,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/child_and_parent.aleo,Aleo,1,X.test,9,11,16,16,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/complex_finalization.aleo,Aleo,1,X.test,29,27,109,109,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/count_usages.aleo,Aleo,1,X.test,13,8,50,50,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/external_future_arg_access.aleo,Aleo,1,X.test,10,8,25,25,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/external_read_with_local_fail.aleo,Aleo,1,X.test,13,4,27,27,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/external_struct.aleo,Aleo,1,X.test,11,9,28,28,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/external_struct_in_array.aleo,Aleo,1,X.test,18,23,35,35,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/external_struct_in_external_record.aleo,Aleo,1,X.test,9,9,20,20,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/external_struct_in_external_struct.aleo,Aleo,1,X.test,9,9,19,19,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/external_struct_in_mapping.aleo,Aleo,1,X.test,20,21,63,63,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/external_struct_in_record.aleo,Aleo,1,X.test,16,14,31,31,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/external_struct_old_consensus.aleo,Aleo,1,X.test,12,16,20,20,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/future_not_all_awaited_fail.aleo,Aleo,1,X.test,14,5,47,47,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/future_not_all_passed_to_async_call_fail.aleo,Aleo,1,X.test,14,5,46,46,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/future_out_of_order.aleo,Aleo,1,X.test,14,8,48,48,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/future_with_external_struct.aleo,Aleo,1,X.test,11,8,34,34,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/future_with_external_struct_complex.aleo,Aleo,1,X.test,18,9,60,60,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/good_constructor.aleo,Aleo,1,X.test,9,7,32,32,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/hello.aleo,Aleo,1,X.test,5,16,20,20,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/ignore_finalize_fail.aleo,Aleo,1,X.test,10,5,24,24,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/interleave_async_and_non_async.aleo,Aleo,1,X.test,30,41,84,84,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/last_reg_is_not_future_fail.aleo,Aleo,1,X.test,6,4,18,18,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/many_input_and_output.aleo,Aleo,1,X.test,23,23,186,186,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/mapping_operations.aleo,Aleo,1,X.test,9,16,29,29,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/mint_and_split.aleo,Aleo,1,X.test,5,22,19,19,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/multi_external_struct.aleo,Aleo,1,X.test,16,17,29,29,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/multiple_async_fail.aleo,Aleo,1,X.test,11,5,27,27,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/nested_external_struct.aleo,Aleo,1,X.test,10,8,22,22,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/no_import_external_read_fail.aleo,Aleo,1,X.test,11,4,23,23,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/output_child_without_async_fail.aleo,Aleo,1,X.test,12,5,21,21,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/program_callable.aleo,Aleo,1,X.test,9,11,17,17,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/public_wallet.aleo,Aleo,1,X.test,12,24,30,30,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/read_external_mapping.aleo,Aleo,1,X.test,18,33,55,55,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/self_caller_and_signer_in_closure.aleo,Aleo,1,X.test,6,10,17,17,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/test_branch.aleo,Aleo,1,X.test,5,13,17,17,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/timelock.aleo,Aleo,1,X.test,3,10,7,7,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/unknown_external_mapping_fail.aleo,Aleo,1,X.test,10,5,20,20,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/unknown_mapping_fail.aleo,Aleo,1,X.test,5,4,10,10,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/unused_position.aleo,Aleo,1,X.test,3,7,6,6,0,0,0,X.test,
+AV/synthesizer/tests/tests/vm/execute_and_finalize/user_callable.aleo,Aleo,1,X.test,7,12,13,13,0,0,0,X.test,
+AV/synthesizer/tests/utilities/expectation.rs,Rust,1,X.test,9,16,41,41,0,0,0,X.test,
+AV/synthesizer/tests/utilities/mod.rs,Rust,1,X.test,10,26,22,22,0,0,0,X.test,
+AV/synthesizer/tests/utilities/tests/file_parse_test.rs,Rust,1,X.test,11,18,41,41,0,0,0,X.test,
+AV/synthesizer/tests/utilities/tests/line_parse_test.rs,Rust,1,X.test,11,21,58,58,0,0,0,X.test,
+AV/synthesizer/tests/utilities/tests/mod.rs,Rust,1,X.test,9,25,38,38,0,0,0,X.test,
+AV/synthesizer/tests/utilities/tests/program_test.rs,Rust,1,X.test,37,57,185,185,0,0,0,X.test,
+AV/synthesizer/tests/vm_lifecycle.rs,Rust,1,X.test,11,14,51,51,0,0,0,X.test,
+AV/utilities/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/utilities/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/utilities/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/utilities/benches/bigint.rs,Rust,1,X.bench,14,12,41,41,0,0,0,X.bench,
+AV/utilities/derives/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/utilities/derives/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/utilities/derives/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/utilities/derives/src/canonical_deserialize.rs,Rust,1,X.build,22,16,134,134,0,0,0,X.build,Procedural macro expansion at build time
+AV/utilities/derives/src/canonical_serialize.rs,Rust,1,X.build,16,12,81,81,0,0,0,X.build,Procedural macro expansion at build time
+AV/utilities/derives/src/lib.rs,Rust,1,X.build,8,11,13,13,0,0,0,X.build,Procedural macro expansion at build time
+AV/utilities/src/biginteger/tests.rs,Rust,1,X.test,22,22,83,83,0,0,0,X.test,Test suite or test support module
+AV/utilities/src/fixture.rs,Rust,1,X.test,33,50,185,185,0,0,0,X.test,Test suite or test support module
+AV/vm/file/aleo.rs,Rust,1,X.tool,50,56,162,162,0,0,0,X.tool,
+AV/vm/file/manifest.rs,Rust,1,X.tool,25,39,73,73,0,0,0,X.tool,
+AV/vm/file/mod.rs,Rust,1,X.tool,5,11,4,4,0,0,0,X.tool,
+AV/vm/package/deploy.rs,Rust,1,X.tool,32,51,114,114,0,0,0,X.tool,
+AV/vm/package/mod.rs,Rust,1,X.tool,71,79,270,270,0,0,0,X.tool,
+AV/wasm/Cargo.toml,TOML,0,X.config,,,,,0,0,0,X.config,
+AV/wasm/LICENSE.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/wasm/README.md,Markdown,0,X.doc,,,,,0,0,0,X.doc,
+AV/wasm/src/lib.rs,Rust,1,X.target,5,11,17,17,0,0,0,X.target,"Alternate network, accelerator, browser or non-persistent target"
+AV/wasm/src/tests.rs,Rust,1,X.test,14,14,36,36,0,0,0,X.test,Test suite or test support module

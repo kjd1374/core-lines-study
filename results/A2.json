@@ -1,0 +1,125 @@
+{
+  "artifacts": {
+    "A2.csv": "3e0d28b2e5bceea13df8f53af17687e99fe56c4a5f232f296d85d0872eb85981",
+    "A2.jsonl.gz": "7e5ed7470794d85c2218384c0a02e7aee045f71992da5ce9198a3d269e85ffbe"
+  },
+  "implementation": "A2",
+  "jsonl_sha256": "d12ee814ee744c89a525607767cce91298a1e1da859430e955cf4c4f97762b9b",
+  "snapshots": {
+    "A2": {
+      "commit": "51bc0a1158d93e30c02113d188dab676c4dd1c7f",
+      "committerUTC": "2026-12-17T07:11:51Z",
+      "tree": "3db440033cae0352215e687dd9a020cc20e469da"
+    },
+    "B01": {
+      "commit": "af4f3993303213052222f55c721e661862d19638",
+      "committerUTC": "2021-01-11T03:57:14Z",
+      "tree": "3470c53158d6a89f7d7c2ab9ac95142451db06a5"
+    },
+    "B02": {
+      "commit": "ce622fef469d84ee418fa6181f3ac962412a5f4f",
+      "committerUTC": "2021-10-25T07:45:06Z",
+      "tree": "5d2d04a667e64d8669f7dc24edc3f205c88ab68b"
+    },
+    "B03": {
+      "commit": "db8bb560ac5a1265c685b719c7e976dced162310",
+      "committerUTC": "2022-04-28T10:06:59Z",
+      "tree": "7132ab3efcc73f90e1180cb9a824aeb7b91c9a2e"
+    },
+    "B04": {
+      "commit": "8cfa94e657670d60ac1ff0563cddcf4664f77227",
+      "committerUTC": "2022-10-11T02:06:19Z",
+      "tree": "c983105dbaad139f8519214b6c341fb6c4ab2afd"
+    },
+    "B05": {
+      "commit": "c184a00160b6a2d884b4d6efebe1358a047e9e57",
+      "committerUTC": "2022-10-11T01:37:55Z",
+      "tree": "b3ba89eef1e073d90a6ae76206dbfabe406a29a7"
+    },
+    "B06": {
+      "commit": "78e13b1d3a5a1b08c9208af94a9b14fc1efda213",
+      "committerUTC": "2023-03-10T02:47:32Z",
+      "tree": "7bf25a3f363451ac3bd3584041cf4efb8bf3eaf5"
+    },
+    "B07": {
+      "commit": "b144718e94d7a1ebb24a7103202300f08826f369",
+      "committerUTC": "2023-04-20T08:00:17Z",
+      "tree": "09be324bcc28cdc1cf09fb747be2cd2e98903999"
+    },
+    "B08": {
+      "commit": "0f352c4623898d92664a46cbfc26c52b79aad838",
+      "committerUTC": "2023-05-10T02:19:50Z",
+      "tree": "76a111fc3b0cbd94295cb7b989e48d5c6d01ea11"
+    },
+    "B09": {
+      "commit": "b3a5c1fa8882c0e546dc5ba913ce4db77ec9befe",
+      "committerUTC": "2023-12-06T09:34:57Z",
+      "tree": "20a2c5aa61d50df91b55159cd307e78096b8f459"
+    },
+    "B10": {
+      "commit": "2dbebb57a0d436d6a30b78c1f123395035249035",
+      "committerUTC": "2024-03-27T07:04:03Z",
+      "tree": "ce53427d147005515fa3051d49a648bf676f8b76"
+    },
+    "B11": {
+      "commit": "b743ce3f1f1e94c349b175cd6593bc263463b33b",
+      "committerUTC": "2024-06-25T08:50:11Z",
+      "tree": "d6efbc011d95d8fc641c39be1d1b3fa35a549e24"
+    },
+    "B12": {
+      "commit": "398c9364aad5261c1ecd90ac3ab2df89b65c45e3",
+      "committerUTC": "2024-07-24T07:15:36Z",
+      "tree": "b84e57628092aba1f8c9b21285eeaf742ba978a6"
+    },
+    "B13": {
+      "commit": "020c0459e37d1f9d635c1cff86dd1099ab1383fa",
+      "committerUTC": "2024-10-11T08:08:57Z",
+      "tree": "0e6c0ef562c0853ac088d95d3e593eae98cc3ccc"
+    },
+    "B14": {
+      "commit": "44ebc6c17a00bd24db3240141a78091528dcebbb",
+      "committerUTC": "2025-03-25T08:49:21Z",
+      "tree": "e5d196e10a66641c445842e262f3c38082d07821"
+    },
+    "B15": {
+      "commit": "bf3ac733f8aaf93ed88ca0ad2dcddd051166e4e1",
+      "committerUTC": "2025-05-15T07:57:50Z",
+      "tree": "5022f9c3e81aa203ca71f4f3782d48d8448fdfed"
+    },
+    "B16": {
+      "commit": "34618f607f8356cf147dde6a69fae150bd53d5bf",
+      "committerUTC": "2025-09-25T06:03:11Z",
+      "tree": "10d91c12315ebdfbc2b2772cc4de6f719310c310"
+    },
+    "B17": {
+      "commit": "041881a02475638b19f3d840871b7621cdebd8f8",
+      "committerUTC": "2026-06-15T07:01:30Z",
+      "tree": "fd818d546b2614a54e35f6259dfcc1c5ab13ae5f"
+    },
+    "B18": {
+      "commit": "2620fb411b0c950dd0abfc4e75fe13393a82c632",
+      "committerUTC": "2026-09-10T06:53:39Z",
+      "tree": "da96efcebea169d2e27a1c91daa97a2aeb08d7c3"
+    },
+    "BF": {
+      "commit": "4734d6f3381062757cd183b26438d8394e99e412",
+      "committerUTC": "2024-03-08T07:27:54Z",
+      "tree": "58bd18e8ecd164a6b0debb57ec5facec37deff16"
+    },
+    "BG": {
+      "commit": "1d6ca8f26cf781b5e2f0b09c6b1daf5b20c66751",
+      "committerUTC": "2025-06-18T08:11:00Z",
+      "tree": "ac16188e16df229cc8db6ebbfdcb59c002ec80c9"
+    },
+    "BI": {
+      "commit": "c42bf0157251d60bea593054b9bbe9ec55b0dfd6",
+      "committerUTC": "2022-10-25T06:08:28Z",
+      "tree": "e481d19c512769e9bd9776b1a0fb819b0f0fc1aa"
+    },
+    "BT": {
+      "commit": "2e1acfca207bb9bec5599d74b316158c7fa4f706",
+      "committerUTC": "2025-06-16T06:06:38Z",
+      "tree": "5151bd3b40d880fad7169343b395379646f8d4a9"
+    }
+  }
+}

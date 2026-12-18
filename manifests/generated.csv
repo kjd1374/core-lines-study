@@ -1,0 +1,227 @@
+implementation,source_path,format,generated_code,notes
+A1,AV/parameters/src/aleo_protocol_controls/aleo_protocol_controls.aleo,Aleo,1665,Header L1-10 and sibling build.sh L29-36. Source in leo/src/main.leo
+D1,D1/src/chainparamsseeds.h,C/C++ header,2679,Generator or no-edit marker at line 9
+D1,D1/src/kernel/chainparams.cpp,C++,4,"Activation overrides or alternate sync inputs | Literal bootstraps, headers and checkpoint data | Header sync table, comment at L230 and contrib/devtools/headerssync-params.py"
+D1,D1/src/qt/bitcoinstrings.cpp,C++,280,Generator or no-edit marker at line 5
+D1,D1/src/secp256k1/src/modules/musig/vectors.h,C/C++ header,311,Generator or no-edit marker at line 2
+D1,D1/src/secp256k1/src/precomputed_ecmult.c,C,16452,Generator or no-edit marker at line 1
+D1,D1/src/secp256k1/src/precomputed_ecmult_gen.c,C,1777,Generator or no-edit marker at line 1
+A2,A2/accounts/abi/bind/v2/internal/contracts/db/bindings.go,Go,218,Generator or no-edit marker at line 1
+A2,A2/accounts/abi/bind/v2/internal/contracts/events/bindings.go,Go,126,Generator or no-edit marker at line 1
+A2,A2/accounts/abi/bind/v2/internal/contracts/nested_libraries/bindings.go,Go,341,Generator or no-edit marker at line 1
+A2,A2/accounts/abi/bind/v2/internal/contracts/solc_errors/bindings.go,Go,147,Generator or no-edit marker at line 1
+A2,A2/accounts/abi/bind/v2/internal/contracts/uint256arrayreturn/bindings.go,Go,54,Generator or no-edit marker at line 1
+A2,A2/accounts/usbwallet/trezor/messages-common.pb.go,Go,995,Generator or no-edit marker at line 5
+A2,A2/accounts/usbwallet/trezor/messages-ethereum.pb.go,Go,824,Generator or no-edit marker at line 5
+A2,A2/accounts/usbwallet/trezor/messages-management.pb.go,Go,1873,Generator or no-edit marker at line 5
+A2,A2/accounts/usbwallet/trezor/messages.pb.go,Go,1302,Generator or no-edit marker at line 5
+A2,A2/beacon/engine/gen_blockparams.go,Go,63,Generator or no-edit marker at line 1
+A2,A2/beacon/engine/gen_ed.go,Go,155,Generator or no-edit marker at line 1
+A2,A2/beacon/engine/gen_epe.go,Go,69,Generator or no-edit marker at line 1
+A2,A2/beacon/types/gen_header_json.go,Go,57,Generator or no-edit marker at line 1
+A2,A2/beacon/types/gen_syncaggregate_json.go,Go,42,Generator or no-edit marker at line 1
+A2,A2/cmd/evm/internal/t8ntool/gen_execresult.go,Go,125,Generator or no-edit marker at line 1
+A2,A2/cmd/evm/internal/t8ntool/gen_header.go,Go,156,Generator or no-edit marker at line 1
+A2,A2/cmd/evm/internal/t8ntool/gen_stenv.go,Go,155,Generator or no-edit marker at line 1
+A2,A2/cmd/maliciousvote-submit/slash_indicator.go,Go,136,Generator or no-edit marker at line 1
+A2,A2/core/gen_genesis.go,Go,134,Generator or no-edit marker at line 1
+A2,A2/core/tracing/gen_balance_change_reason_stringer.go,Go,42,Generator or no-edit marker at line 1
+A2,A2/core/tracing/gen_code_change_reason_stringer.go,Go,22,Generator or no-edit marker at line 1
+A2,A2/core/tracing/gen_gas_change_reason_stringer.go,Go,43,Generator or no-edit marker at line 1
+A2,A2/core/tracing/gen_nonce_change_reason_stringer.go,Go,22,Generator or no-edit marker at line 1
+A2,A2/core/types/bal/bal_encoding_rlp_generated.go,Go,249,Generator or no-edit marker at line 1
+A2,A2/core/types/builder/mevpb/mev.pb.go,Go,157,Generator or no-edit marker at line 1
+A2,A2/core/types/builder/mevpb/mev_grpc.pb.go,Go,77,Generator or no-edit marker at line 1
+A2,A2/core/types/gen_access_tuple.go,Go,35,Generator or no-edit marker at line 1
+A2,A2/core/types/gen_account.go,Go,58,Generator or no-edit marker at line 1
+A2,A2/core/types/gen_account_rlp.go,Go,17,Generator or no-edit marker at line 1
+A2,A2/core/types/gen_authorization.go,Go,66,Generator or no-edit marker at line 1
+A2,A2/core/types/gen_header_json.go,Go,176,Generator or no-edit marker at line 1
+A2,A2/core/types/gen_header_rlp.go,Go,105,Generator or no-edit marker at line 1
+A2,A2/core/types/gen_log_json.go,Go,87,Generator or no-edit marker at line 1
+A2,A2/core/types/gen_log_rlp.go,Go,16,Generator or no-edit marker at line 1
+A2,A2/core/types/gen_receipt_json.go,Go,119,Generator or no-edit marker at line 1
+A2,A2/core/types/gen_tx_opts_json.go,Go,50,Generator or no-edit marker at line 1
+A2,A2/core/types/gen_withdrawal_json.go,Go,46,Generator or no-edit marker at line 1
+A2,A2/core/types/gen_withdrawal_rlp.go,Go,13,Generator or no-edit marker at line 1
+A2,A2/crypto/keccak/keccakf_amd64.s,Go assembly,5121,Generator or no-edit marker at line 1
+A2,A2/crypto/secp256k1/libsecp256k1/src/modules/musig/vectors.h,C/C++ header,311,Generator or no-edit marker at line 2
+A2,A2/crypto/secp256k1/libsecp256k1/src/precomputed_ecmult.c,C,16452,Generator or no-edit marker at line 1
+A2,A2/crypto/secp256k1/libsecp256k1/src/precomputed_ecmult_gen.c,C,1777,Generator or no-edit marker at line 1
+A2,A2/eth/ethconfig/gen_config.go,Go,465,Generator or no-edit marker at line 1
+A2,A2/eth/tracers/live/gen_supplyinfoburn.go,Go,40,Generator or no-edit marker at line 1
+A2,A2/eth/tracers/live/gen_supplyinfoissuance.go,Go,40,Generator or no-edit marker at line 1
+A2,A2/eth/tracers/logger/gen_callframe.go,Go,56,Generator or no-edit marker at line 1
+A2,A2/eth/tracers/logger/gen_structlog.go,Go,109,Generator or no-edit marker at line 1
+A2,A2/eth/tracers/native/gen_account_json.go,Go,53,Generator or no-edit marker at line 1
+A2,A2/eth/tracers/native/gen_callframe_json.go,Go,98,Generator or no-edit marker at line 1
+A2,A2/eth/tracers/native/gen_callframewithopcodes_json.go,Go,150,Generator or no-edit marker at line 1
+A2,A2/eth/tracers/native/gen_flatcallaction_json.go,Go,101,Generator or no-edit marker at line 1
+A2,A2/eth/tracers/native/gen_flatcallresult_json.go,Go,46,Generator or no-edit marker at line 1
+A2,A2/ethclient/gen_simulate_block_result.go,Go,71,Generator or no-edit marker at line 1
+A2,A2/ethclient/gen_simulate_call_result.go,Go,58,Generator or no-edit marker at line 1
+A2,A2/ethclient/gethclient/gen_callframe_json.go,Go,95,Generator or no-edit marker at line 1
+A2,A2/ethclient/gethclient/gen_calllog_json.go,Go,52,Generator or no-edit marker at line 1
+A2,A2/p2p/config_toml.go,Go,187,Generator or no-edit marker at line 1
+A2,A2/tests/gen_btheader.go,Go,157,Generator or no-edit marker at line 1
+A2,A2/tests/gen_difficultytest.go,Go,59,Generator or no-edit marker at line 1
+A2,A2/tests/gen_stauthorization.go,Go,66,Generator or no-edit marker at line 1
+A2,A2/tests/gen_stenv.go,Go,76,Generator or no-edit marker at line 1
+A2,A2/tests/gen_sttransaction.go,Go,117,Generator or no-edit marker at line 1
+A2,BF/spectests/structs_encoding.go,Go,5166,Generator or no-edit marker at line 1
+A2,BF/sszgen/testcases/case1_encoding.go,Go,138,Generator or no-edit marker at line 1
+A2,BF/sszgen/testcases/case2_encoding.go,Go,73,Generator or no-edit marker at line 1
+A2,BF/sszgen/testcases/case3_encoding.go,Go,119,Generator or no-edit marker at line 1
+A2,BF/sszgen/testcases/case4_encoding.go,Go,83,Generator or no-edit marker at line 1
+A2,BF/sszgen/testcases/case5_encoding.go,Go,133,Generator or no-edit marker at line 1
+A2,BF/sszgen/testcases/other/case3_encoding.go,Go,34,Generator or no-edit marker at line 1
+A2,BF/sszgen/testcases/time_encoding.go,Go,76,Generator or no-edit marker at line 1
+A2,BF/tests/codetrie_encoding.go,Go,299,Generator or no-edit marker at line 1
+A2,BF/vendor/github.com/klauspost/cpuid/v2/featureid_string.go,Go,171,Generator or no-edit marker at line 1
+A2,BI/proofs.pb.go,Go,4231,Generator or no-edit marker at line 1
+A2,BG/abci/client/mocks/client.go,Go,646,Generator or no-edit marker at line 1
+A2,BG/abci/types/mocks/application.go,Go,191,Generator or no-edit marker at line 1
+A2,BG/abci/types/types.pb.go,Go,17049,Generator or no-edit marker at line 1
+A2,BG/consensus/metrics.gen.go,Go,216,Generator or no-edit marker at line 1
+A2,BG/evidence/mocks/block_store.go,Go,52,Generator or no-edit marker at line 1
+A2,BG/libs/pubsub/query/query.peg.go,Go,1549,Generator or no-edit marker at line 3
+A2,BG/light/rpc/mocks/light_client.go,Go,84,Generator or no-edit marker at line 1
+A2,BG/mempool/metrics.gen.go,Go,61,Generator or no-edit marker at line 1
+A2,BG/mempool/mocks/mempool.go,Go,128,Generator or no-edit marker at line 1
+A2,BG/p2p/metrics.gen.go,Go,67,Generator or no-edit marker at line 1
+A2,BG/p2p/mocks/peer.go,Go,258,Generator or no-edit marker at line 1
+A2,BG/proto/tendermint/blocksync/types.pb.go,Go,1421,Generator or no-edit marker at line 1
+A2,BG/proto/tendermint/consensus/types.pb.go,Go,3250,Generator or no-edit marker at line 1
+A2,BG/proto/tendermint/consensus/wal.pb.go,Go,1450,Generator or no-edit marker at line 1
+A2,BG/proto/tendermint/crypto/keys.pb.go,Go,609,Generator or no-edit marker at line 1
+A2,BG/proto/tendermint/crypto/proof.pb.go,Go,1346,Generator or no-edit marker at line 1
+A2,BG/proto/tendermint/libs/bits/types.pb.go,Go,381,Generator or no-edit marker at line 1
+A2,BG/proto/tendermint/mempool/types.pb.go,Go,511,Generator or no-edit marker at line 1
+A2,BG/proto/tendermint/p2p/conn.pb.go,Go,1191,Generator or no-edit marker at line 1
+A2,BG/proto/tendermint/p2p/pex.pb.go,Go,714,Generator or no-edit marker at line 1
+A2,BG/proto/tendermint/p2p/types.pb.go,Go,1335,Generator or no-edit marker at line 1
+A2,BG/proto/tendermint/privval/types.pb.go,Go,3250,Generator or no-edit marker at line 1
+A2,BG/proto/tendermint/rpc/grpc/types.pb.go,Go,852,Generator or no-edit marker at line 1
+A2,BG/proto/tendermint/state/types.pb.go,Go,2121,Generator or no-edit marker at line 1
+A2,BG/proto/tendermint/statesync/types.pb.go,Go,1539,Generator or no-edit marker at line 1
+A2,BG/proto/tendermint/store/types.pb.go,Go,307,Generator or no-edit marker at line 1
+A2,BG/proto/tendermint/types/block.pb.go,Go,461,Generator or no-edit marker at line 1
+A2,BG/proto/tendermint/types/canonical.pb.go,Go,1312,Generator or no-edit marker at line 1
+A2,BG/proto/tendermint/types/events.pb.go,Go,359,Generator or no-edit marker at line 1
+A2,BG/proto/tendermint/types/evidence.pb.go,Go,1319,Generator or no-edit marker at line 1
+A2,BG/proto/tendermint/types/params.pb.go,Go,1727,Generator or no-edit marker at line 1
+A2,BG/proto/tendermint/types/types.pb.go,Go,4613,Generator or no-edit marker at line 1
+A2,BG/proto/tendermint/types/validator.pb.go,Go,1106,Generator or no-edit marker at line 1
+A2,BG/proto/tendermint/version/types.pb.go,Go,532,Generator or no-edit marker at line 1
+A2,BG/proto/tendermint/votepool/types.pb.go,Go,651,Generator or no-edit marker at line 1
+A2,BG/proxy/metrics.gen.go,Go,26,Generator or no-edit marker at line 1
+A2,BG/proxy/mocks/app_conn_consensus.go,Go,152,Generator or no-edit marker at line 1
+A2,BG/proxy/mocks/app_conn_eth_query.go,Go,46,Generator or no-edit marker at line 1
+A2,BG/proxy/mocks/app_conn_mempool.go,Go,84,Generator or no-edit marker at line 1
+A2,BG/proxy/mocks/app_conn_prefetch.go,Go,41,Generator or no-edit marker at line 1
+A2,BG/proxy/mocks/app_conn_query.go,Go,82,Generator or no-edit marker at line 1
+A2,BG/proxy/mocks/app_conn_snapshot.go,Go,100,Generator or no-edit marker at line 1
+A2,BG/proxy/mocks/client_creator.go,Go,36,Generator or no-edit marker at line 1
+A2,BG/rpc/client/mocks/client.go,Go,668,Generator or no-edit marker at line 1
+A2,BG/rpc/grpc/types.pb.go,Go,852,Generator or no-edit marker at line 1
+A2,BG/scripts/metricsgen/testdata/basic/metrics.gen.go,Go,25,Generator or no-edit marker at line 1
+A2,BG/scripts/metricsgen/testdata/commented/metrics.gen.go,Go,25,Generator or no-edit marker at line 1
+A2,BG/scripts/metricsgen/testdata/tags/metrics.gen.go,Go,48,Generator or no-edit marker at line 1
+A2,BG/state/indexer/mocks/block_indexer.go,Go,64,Generator or no-edit marker at line 1
+A2,BG/state/metrics.gen.go,Go,67,Generator or no-edit marker at line 1
+A2,BG/state/mocks/block_store.go,Go,183,Generator or no-edit marker at line 1
+A2,BG/state/mocks/evidence_pool.go,Go,60,Generator or no-edit marker at line 1
+A2,BG/state/mocks/store.go,Go,220,Generator or no-edit marker at line 1
+A2,BG/state/txindex/mocks/tx_indexer.go,Go,77,Generator or no-edit marker at line 1
+A2,BG/statesync/mocks/state_provider.go,Go,72,Generator or no-edit marker at line 1
+A2,BG/test/loadtime/payload/payload.pb.go,Go,169,Generator or no-edit marker at line 1
+A2,BT/abci/types/types.pb.go,Go,14870,Generator or no-edit marker at line 1
+A2,BT/abci/types/typespb_test.go,Go,4620,Generator or no-edit marker at line 1
+A2,BT/benchmarks/proto/test.pb.go,Go,1380,Generator or no-edit marker at line 1
+A2,BT/crypto/merkle/merkle.pb.go,Go,753,Generator or no-edit marker at line 1
+A2,BT/libs/common/types.pb.go,Go,733,Generator or no-edit marker at line 1
+A2,BT/libs/common/typespb_test.go,Go,251,Generator or no-edit marker at line 1
+A2,BT/libs/db/remotedb/proto/defs.pb.go,Go,777,Generator or no-edit marker at line 1
+A2,BT/rpc/grpc/types.pb.go,Go,1095,Generator or no-edit marker at line 1
+A2,BT/rpc/grpc/typespb_test.go,Go,488,Generator or no-edit marker at line 1
+A2,BT/types/proto3/block.pb.go,Go,350,Generator or no-edit marker at line 1
+A2,B08/contracts/BSCValidatorSet.sol,Solidity,882,"Rendered by generate-validatorset.js at lines 10, 16, 49, 50. Prefer contracts/BSCValidatorSet.template"
+A2,B08/contracts/CrossChain.sol,Solidity,442,"Rendered by generate-crosschain.js at lines 10, 16, 39, 40. Prefer contracts/CrossChain.template"
+A2,B08/contracts/RelayerHub.sol,Solidity,147,"Rendered by generate-relayerhub.js at lines 9, 15, 30, 31. Prefer contracts/RelayerHub.template"
+A2,B08/contracts/RelayerIncentivize.sol,Solidity,195,"Rendered by generate-relayerincentivizecontract.js at lines 10, 16, 58, 59. Prefer contracts/RelayerIncentivize.template"
+A2,B08/contracts/SlashIndicator.sol,Solidity,272,"Rendered by generate-slash.js at lines 9, 15, 29, 30. Prefer contracts/SlashIndicator.template"
+A2,B08/contracts/Staking.sol,Solidity,588,"Rendered by generate-staking.js at lines 9, 15, 29, 30. Prefer contracts/Staking.template"
+A2,B08/contracts/System.sol,Solidity,77,"Rendered by generate-system.js at lines 9, 15, 37, 38. Prefer contracts/System.template"
+A2,B08/contracts/SystemReward.sol,Solidity,74,"Rendered by generate-systemReward.js at lines 9, 15, 27, 28. Prefer contracts/SystemReward.template"
+A2,B08/contracts/TendermintLightClient.sol,Solidity,196,"Rendered by generate-tendermintlightclient.js at lines 10, 16, 39, 40. Prefer contracts/TendermintLightClient.template"
+A2,B08/contracts/TokenHub.sol,Solidity,595,"Rendered by generate-tokenhub.js at lines 10, 16, 49, 50. Prefer contracts/TokenHub.template"
+A2,B07/contracts/BSCValidatorSet.sol,Solidity,823,"Rendered by generate-validatorset.js at lines 10, 16, 49, 50. Prefer contracts/BSCValidatorSet.template"
+A2,B07/contracts/CrossChain.sol,Solidity,442,"Rendered by generate-crosschain.js at lines 10, 16, 39, 40. Prefer contracts/CrossChain.template"
+A2,B07/contracts/RelayerHub.sol,Solidity,147,"Rendered by generate-relayerhub.js at lines 9, 15, 30, 31. Prefer contracts/RelayerHub.template"
+A2,B07/contracts/RelayerIncentivize.sol,Solidity,195,"Rendered by generate-relayerincentivizecontract.js at lines 10, 16, 58, 59. Prefer contracts/RelayerIncentivize.template"
+A2,B07/contracts/SlashIndicator.sol,Solidity,271,"Rendered by generate-slash.js at lines 9, 15, 29, 30. Prefer contracts/SlashIndicator.template"
+A2,B07/contracts/Staking.sol,Solidity,588,"Rendered by generate-staking.js at lines 9, 15, 29, 30. Prefer contracts/Staking.template"
+A2,B07/contracts/System.sol,Solidity,77,"Rendered by generate-system.js at lines 9, 15, 37, 38. Prefer contracts/System.template"
+A2,B07/contracts/SystemReward.sol,Solidity,74,"Rendered by generate-systemReward.js at lines 9, 15, 27, 28. Prefer contracts/SystemReward.template"
+A2,B07/contracts/TendermintLightClient.sol,Solidity,196,"Rendered by generate-tendermintlightclient.js at lines 10, 16, 39, 40. Prefer contracts/TendermintLightClient.template"
+A2,B07/contracts/TokenHub.sol,Solidity,595,"Rendered by generate-tokenhub.js at lines 10, 16, 49, 50. Prefer contracts/TokenHub.template"
+A2,B06/contracts/BSCValidatorSet.sol,Solidity,696,"Rendered by generate-validatorset.js at lines 10, 16, 49, 50. Prefer contracts/BSCValidatorSet.template"
+A2,B06/contracts/CrossChain.sol,Solidity,443,"Rendered by generate-crosschain.js at lines 10, 16, 39, 40. Prefer contracts/CrossChain.template"
+A2,B06/contracts/RelayerHub.sol,Solidity,75,"Rendered by generate-relayerhub.js at lines 9, 15, 29, 30. Prefer contracts/RelayerHub.template"
+A2,B06/contracts/RelayerIncentivize.sol,Solidity,195,"Rendered by generate-relayerincentivizecontract.js at lines 10, 16, 58, 59. Prefer contracts/RelayerIncentivize.template"
+A2,B06/contracts/SlashIndicator.sol,Solidity,171,"Rendered by generate-slash.js at lines 9, 15, 29, 30. Prefer contracts/SlashIndicator.template"
+A2,B06/contracts/Staking.sol,Solidity,588,"Rendered by generate-staking.js at lines 9, 15, 29, 30. Prefer contracts/Staking.template"
+A2,B06/contracts/System.sol,Solidity,81,"Rendered by generate-system.js at lines 9, 15, 38, 39. Prefer contracts/System.template"
+A2,B06/contracts/SystemReward.sol,Solidity,45,"Rendered by generate-systemReward.js at lines 9, 15, 27, 28. Prefer contracts/SystemReward.template"
+A2,B06/contracts/TendermintLightClient.sol,Solidity,196,"Rendered by generate-tendermintlightclient.js at lines 10, 16, 39, 40. Prefer contracts/TendermintLightClient.template"
+A2,B06/contracts/TokenHub.sol,Solidity,594,"Rendered by generate-tokenhub.js at lines 10, 16, 49, 50. Prefer contracts/TokenHub.template"
+A2,B05/contracts/BSCValidatorSet.sol,Solidity,696,"Rendered by generate-validatorset.js at lines 10, 16, 49, 50. Prefer contracts/BSCValidatorSet.template"
+A2,B05/contracts/CrossChain.sol,Solidity,272,"Rendered by generate-crosschain.js at lines 10, 16, 39, 40. Prefer contracts/CrossChain.template"
+A2,B05/contracts/RelayerHub.sol,Solidity,75,"Rendered by generate-relayerhub.js at lines 9, 15, 29, 30. Prefer contracts/RelayerHub.template"
+A2,B05/contracts/RelayerIncentivize.sol,Solidity,195,"Rendered by generate-relayerincentivizecontract.js at lines 10, 16, 58, 59. Prefer contracts/RelayerIncentivize.template"
+A2,B05/contracts/SlashIndicator.sol,Solidity,168,"Rendered by generate-slash.js at lines 9, 15, 29, 30. Prefer contracts/SlashIndicator.template"
+A2,B05/contracts/Staking.sol,Solidity,588,"Rendered by generate-staking.js at lines 9, 15, 29, 30. Prefer contracts/Staking.template"
+A2,B05/contracts/System.sol,Solidity,81,"Rendered by generate-system.js at lines 9, 15, 38, 39. Prefer contracts/System.template"
+A2,B05/contracts/SystemReward.sol,Solidity,45,"Rendered by generate-systemReward.js at lines 9, 15, 27, 28. Prefer contracts/SystemReward.template"
+A2,B05/contracts/TendermintLightClient.sol,Solidity,196,"Rendered by generate-tendermintlightclient.js at lines 10, 16, 39, 40. Prefer contracts/TendermintLightClient.template"
+A2,B05/contracts/TokenHub.sol,Solidity,510,"Rendered by generate-tokenhub.js at lines 10, 16, 49, 50. Prefer contracts/TokenHub.template"
+A2,B04/contracts/BSCValidatorSet.sol,Solidity,696,"Rendered by generate-validatorset.js at lines 10, 16, 49, 50. Prefer contracts/BSCValidatorSet.template"
+A2,B04/contracts/CrossChain.sol,Solidity,272,"Rendered by generate-crosschain.js at lines 10, 16, 39, 40. Prefer contracts/CrossChain.template"
+A2,B04/contracts/RelayerHub.sol,Solidity,75,"Rendered by generate-relayerhub.js at lines 9, 15, 29, 30. Prefer contracts/RelayerHub.template"
+A2,B04/contracts/RelayerIncentivize.sol,Solidity,195,"Rendered by generate-relayerincentivizecontract.js at lines 10, 16, 58, 59. Prefer contracts/RelayerIncentivize.template"
+A2,B04/contracts/SlashIndicator.sol,Solidity,168,"Rendered by generate-slash.js at lines 9, 15, 29, 30. Prefer contracts/SlashIndicator.template"
+A2,B04/contracts/Staking.sol,Solidity,588,"Rendered by generate-staking.js at lines 9, 15, 29, 30. Prefer contracts/Staking.template"
+A2,B04/contracts/System.sol,Solidity,81,"Rendered by generate-system.js at lines 9, 15, 38, 39. Prefer contracts/System.template"
+A2,B04/contracts/SystemReward.sol,Solidity,45,"Rendered by generate-systemReward.js at lines 9, 15, 27, 28. Prefer contracts/SystemReward.template"
+A2,B04/contracts/TendermintLightClient.sol,Solidity,196,"Rendered by generate-tendermintlightclient.js at lines 10, 16, 39, 40. Prefer contracts/TendermintLightClient.template"
+A2,B04/contracts/TokenHub.sol,Solidity,510,"Rendered by generate-tokenhub.js at lines 10, 16, 49, 50. Prefer contracts/TokenHub.template"
+A2,B03/contracts/BSCValidatorSet.sol,Solidity,696,"Rendered by generate-validatorset.js at lines 10, 16, 49, 50. Prefer contracts/BSCValidatorSet.template"
+A2,B03/contracts/CrossChain.sol,Solidity,263,"Rendered by generate-crosschain.js at lines 10, 16, 39, 40. Prefer contracts/CrossChain.template"
+A2,B03/contracts/RelayerIncentivize.sol,Solidity,195,"Rendered by generate-relayerincentivizecontract.js at lines 10, 16, 58, 59. Prefer contracts/RelayerIncentivize.template"
+A2,B03/contracts/SlashIndicator.sol,Solidity,168,"Rendered by generate-slash.js at lines 9, 15, 29, 30. Prefer contracts/SlashIndicator.template"
+A2,B03/contracts/System.sol,Solidity,75,"Rendered by generate-system.js at lines 9, 15, 33, 34. Prefer contracts/System.template"
+A2,B03/contracts/SystemReward.sol,Solidity,45,"Rendered by generate-systemReward.js at lines 9, 15, 27, 28. Prefer contracts/SystemReward.template"
+A2,B03/contracts/TendermintLightClient.sol,Solidity,196,"Rendered by generate-tendermintlightclient.js at lines 10, 16, 39, 40. Prefer contracts/TendermintLightClient.template"
+A2,B03/contracts/TokenHub.sol,Solidity,503,"Rendered by generate-tokenhub.js at lines 10, 16, 49, 50. Prefer contracts/TokenHub.template"
+A2,B02/contracts/BSCValidatorSet.sol,Solidity,446,"Rendered by generate-validatorset.js at lines 10, 16, 49, 50. Prefer contracts/BSCValidatorSet.template"
+A2,B02/contracts/CrossChain.sol,Solidity,263,"Rendered by generate-crosschain.js at lines 10, 16, 39, 40. Prefer contracts/CrossChain.template"
+A2,B02/contracts/RelayerIncentivize.sol,Solidity,195,"Rendered by generate-relayerincentivizecontract.js at lines 10, 16, 58, 59. Prefer contracts/RelayerIncentivize.template"
+A2,B02/contracts/SlashIndicator.sol,Solidity,159,"Rendered by generate-slash.js at lines 9, 15, 29, 30. Prefer contracts/SlashIndicator.template"
+A2,B02/contracts/System.sol,Solidity,75,"Rendered by generate-system.js at lines 9, 15, 33, 34. Prefer contracts/System.template"
+A2,B02/contracts/SystemReward.sol,Solidity,45,"Rendered by generate-systemReward.js at lines 9, 15, 27, 28. Prefer contracts/SystemReward.template"
+A2,B02/contracts/TendermintLightClient.sol,Solidity,196,"Rendered by generate-tendermintlightclient.js at lines 10, 16, 39, 40. Prefer contracts/TendermintLightClient.template"
+A2,B02/contracts/TokenHub.sol,Solidity,503,"Rendered by generate-tokenhub.js at lines 10, 16, 49, 50. Prefer contracts/TokenHub.template"
+A2,B01/contracts/BSCValidatorSet.sol,Solidity,422,"Rendered by generate-validatorset.js at lines 10, 16, 32, 33. Prefer contracts/BSCValidatorSet.template"
+A2,B01/contracts/CrossChain.sol,Solidity,263,"Rendered by generate-crosschain.js at lines 10, 16, 39, 40. Prefer contracts/CrossChain.template"
+A2,B01/contracts/RelayerIncentivize.sol,Solidity,195,"Rendered by generate-relayerincentivizecontract.js at lines 10, 16, 58, 59. Prefer contracts/RelayerIncentivize.template"
+A2,B01/contracts/SlashIndicator.sol,Solidity,159,"Rendered by generate-slash.js at lines 9, 15, 29, 30. Prefer contracts/SlashIndicator.template"
+A2,B01/contracts/System.sol,Solidity,75,"Rendered by generate-system.js at lines 9, 15, 33, 34. Prefer contracts/System.template"
+A2,B01/contracts/SystemReward.sol,Solidity,45,"Rendered by generate-systemReward.js at lines 9, 15, 27, 28. Prefer contracts/SystemReward.template"
+A2,B01/contracts/TendermintLightClient.sol,Solidity,196,"Rendered by generate-tendermintlightclient.js at lines 10, 16, 39, 40. Prefer contracts/TendermintLightClient.template"
+A2,B01/contracts/TokenHub.sol,Solidity,503,"Rendered by generate-tokenhub.js at lines 10, 16, 49, 50. Prefer contracts/TokenHub.template"
+C2,C2/chia/_tests/util/protocol_messages_json.py,Python,2760,Generator or no-edit marker at line 2
+C2,C2/chia/_tests/util/test_network_protocol_files.py,Python,482,Generator or no-edit marker at line 2
+C2,C2/chia/_tests/util/test_network_protocol_json.py,Python,276,Generator or no-edit marker at line 2
+C2,CV/src/pprods.h,C/C++ header,385,Generator or no-edit marker at line 4
+C2,CQ/chia_puzzles_py/programs.py,Python,376,Generator or no-edit marker at line 1
+C2,CQ/src/programs.rs,Rust,197,Generator or no-edit marker at line 1

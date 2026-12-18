@@ -1,0 +1,20 @@
+{
+  "artifacts": {
+    "A1.csv": "84fd410c1a82e7a5505e07e007015ffe4729120c8aa0ba66e5d8f867d2947037",
+    "A1.jsonl.gz": "78413f055cc6379609d285eb1568d236f6b01dee19eeb9b5cde50ed5cde224d2"
+  },
+  "implementation": "A1",
+  "jsonl_sha256": "6dd845b69579e17bd12430f1a764a9f1e07f0998bfa6a1a2b7b0ae4050d2ac78",
+  "snapshots": {
+    "A1": {
+      "commit": "25b224eee64f7c569223a4b577ae5d30e0b4b77f",
+      "committerUTC": "2026-12-17T16:15:15Z",
+      "tree": "575ca0b80f543d8579a27559cd99343b9fb27fef"
+    },
+    "AV": {
+      "commit": "fb3aea174d9283bfe78f0de0739e0cf862af28f2",
+      "committerUTC": "2026-12-17T02:41:14Z",
+      "tree": "1d8198eda8f73218f4cebb431a7d55a01ac9c0b0"
+    }
+  }
+}

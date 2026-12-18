@@ -1,0 +1,20 @@
+{
+  "artifacts": {
+    "AT.csv": "9366f1689df14ccba77e1c7db334eec4c707e965c4b1f71031faaac604d93028",
+    "AT.jsonl.gz": "f5c04addc231bd580208241aade055ae963f37e9983278ddd5a02d6367a9e412"
+  },
+  "implementation": "AT",
+  "jsonl_sha256": "fe86f15d511557ba965e5229b86f61061be8d7c3e3eaee6d80975de1fd7a2f7a",
+  "snapshots": {
+    "AT": {
+      "commit": "575cfc2f77ad3c699e255f1f8ae732f92acebdf5",
+      "committerUTC": "2026-12-17T20:34:44Z",
+      "tree": "f9c322da9f87ef62156bfb6896300f4fbf9f0270"
+    },
+    "ATC": {
+      "commit": "979b0103a6c8b554848be5fbd271fc88037e7df7",
+      "committerUTC": "2026-09-08T19:40:59Z",
+      "tree": "c44a78f6ebe05232e4deceafdc84bc6d05c58814"
+    }
+  }
+}

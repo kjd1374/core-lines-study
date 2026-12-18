@@ -1,0 +1,392 @@
+{
+  "artifacts": {
+    "C2.csv": "a7df41c34660af712053307d01292d0faf883106e898f1a02677395cc6f00f49",
+    "C2.jsonl.gz": "07837a7e07bb50466e0da86685c32f9fe43892fe62a881605f2ad724ab336b38"
+  },
+  "implementation": "C2",
+  "jsonl_sha256": "1bdf5e9219f7bb7937c6d239da326c1a3c2f42e30dc49647e65c25abbad5d23b",
+  "snapshots": {
+    "C2": {
+      "commit": "16fe07f9170eca3f93e40ce1fadbb144080016bb",
+      "committerUTC": "2026-12-18T00:44:59Z",
+      "tree": "b1f3c5bf4789d0d8ff056a2cf9de5483e5701f5b"
+    },
+    "C52": {
+      "commit": "570bc9b39651c25a110d073aa380a2761cda7765",
+      "committerUTC": "2026-10-22T13:57:30Z",
+      "tree": "6cc1bb13fca7026772c156e272a47e5d8ed2a173"
+    },
+    "C55": {
+      "commit": "f13ea15aa8261c3b74747d1db9beb48485f920aa",
+      "committerUTC": "2026-11-19T14:17:46Z",
+      "tree": "47adc5f1c8315b30141dca08df8e0a9ca911a4cd"
+    },
+    "CB": {
+      "commit": "312c92c055a9c8f27689918f8eba8dcde2e4d69a",
+      "committerUTC": "2025-11-06T18:10:29Z",
+      "tree": "7a12e3136f33c37e7e3e5ce186003b95b829ad2f"
+    },
+    "CL": {
+      "commit": "00c47c9bb7f1e637d37b908e6de80cc7efca3bb6",
+      "committerUTC": "2025-09-17T17:19:57Z",
+      "tree": "08899c1e5cd3b2c0bef865fd26c7358f76ad00d0"
+    },
+    "CM": {
+      "commit": "6bffae11e26833582447c2378c5c4dbaff48574e",
+      "committerUTC": "2026-12-03T14:06:36Z",
+      "tree": "1ab960e4a967eca22ff86366ffb3f18cfb543cef"
+    },
+    "CP": {
+      "commit": "5e387b7f1b63443c3d18787a06b776a3164f6b15",
+      "committerUTC": "2025-11-05T17:39:55Z",
+      "tree": "70ec4b29c40de211cf953647f05a36b019b9bf80"
+    },
+    "CQ": {
+      "commit": "6064a10855289d88c9b3752609059871bf5f5769",
+      "committerUTC": "2025-01-08T18:15:43Z",
+      "tree": "8cffb1a0e9b5ec667d6a903f12139d791452289a"
+    },
+    "CR": {
+      "commit": "381c52caf7523e15ca3589fce69f82dc2e1fde90",
+      "committerUTC": "2026-12-03T19:42:19Z",
+      "tree": "9aa79c13e66bbb3c678bb3003a482f424faa2e39"
+    },
+    "CV": {
+      "commit": "b72bae6f1d013183c7d89a9e5aeef7f8215b26e9",
+      "committerUTC": "2026-11-09T12:03:59Z",
+      "tree": "3653a3eedfa2c5b90399e3d54ee123e5cfaa56f4"
+    },
+    "CZ": {
+      "archiveSHA256": "2820cbb13340c1502335490d38d45b8efc8f3947a93ff0a80ecbd6f1921cc2cf",
+      "commit": "077c692b51a32cde748e6a8f1ccefe5354c81fa8",
+      "committerUTC": "2026-11-18T23:52:15Z",
+      "gitMatches": {
+        "Cargo.toml.orig": [
+          "crates/chia-pos2/Cargo.toml",
+          "0e2213618eb3fee16ef2723d30c4cbc4af99369e"
+        ],
+        "benches/pos2_bench.rs": [
+          "crates/chia-pos2/benches/pos2_bench.rs",
+          "3e06220e5d4c7b19f07481af5064230186642e81"
+        ],
+        "build.rs": [
+          "crates/chia-pos2/build.rs",
+          "e63659e3f0dc8a280ff64be911211cd212c3cad8"
+        ],
+        "cpp/CMakeLists.txt": [
+          "src/CMakeLists.txt",
+          "ff2b9f6fdb382da8477eecc1f188f8e606027496"
+        ],
+        "cpp/api.cpp": [
+          "src/api.cpp",
+          "7fea86182ca0df65346af9dc25b205acf08d4d30"
+        ],
+        "cpp/common/BitReader.hpp": [
+          "src/common/BitReader.hpp",
+          "5ee891b384bd46c0fb0d56ae93e50dfaa3475fff"
+        ],
+        "cpp/common/ParallelForRange.hpp": [
+          "src/common/ParallelForRange.hpp",
+          "5e30dbc3fce863b5f88acc199b8012925e34167f"
+        ],
+        "cpp/common/Timer.hpp": [
+          "src/common/Timer.hpp",
+          "15ef955cca09be4f04b3234e15b5b258e9e74083"
+        ],
+        "cpp/common/Utils.hpp": [
+          "src/common/Utils.hpp",
+          "8b4ac096faabe2a097f7d504fb692ec94afc63b3"
+        ],
+        "cpp/common/thread.hpp": [
+          "src/common/thread.hpp",
+          "73c96facfd674a4249ad358f0ffbe49a54445b61"
+        ],
+        "cpp/libpos2/CMakeLists.txt": [
+          "src/libpos2/CMakeLists.txt",
+          "4c80a03941a00b649cc2f836c919be369187c761"
+        ],
+        "cpp/libpos2/libpos2.cpp": [
+          "src/libpos2/libpos2.cpp",
+          "3cf01d19cabbbf5287b9604d2f93d25e33b3cdfb"
+        ],
+        "cpp/plot/ChunkCompression.hpp": [
+          "src/plot/ChunkCompression.hpp",
+          "30f8495a818bd3d975a94d95dd9c4e6de3b805d6"
+        ],
+        "cpp/plot/LayoutPlanner.hpp": [
+          "src/plot/LayoutPlanner.hpp",
+          "7e00f60a31fc63f62f15a34b1bf24c442e383001"
+        ],
+        "cpp/plot/PlotData.hpp": [
+          "src/plot/PlotData.hpp",
+          "438e0d8f6f0a41e430f370ed2a873128e869811f"
+        ],
+        "cpp/plot/PlotFile.hpp": [
+          "src/plot/PlotFile.hpp",
+          "2bd149a68e43fca700c3c527e78d7f2fcc4648a3"
+        ],
+        "cpp/plot/PlotIO.hpp": [
+          "src/plot/PlotIO.hpp",
+          "100f6e455d3fb16f6b93bbc161a1d51b52e9009e"
+        ],
+        "cpp/plot/PlotLayout.hpp": [
+          "src/plot/PlotLayout.hpp",
+          "eadcd668fe437881a50cd0d90daaa98a03bb46c3"
+        ],
+        "cpp/plot/Plotter.hpp": [
+          "src/plot/Plotter.hpp",
+          "63af6f46879d4faf92ac7fff478de05019ed96a1"
+        ],
+        "cpp/plot/Progress.hpp": [
+          "src/plot/Progress.hpp",
+          "fa33f6b15d6668c13432827fede50c346126a5dd"
+        ],
+        "cpp/plot/RadixSort.hpp": [
+          "src/plot/RadixSort.hpp",
+          "0dc86bcf08c91398df60f90e963da1d68428277f"
+        ],
+        "cpp/plot/TableConstructorGeneric.hpp": [
+          "src/plot/TableConstructorGeneric.hpp",
+          "d45229e09c89bc29c24f665b0c809d6395cbab1f"
+        ],
+        "cpp/pos/BlakeHash.hpp": [
+          "src/pos/BlakeHash.hpp",
+          "112b7640d07b9341bdaf18426d125ae83da79e96"
+        ],
+        "cpp/pos/ChachaHash.hpp": [
+          "src/pos/ChachaHash.hpp",
+          "a3eae4596aecf7b2878becc4b3188b7802272769"
+        ],
+        "cpp/pos/Chainer.hpp": [
+          "src/pos/Chainer.hpp",
+          "ee71bcaaa87c4b1d048b6e872589fcc6108ac3fa"
+        ],
+        "cpp/pos/FeistelCipher.hpp": [
+          "src/pos/FeistelCipher.hpp",
+          "416cf8442dc989b920406657715402a0f648febf"
+        ],
+        "cpp/pos/ProofConstants.hpp": [
+          "src/pos/ProofConstants.hpp",
+          "72ec769089c510550784467ea8c68a5e0f649fd4"
+        ],
+        "cpp/pos/ProofCore.hpp": [
+          "src/pos/ProofCore.hpp",
+          "4cf1a831d13deedeb94a57355a89f3e2a2a35cd2"
+        ],
+        "cpp/pos/ProofFragment.hpp": [
+          "src/pos/ProofFragment.hpp",
+          "f83bb5fad1dc5508737e99f574661e224b821e8e"
+        ],
+        "cpp/pos/ProofHashing.hpp": [
+          "src/pos/ProofHashing.hpp",
+          "d0cbef5b0eef5b5f2ea5378f3b7f1998d88f23f5"
+        ],
+        "cpp/pos/ProofParams.hpp": [
+          "src/pos/ProofParams.hpp",
+          "2f547a6ccf7afe29c5244817cfe108daaa9a7bff"
+        ],
+        "cpp/pos/ProofValidator.hpp": [
+          "src/pos/ProofValidator.hpp",
+          "5b6333f023e161edb5dfc82cce2969b49f5da457"
+        ],
+        "cpp/pos/aes/AesHash.hpp": [
+          "src/pos/aes/AesHash.hpp",
+          "95cea542487f6a406b4a2fad4e76cd90299aeb2b"
+        ],
+        "cpp/pos/aes/endian.h": [
+          "src/pos/aes/endian.h",
+          "80b75f4d8b1a8d013b04364a402a089677280380"
+        ],
+        "cpp/pos/aes/intrin_portable.h": [
+          "src/pos/aes/intrin_portable.h",
+          "a2a9d14b8b5e2e49e87e6ec52dab708935d4af20"
+        ],
+        "cpp/pos/aes/soft_aes.hpp": [
+          "src/pos/aes/soft_aes.hpp",
+          "4b3834d2c93eb8edd8a81e4430d106013da99c05"
+        ],
+        "cpp/pos/sha/sha256.c": [
+          "src/pos/sha/sha256.c",
+          "03524fb313369b8fc39aca2012fb14ee4a1176ee"
+        ],
+        "cpp/pos/sha/sha256.h": [
+          "src/pos/sha/sha256.h",
+          "4cbbbf33f486c265633b287ded6716fcc669100d"
+        ],
+        "cpp/pos/sha/sha256.hpp": [
+          "src/pos/sha/sha256.hpp",
+          "4bb64b7936782ecf6bc38b42ec30c73ba1420a5b"
+        ],
+        "cpp/prove/Prover.hpp": [
+          "src/prove/Prover.hpp",
+          "6d53bf5d5ce0e3187dd33e083bba8a1046736b11"
+        ],
+        "cpp/solve/ParallelRadixSort.hpp": [
+          "src/solve/ParallelRadixSort.hpp",
+          "728608d19989a8b435d7f338e671410b1edb6efc"
+        ],
+        "cpp/solve/ProofSolverTimings.hpp": [
+          "src/solve/ProofSolverTimings.hpp",
+          "68a6048f4a949311c36093fca73561101ad63814"
+        ],
+        "cpp/solve/Solver.hpp": [
+          "src/solve/Solver.hpp",
+          "dc43da412b3e54170571e7f2abba325d04bf9c3d"
+        ],
+        "cpp/tools/analytics/CMakeLists.txt": [
+          "src/tools/analytics/CMakeLists.txt",
+          "7c9d7cceb2700428c10bb52a8514998d06a087ee"
+        ],
+        "cpp/tools/analytics/DiskBench.hpp": [
+          "src/tools/analytics/DiskBench.hpp",
+          "d5472e0e6df9cfd35ca118eece70951b2cdcbe8c"
+        ],
+        "cpp/tools/analytics/analytics_main.cpp": [
+          "src/tools/analytics/analytics_main.cpp",
+          "bccd6dba67b35c592acdc44b9e1d5c28a5d39ece"
+        ],
+        "cpp/tools/plotter/CMakeLists.txt": [
+          "src/tools/plotter/CMakeLists.txt",
+          "78c6c8cc7e36aafb9ae38e34c5d6d108a3491f9c"
+        ],
+        "cpp/tools/plotter/plotter_main.cpp": [
+          "src/tools/plotter/plotter_main.cpp",
+          "c4fb8a91c82bb9b7ec7e3a12adddab50f267c7cd"
+        ],
+        "cpp/tools/prover/CMakeLists.txt": [
+          "src/tools/prover/CMakeLists.txt",
+          "88df610925b8b0a92e2d12e03b03f91431d08285"
+        ],
+        "cpp/tools/prover/prover_main.cpp": [
+          "src/tools/prover/prover_main.cpp",
+          "3c803ba55b71bd90c195298d754e1dc6f03af9ff"
+        ],
+        "cpp/tools/solver/CMakeLists.txt": [
+          "src/tools/solver/CMakeLists.txt",
+          "149378712edae814d037bd28c5296aa606927926"
+        ],
+        "cpp/tools/solver/solver_main.cpp": [
+          "src/tools/solver/solver_main.cpp",
+          "c0a51bfe3282a96146a1c22c8d4e100b625197c5"
+        ],
+        "fse/.clang_complete": [
+          "lib/fse/.clang_complete",
+          "993f2b42e7f24290747eb8dc1178a4c1e14dca5e"
+        ],
+        "fse/.gitignore": [
+          "lib/fse/.gitignore",
+          "9e25016dcc1642ae72c15f4bde018d3489e9002e"
+        ],
+        "fse/CMakeLists.txt": [
+          "lib/fse/CMakeLists.txt",
+          "b4e57dcfd6b6c09837c5ccf0a81001e256b11171"
+        ],
+        "fse/LICENSE": [
+          "lib/fse/LICENSE",
+          "e746450518643324f0c6950f425852a5fddcab91"
+        ],
+        "fse/README.md": [
+          "lib/fse/README.md",
+          "9e32b690f8eb8555c5e71966087fe499b5b3f5f2"
+        ],
+        "fse/commit": [
+          "lib/fse/commit",
+          "c38aee34f95a34c9dcb998ba52f276b62ba444ed"
+        ],
+        "fse/fse/Archives/hufx6.h": [
+          "lib/fse/fse/Archives/hufx6.h",
+          "3d6fa49cca462f91964bddb9ce7f2825db46af12"
+        ],
+        "fse/fse/Archives/hufx6_decompress.c": [
+          "lib/fse/fse/Archives/hufx6_decompress.c",
+          "39aa53df5e1f8b19483fc25d0148e041b8dbfc5c"
+        ],
+        "fse/fse/README.md": [
+          "lib/fse/fse/README.md",
+          "5b18f20b063b4194b00fb85155c8a21bde4c7a22"
+        ],
+        "fse/fse/bitstream.h": [
+          "lib/fse/fse/bitstream.h",
+          "37b99c01eed397fc2c9a28cfba5f683679628c4b"
+        ],
+        "fse/fse/compiler.h": [
+          "lib/fse/fse/compiler.h",
+          "e2f2aced034270d599cbc09824810942fe2823b9"
+        ],
+        "fse/fse/debug.c": [
+          "lib/fse/fse/debug.c",
+          "3ebdd1cb15a6288e871f361f5d3fbbd8835d1d90"
+        ],
+        "fse/fse/debug.h": [
+          "lib/fse/fse/debug.h",
+          "ac6224888d8b7d6918dce8b3ee68e5699103109f"
+        ],
+        "fse/fse/entropy_common.c": [
+          "lib/fse/fse/entropy_common.c",
+          "bbf745d0d85ffc6deeb58027ecfe91d5722e5560"
+        ],
+        "fse/fse/error_private.h": [
+          "lib/fse/fse/error_private.h",
+          "8587a1d5239a4c059ec8b6f99f74215dfbd28904"
+        ],
+        "fse/fse/error_public.h": [
+          "lib/fse/fse/error_public.h",
+          "88c8c052e76e259f3ea7225afa6ea49c5d482283"
+        ],
+        "fse/fse/fse.h": [
+          "lib/fse/fse/fse.h",
+          "9835da4e727696ef946f20025f59166fbecd88cc"
+        ],
+        "fse/fse/fseU16.c": [
+          "lib/fse/fse/fseU16.c",
+          "d1b564deca5e022f82a937e769461ee63aa1d716"
+        ],
+        "fse/fse/fseU16.h": [
+          "lib/fse/fse/fseU16.h",
+          "5a40f8a38a308b0741c0365aa640ff556baa7136"
+        ],
+        "fse/fse/fse_compress.c": [
+          "lib/fse/fse/fse_compress.c",
+          "ef4b76a996509fa5a9c4845e1656ea8577bd9d89"
+        ],
+        "fse/fse/fse_decompress.c": [
+          "lib/fse/fse/fse_decompress.c",
+          "17d0980e6df111bf30d367a504d9a82614cba48a"
+        ],
+        "fse/fse/hist.c": [
+          "lib/fse/fse/hist.c",
+          "9d4cd269c1efd99c32d983bbc29a72f81c13d7f5"
+        ],
+        "fse/fse/hist.h": [
+          "lib/fse/fse/hist.h",
+          "77e3ec4fb192391240768b1508e7637adb1ac89a"
+        ],
+        "fse/fse/huf.h": [
+          "lib/fse/fse/huf.h",
+          "09d17217f28629836f52b4affafe4a4953523925"
+        ],
+        "fse/fse/huf_compress.c": [
+          "lib/fse/fse/huf_compress.c",
+          "2a5e3c0684c749f7c3953d458daee008395860e4"
+        ],
+        "fse/fse/huf_decompress.c": [
+          "lib/fse/fse/huf_decompress.c",
+          "f9b92f27951182dbd16423d1105ce56e5728e544"
+        ],
+        "fse/fse/mem.h": [
+          "lib/fse/fse/mem.h",
+          "89c8aea7d221a1b4de2bf8d170acd5a158e27985"
+        ],
+        "src/bits.rs": [
+          "crates/chia-pos2/src/bits.rs",
+          "918bda76eb9abaf90edef00a44688c60b7fd83b2"
+        ],
+        "src/lib.rs": [
+          "crates/chia-pos2/src/lib.rs",
+          "c0b26bec132f5d4bb9aebb8085be78e44d73f8b5"
+        ]
+      },
+      "tree": "e149b9416f7f75254ee53f17f766e57b0a732ec1"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "study": "Core lines in production layer-one nodes",
+  "author": "Baljugalpi",
+  "environment": {
+    "os": "macOS 26.6.2",
+    "arch": "arm64",
+    "cpu": "Apple M4",
+    "git": "2.54.0 (Apple Git-157)",
+    "node": "26.10.0",
+    "github_cli": "2.102.0",
+    "python": "CPython 3.12.14",
+    "zlib_runtime": "1.2.12",
+    "pip_inputs": "requirements.txt"
+  },
+  "method": {
+    "initial": "ed3c8b1af5d7297218839260decfcff740b32ee0",
+    "reviewed": "75e343bc72f6cd8e537e4aef431b5ed037034aab",
+    "recorded_after_measurement": true
+  },
+  "utc": {
+    "cutoff": "2026-12-18T03:00:00Z",
+    "plan_published_by": "2026-12-18T03:01:27Z",
+    "discovery_start": "2026-12-18T03:02:17.273Z",
+    "discovery_end": "2026-12-18T03:02:20.302Z",
+    "selection_publicly_checked_by": "2026-12-18T03:17:57Z",
+    "initial_recalculation_by": "2026-12-18T05:06:40Z",
+    "review_start_of_full_rerun": "2026-12-18T05:54:08Z",
+    "reviewed_first_complete": "2026-12-18T05:54:52Z",
+    "reviewed_fresh_complete": "2026-12-18T05:55:35Z",
+    "after_pos2_git_match": {
+      "first_C2_complete": "2026-12-18T06:01:06Z",
+      "fresh_C2_complete": "2026-12-18T06:01:36Z",
+      "first_all_checked": "2026-12-18T06:01:24Z",
+      "fresh_all_checked": "2026-12-18T06:01:51Z",
+      "compared": "2026-12-18T06:01:52Z"
+    }
+  },
+  "clock_note": "Recorded and observed times are from my run. Times without fractions have one-second resolution. See the Git history for publication order.",
+  "statements": {
+    "compiled_nodes": false,
+    "executed_nodes": false,
+    "external_human_review": false,
+    "second_classification_pass_by_same_author": true,
+    "distinct_recalculation": true,
+    "scenario_count": 5,
+    "source_snapshots_per_run": 39,
+    "paths_per_run": 19162,
+    "artifacts_compared": 20
+  }
+}

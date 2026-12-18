@@ -1,0 +1,7 @@
+implementation,scope,name,paths,lexed,physical,blank,comment,code,excluded,definite,additional,upper,definite_files,upper_files
+AT,language,(unmeasured),121,0,0,0,0,0,0,0,0,0,0,0
+AT,language,Java,1,1,214,35,23,156,156,0,0,0,0,0
+AT,language,Kotlin,491,491,54139,6390,1819,45930,35709,8987,1234,10221,137,149
+AT,source,AT,317,262,34503,3728,1468,29307,20859,7670,778,8448,108,115
+AT,source,ATC,296,230,19850,2697,374,16779,15006,1317,456,1773,29,34
+AT,total,all,613,492,54353,6425,1842,46086,35865,8987,1234,10221,137,149
