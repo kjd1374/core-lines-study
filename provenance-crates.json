@@ -1,0 +1,106 @@
+[
+  {
+    "checksum": "4fd363dfd88e2ce013105ce141cd57f7284205cfe9e61146ab5d65501262a627",
+    "package": "chia-bls",
+    "repo": "https://github.com/Chia-Network/chia_rs",
+    "url": "https://static.crates.io/crates/chia-bls/chia-bls-0.55.0.crate",
+    "vcs": {
+      "git": {
+        "sha1": "f13ea15aa8261c3b74747d1db9beb48485f920aa"
+      },
+      "path_in_vcs": "crates/chia-bls"
+    },
+    "version": "0.55.0"
+  },
+  {
+    "checksum": "2820cbb13340c1502335490d38d45b8efc8f3947a93ff0a80ecbd6f1921cc2cf",
+    "package": "chia-pos2",
+    "repo": "https://github.com/Chia-Network/pos2/crates/chia-pos2",
+    "url": "https://static.crates.io/crates/chia-pos2/chia-pos2-1.0.1.crate",
+    "vcs": {
+      "git": {
+        "sha1": "077c692b51a32cde748e6a8f1ccefe5354c81fa8"
+      },
+      "path_in_vcs": "crates/chia-pos2"
+    },
+    "version": "1.0.1"
+  },
+  {
+    "checksum": "ec7108a1597c78873f6c116b434db0bc7bfaf16f30828c35ce648a6ca49710c8",
+    "package": "chia-puzzles",
+    "repo": "https://github.com/Chia-Network/chia_puzzles",
+    "url": "https://static.crates.io/crates/chia-puzzles/chia-puzzles-0.20.1.crate",
+    "vcs": {
+      "git": {
+        "sha1": "6064a10855289d88c9b3752609059871bf5f5769"
+      },
+      "path_in_vcs": ""
+    },
+    "version": "0.20.1"
+  },
+  {
+    "checksum": "1aea030140eb3bbbaec93154e714beaff6f13ad9b9e37d84a9b301dd682ab662",
+    "package": "chia-sha2",
+    "repo": "https://github.com/Chia-Network/chia_rs",
+    "url": "https://static.crates.io/crates/chia-sha2/chia-sha2-0.52.1.crate",
+    "vcs": {
+      "git": {
+        "sha1": "570bc9b39651c25a110d073aa380a2761cda7765"
+      },
+      "path_in_vcs": "crates/chia-sha2"
+    },
+    "version": "0.52.1"
+  },
+  {
+    "checksum": "7bb2b35973ad93ba0bef74605f04006f4cec8231cad090eec25dbd85bf1dc01f",
+    "package": "chia-sha2",
+    "repo": "https://github.com/Chia-Network/chia_rs",
+    "url": "https://static.crates.io/crates/chia-sha2/chia-sha2-0.55.0.crate",
+    "vcs": {
+      "git": {
+        "sha1": "f13ea15aa8261c3b74747d1db9beb48485f920aa"
+      },
+      "path_in_vcs": "crates/chia-sha2"
+    },
+    "version": "0.55.0"
+  },
+  {
+    "checksum": "bc4126364b85ff40c70ad8b6d0b09ea62d3282a42f32cc5c6caca7cb32932960",
+    "package": "chia-traits",
+    "repo": null,
+    "url": "https://static.crates.io/crates/chia-traits/chia-traits-0.55.0.crate",
+    "vcs": {
+      "git": {
+        "sha1": "f13ea15aa8261c3b74747d1db9beb48485f920aa"
+      },
+      "path_in_vcs": "crates/chia-traits"
+    },
+    "version": "0.55.0"
+  },
+  {
+    "checksum": "5a77cfe2e43c7bd37b41eb939dfbef370a08a83e79ef7878e88bcd22e3098a0c",
+    "package": "chia_streamable_macro",
+    "repo": "https://github.com/Chia-Network/chia_rs",
+    "url": "https://static.crates.io/crates/chia_streamable_macro/chia_streamable_macro-0.55.0.crate",
+    "vcs": {
+      "git": {
+        "sha1": "f13ea15aa8261c3b74747d1db9beb48485f920aa"
+      },
+      "path_in_vcs": "crates/chia_streamable_macro"
+    },
+    "version": "0.55.0"
+  },
+  {
+    "checksum": "4fb06811479033227ed7d8ac00c9d796d9c8171fb29bead1565d6ff982bd3428",
+    "package": "clvmr",
+    "repo": "https://github.com/Chia-Network/clvm_rs/",
+    "url": "https://static.crates.io/crates/clvmr/clvmr-0.24.0.crate",
+    "vcs": {
+      "git": {
+        "sha1": "6bffae11e26833582447c2378c5c4dbaff48574e"
+      },
+      "path_in_vcs": ""
+    },
+    "version": "0.24.0"
+  }
+]

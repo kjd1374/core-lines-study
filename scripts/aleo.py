@@ -55,6 +55,34 @@ NODE={
                                   ("X.migration","21,26,43-49")],
 }
 
+# Additional caller inspection after the first count. An identifier scan
+# generated questions, not automatic exclusions. E.g. keep visit_bytes
+# (trait dispatch), syncing and the validator-specific broadcast method.
+NODE_REVIEW = {
+    "cli/src/commands/start.rs":[("X.config","121-123")],
+    "cli/src/helpers/fd_check.rs":[("X.dead","43-45")],
+    "cli/src/helpers/logger.rs":[("X.tool","210-231,234-257","Developer command at developer/mod.rs:217 and welcome text")],
+    "node/bft/src/helpers/dag.rs":[("X.test","80-82")],
+    "node/bft/src/helpers/pending.rs":[("X.test","92-104")],
+    "node/bft/src/helpers/storage.rs":[("X.test","790-797")],
+    "node/bft/src/primary.rs":[("X.test","129-139")],
+    "node/consensus/src/lib.rs":[("X.target","1177-1183","Development arm inside cfg_if. L1185 is production")],
+    "node/network/src/node_type.rs":[("X.api","36-43"),("X.test","46-48")],
+    "node/network/src/peering.rs":[("X.dead","360-362"),("X.test","370-372")],
+    "node/router/src/helpers/cache.rs":[("X.dead","152-154")],
+    "node/router/src/outbound.rs":[
+        ("X.api","20,34,37-39,61-85",
+         "REST routes 1837,2010 and alternate roles. Validators use propagate_to_validators at node/src/validator/router.rs:270,292")],
+    "node/router/src/writing.rs":[("X.api","73-75","Only send_again wrapper, retain common send_inner")],
+    "node/src/validator/router.rs":[("X.api","178-180","Display trait accessor only. Keep underlying get_sync_speed for BFT")],
+    "node/sync/src/block_sync.rs":[("X.api","418-421","REST routes 824")],
+    "node/sync/src/block_sync/sync_state.rs":[("X.api","110-117","Outward mode and height getters. Retain actual sync state")],
+    "node/tcp/src/helpers/banned_peers.rs":[("X.test","51-58")],
+    "node/tcp/src/protocols/handshake.rs":[("P.shared","109-119","Optional trait methods")],
+    "node/tcp/src/tcp.rs":[("X.test","237-239"),("X.dead","242-249")],
+    "utilities/src/callback_handle.rs":[("X.test","53-56")],
+}
+
 def os(f):
     p,n=f.path,f.name
     if p.startswith("scripts/"):
@@ -98,7 +126,7 @@ def os(f):
         role="D.run"
     else:
         raise ValueError(p)
-    f.all(role).patch(NODE.get(p,[]))
+    f.all(role).patch(NODE.get(p,[])).patch(NODE_REVIEW.get(p,[]))
     if p=="node/src/node.rs":
         f.mark(r"Self::(?:Client|BootstrapClient|Prover)\b","X.other",only="DP")
     f.mark(r"^\s*(?:use |(?:pub )?mod )[^;]*(?:snarkos_node_rest|rest::Rest|JWT_SECRET)","X.api",only="DP")
@@ -153,7 +181,7 @@ VM={
     "synthesizer/process/src/deploy.rs":[("X.wallet","21-40","Keep load_deployment called by vm/mod.rs:223")],
     "synthesizer/process/src/stack/deploy.rs":[("X.wallet","25-89","Keep verification and sizing methods")],
     "synthesizer/process/src/stack/authorize.rs":[("X.wallet","31-143,245-339"),
-        ("P.shared","153-241","Sample authorization used in process/src/cost.rs:175")],
+        ("X.wallet","153-241","Cost simulation via process/src/cost.rs:175, no retained caller of that outer helper")],
     "synthesizer/process/src/trace/mod.rs":[
         ("X.wallet","32,172-298,374-468","Prepare client proofs. Preserve verification L302-367,472-509")],
     "synthesizer/process/src/trace/inclusion/mod.rs":[("X.wallet","16,18-22,36,47-50")],
@@ -161,6 +189,53 @@ VM={
     "synthesizer/process/src/trace/translation/assignment.rs":[
         ("X.wallet","37-*","Keep shared ID function called by stack/deploy.rs:465")],
 }
+VM_REVIEW = {
+    "ledger/authority/src/lib.rs":[("X.other","67-76")],
+    "ledger/block/src/lib.rs":[
+        ("X.other","91-117","Beacon constructor referenced by an alternate block builder"),
+        ("X.dead","443-455,555-557,562-574")],
+    "ledger/block/src/header/merkle.rs":[("X.api","25-64","Outward state proofs. Preserve tree/root implementation")],
+    "ledger/block/src/transaction/merkle.rs":[("X.api","28-99")],
+    "ledger/block/src/transition/merkle.rs":[("X.api","31-59")],
+    "ledger/block/src/transition/mod.rs":[("X.wallet","518-524,536-542")],
+    "ledger/block/src/transition/output/mod.rs":[("X.wallet","181-187,198-246"),("X.dead","164-169")],
+    "ledger/block/src/ratifications/mod.rs":[("X.dead","113-115,130-132")],
+    "ledger/block/src/transactions/confirmed/mod.rs":[("X.dead","309-315")],
+    "ledger/committee/src/lib.rs":[("X.seed","73-76")],
+    "ledger/src/check_transaction_basic.rs":[("X.dead","30-36","Unused plural wrapper. Keep singular path and actual VM checks")],
+    "ledger/src/helpers/mod.rs":[("X.dead","19-20")],
+    "ledger/store/src/block/mod.rs":[("X.api","93-116,2144-2146"),("X.dead","1663-1665,1840-1842"),
+                                      ("X.target","1466-1469,1876-1879")],
+    "ledger/store/src/helpers/rocksdb/internal/mod.rs":[
+        ("X.tool","242-271","Manual deletion via snarkOS cli/src/commands/clean.rs:146")],
+    "ledger/store/src/helpers/rocksdb/internal/schema.rs":[
+        ("X.migration","131-179","Legacy key rewrite and migration batch. Keep shared version validation and initialization")],
+    "ledger/store/src/helpers/rocksdb/internal/map.rs":[
+        ("X.api","579-605,653-678","Prefix and ceiling queries via program/finalize.rs:1085,1210,1212")],
+    "ledger/store/src/helpers/traits/map.rs":[("X.api","195-211,251-264")],
+    "ledger/store/src/program/finalize.rs":[
+        ("X.api","493-504,1448-1454","Read entire mapping for REST routes L1224 or account queries"),
+        ("X.dead","428-450,541-606,1419-1421,1426-1428,1486-1488,1512-1514")],
+    "ledger/store/src/transaction/deployment.rs":[("X.dead","1597-1599,1603-1609")],
+    "ledger/store/src/transaction/mod.rs":[("X.api","596-598"),("X.dead","403-416,564-566,585-587,607-611,688-706")],
+    "ledger/store/src/transition/input.rs":[("X.dead","538-545")],
+    "ledger/store/src/transition/output.rs":[("X.dead","573-579,643-655,710-716")],
+    "ledger/store/src/transition/mod.rs":[("X.dead","400-410,418-420,509-521,529-531,541-553,561-563,570-572,580-582,592-594,597-599,602-604,635-637")],
+    "circuit/environment/src/helpers/r1cs.rs":[("X.target","22-23")],
+    "console/network/src/lib.rs":[("X.wallet","32-55,453,471,478-484,493-495,507-513")],
+    "console/network/src/mainnet_v0.rs":[
+        ("X.wallet","221-225,276-299,335-353,388-399","Client proof helpers. Preserve verifier access and shared stack functions")],
+    "console/program/src/state_path/mod.rs":[("X.wallet","73-121")],
+    "synthesizer/process/src/aleo_protocol_controls.rs":[("X.tool","216-219")],
+    "synthesizer/process/src/cost.rs":[("X.wallet","88-155,160-178","Authorization-based estimates. Keep actual execution pricing")],
+    "synthesizer/process/src/stack/authorization/mod.rs":[("X.wallet","166-209")],
+    "synthesizer/program/src/logic/finalize_global_state/mod.rs":[("X.seed","36-55")],
+}
+for _op,_span in (("commit","195-202"),("deserialize","211-223"),("ecdsa_verify","315-322"),
+                  ("hash","579-585"),("serialize","182-188"),("snark_verify","257-266")):
+    VM_REVIEW["synthesizer/program/src/logic/instruction/operation/"+_op+".rs"]=[
+        ("X.dead",_span,"Free-standing convenience wrapper. Keep the instruction and internal implementation")]
+
 TESTFILE = re.compile(r"^(?:(?:test|tests)(?:_\w+)?|\w+_tests|test_helpers|fixture|shuttle_test)\.rs$")
 TESTDIR = re.compile(r"(?:^|/)(?:test_helpers|test-helpers|testchain-generator)(?:/|$)")
 OFFLINE={
@@ -191,6 +266,8 @@ def vm(f):
         return f.all("X.build","Procedural macro expansion at build time")
     if p.startswith("ledger/query/") or p in ("ledger/src/find.rs","ledger/src/iterators.rs"):
         return f.all("X.api","Client query, transaction-construction view or outward lookup wrappers")
+    if p=="ledger/src/helpers/supply.rs":
+        return f.all("X.dead","Exported helper with no observed runtime caller")
     if p=="metrics/src/lib.rs":
         return f.all("X.monitor")
     if p in OFFLINE:
@@ -222,7 +299,7 @@ def vm(f):
         raise ValueError(p)
     if p.startswith(("fields/src/adx/","fields/src/ifma/")):
         role="P.platform"
-    f.all(role).patch(VM.get(p,[]))
+    f.all(role).patch(VM.get(p,[])).patch(VM_REVIEW.get(p,[]))
     return rust(f)
 
 

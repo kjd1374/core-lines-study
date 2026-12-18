@@ -58,6 +58,7 @@ CR_EXCLUDE={
     "chia-bls/parse_hex":"X.api",
 }
 CR_CUTS={
+    "chia-consensus/consensus_constants":[("X.test","6,184-274","Test vector. Keep the production type supplied by Python")],
     "chia-consensus/lib":[("X.api","17,20"),("X.test","34-*")],
     "chia-consensus/run_block_generator":[
         ("X.api","378-606","Helpers for get_spends_for_trusted_block wrappers at wheel/src/api.rs:679-737")],
@@ -69,8 +70,11 @@ CR_CUTS={
         ("X.api","9,14,16,18,21-22,24,36,39-40,45,50,52,54,57-58,60,71,74-75",
          "Peer envelopes use Python definitions in C2/chia/protocols. Retain the shared Rust block and transaction types")],
     "chia-protocol/program":[
-        ("X.api","1-2,8-9,18-21,24-28,163-428,457-490",
+        ("X.api","1-2,8-9,18-21,24-28,74-92,163-428,457-490",
          "Retain Streamable and byte-level conversions. The Python Program convenience layer is outside the filtered import graph")],
+    "chia-protocol/pot_iterations":[("X.dead","19-31","Python uses its own check at C2/chia/consensus/pot_iterations.py:16. "
+        "Keep interval calculations called from block_record.rs:75,83")],
+    "chia-protocol/header_block":[("X.dead","77-87")],
     "chia-protocol/coin_record":[("X.wallet","36-53")],
     "chia-protocol/spend_bundle":[("X.api","46-104,111-138,145-157")],
     "chia-traits/lib":[("X.api","4-11")],
@@ -79,8 +83,9 @@ CR_CUTS={
     "chia-puzzle-types/puzzles":[("X.other","1-4,6")],
     "chia-puzzle-types/puzzles/singleton":[("X.other","64-71")],
     "chia-bls/lib":[("X.wallet","4,8,15,19"),("X.api","11-12")],
-    "chia-bls/public_key":[("X.wallet","278-302,365-369")],
-    "chia-bls/signature":[("X.wallet","481-505")],
+    "chia-bls/public_key":[("X.wallet","278-302,365-369"),("X.dead","103-115")],
+    "chia-bls/signature":[("X.wallet","481-505"),("X.dead","62-74")],
+    "clvm-utils/tree_hash":[("X.dead","333-338")],
     "chia-bls/bls_cache":[("X.api","160-198")],
 }
 PUZZLE={"lib","proof","puzzles","puzzles/singleton"}
@@ -129,11 +134,17 @@ def rust(f):
             return f.all("X.other","Use the Rust library. Exclude its independent Python extension, tools and binaries")
         if p in {"src/runtime_dialect.rs","src/diagnostics.rs"}:
             return f.all("X.other","Custom dialect and optional diagnostic extension")
-        f.all("D.vm" if p.startswith("src/") else "P.shared")
+        f.all("D.vm")
         if p=="src/lib.rs":
             f.cut("X.other","17")
         if p.startswith("src/serde") or f.name in {"f_table.rs","keccak256_ops.rs","secp_ops.rs","op_utils.rs"}:
             f.all("P.shared")
+        if p=="src/allocator.rs":
+            f.cut("X.monitor","1293-1295,1301-1303","Optional diagnostic counts. Keep other allocation accounting")
+        if p=="src/error.rs":
+            f.cut("X.dead","119-122")
+        if p=="src/f_table.rs":
+            f.cut("X.other","81-92","Alternate operator lookup")
         return syntax.rust(f,conditional)
     if k=="CZ":
         f.all("X.other","Prover, plotting and solver outside verification path")

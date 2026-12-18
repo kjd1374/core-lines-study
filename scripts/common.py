@@ -39,6 +39,16 @@ def file_format(key, path, mode):
     return TAGS.get(ext, "."+ext if ext and len(ext)<20 else "Data or metadata")
 
 
+# Review marker hits in context. Some refer to outputs or appear in a template.
+MENTIONS = {
+    ("D1","test/lint/test_runner/src/lint_docs.rs"): "X.test",
+    ("A2","core/filtermaps/matcher_backend.go"): "X.api",
+    ("CP","rust-bindings/src/lib.rs"): "X.other",
+    ("CV","tools/gen_pprods.py"): "X.build",
+    ("CQ","puzzles/cat_puzzles/cat_v2.clsp"): "X.other",
+}
+
+
 def generated(f):
     for i, s in enumerate(f.text[:90],1):
         if MARKER.search(s.strip()):
@@ -57,6 +67,11 @@ def prelim(f, meta):
         need(why,p)
         return f.all("X.link",why+" per .gitmodules")
     if f.lang and (g := generated(f)):
+        r = MENTIONS.get((f.key,p))
+        if p.endswith("secp256k1/tools/test_vectors_musig2_generate.py"):
+            r="X.build"
+        if r:
+            return f.all(r, f"Reviewed marker at {g} describes something else or is inside output text")
         return f.all("X.generated", "Generator or no-edit marker at line "+str(g))
     if parts & {"vendor","node_modules"}:
         return f.all("X.vendor","Upstream dependency distribution")

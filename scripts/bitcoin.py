@@ -12,6 +12,7 @@ CUTS = {
     "interfaces/init.h":[("X.api","13-18,42-49,51,63-66,85")],
     "init/common.cpp":[("X.config","29-47")],
     "init.cpp":[
+        ("X.test","1192-1194,1199-1213","Regression timing and explicit test options"),
         ("P.role","27-31,307-309,392-397,1472-1482,1927-1936,2015-2037,2469-*"),
         ("X.other","54,67,428,1182-1185,1409,1515-1518,1941"),
         ("X.config","481-764","Option registration and help tables"),
@@ -34,8 +35,12 @@ CUTS = {
         ("X.generated","230-234","Header sync table, comment at L230 and contrib/devtools/headerssync-params.py")],
     "kernel/chainparams.h":[("X.target","148-161,167-174,177-180")],
     "chainparams.cpp":[("X.target","94-125,141-160")],
+    "chainparamsbase.h":[("X.api","24,31")],
     "chainparamsbase.cpp":[("X.target","20-28,39-55,66-73")],
     "validation.cpp":[
+        ("X.api","480,494,498-511,524,538,553,562,1357-1360,1447-1454,1533-1542,1545,1808-1810",
+         "Package test path and caller fee cap for rpc/mempool.cpp:397,1467. Peers pass false and no cap at "
+         "net_processing.cpp:4770,4790. Single-transaction test acceptance is also used at 1754"),
         ("X.target","45,4023-4025"),
         ("X.api","3580-3787,3801-3820,4636-4643,6370-6381",
          "RPC block preference, manual invalidation/reconsideration and pruning. Preserve shared failure handling"),
@@ -67,13 +72,15 @@ CUTS = {
     "chain.cpp":[("X.api","65-71")],
     "common/args.cpp":[("X.api","369-387,389-421,506-511,611-615,617-639,687-702"),
                        ("X.test","677-685,829-841,887-892"),("X.tool","704-827")],
-    "common/config.cpp":[("X.test","120-130")],
+    "common/config.cpp":[("X.test","120-130"),("X.api","56-59")],
+    "common/args.h":[("X.test","488"),("X.wallet","56-57"),("X.api","58,63-64,67-68")],
     "common/messages.cpp":[("X.api","8-9,12,23-24,27-154,166-169")],
     "common/messages.h":[("X.api","20-24,27-36,39")],
     "common/system.cpp":[("X.wallet","37-42")],
     "consensus/merkle.cpp":[("X.api","182-190")],
     "deploymentinfo.cpp":[("X.api","18-34")],
-    "logging.cpp":[("X.test","104-127"),("X.api","288-296")],
+    "logging.cpp":[("X.test","104-127,323-325"),("X.api","184,186-188,199,203,288-296")],
+    "logging/categories.h":[("X.api","19,21-23,34,38")],
     "merkleblock.cpp":[("X.api","155-186")],
     "net_permissions.cpp":[("X.api","92-103")],
     "node/blockstorage.cpp":[("X.api","303-331,418-422,709-713"),("P.role","413-416")],
@@ -92,7 +99,10 @@ CUTS = {
     "util/fs_helpers.cpp":[("X.api","284-337")],
     "util/strencodings.cpp":[("X.api","254-360,430-441")],
     "util/string.cpp":[("X.api","71-78")],
-    "util/time.cpp":[("X.api","107-147")],
+    "util/time.cpp":[("X.api","107-147"),("X.test","32-34,40-43,45-46,52-62,66-69,71-72,77-86",
+        "Mock setters, counters and overrides. Retain system-clock fallbacks and both real clock classes")],
+    "util/time.h":[("X.test","50-51,63-66,116-120")],
+    "util/log.h":[("X.test","66")],
     "versionbits.cpp":[("X.api","228-257")],
     "versionbits.h":[("X.api","66-73")],
     "key.cpp":[("X.wallet","40-158,171-182,251-312,349-353,361-436",
@@ -103,6 +113,56 @@ CUTS = {
     "noui.cpp":[("X.test","77-93")],
     "random.cpp":[("X.test","595-598,634-639")],
     "txdb.cpp":[("X.test","206-209")],
+}
+
+# Second review. Trace consumers of functions, not strings like "Test".
+# Example: test_accept in the single-tx path is also used by P2P.
+REVIEW = {
+    "common/args.cpp":[("X.test","269-273"),("X.tool","275-279")],
+    "common/args.h":[("X.test","403"),("X.tool","408")],
+    "util/fs_helpers.cpp":[("X.test","81-91"),("X.api","101-106","qt/walletframe.cpp:202")],
+    "util/fs_helpers.h":[("X.test","106,120"),("X.api","115")],
+    "support/lockedpool.cpp":[("X.test","142-150")],
+    "support/lockedpool.h":[("X.test","83")],
+    "net_processing.cpp":[("X.test","618")],
+    "net_processing.h":[("X.test","182")],
+    "crypto/siphash.cpp":[("X.test","52-67","Incremental SipHasher13UJ. Retain the direct Hash used in coins.h:249,255")],
+    "crypto/siphash.h":[("X.test","168-172")],
+    "common/system.cpp":[("X.api","112-116")],
+    "common/system.h":[("X.api","18")],
+    "key.cpp":[("X.wallet","443-446")],
+    "key.h":[("X.wallet","354")],
+    "hash.cpp":[("X.wallet","71-76")],
+    "hash.h":[("X.wallet","219")],
+    "util/string.cpp":[("X.api","80-83")],
+    "util/string.h":[("X.api","301")],
+    "util/strencodings.cpp":[("X.tool","201-241")],
+    "util/strencodings.h":[("X.tool","195")],
+    "netbase.cpp":[("X.api","131-143","Network name list for help at init.cpp:593 and RPC")],
+    "netbase.h":[("X.api","176")],
+    "policy/rbf.cpp":[("X.api","17")],
+    "policy/rbf.h":[("X.api","29-36")],
+    "txmempool.cpp":[("X.api","961-974","Consumers at L996, node/mini_miner.cpp:78 and rpc/mempool.cpp:573")],
+    "txmempool.h":[("X.api","271")],
+    "util/time.cpp":[("X.api","30")],
+    "util/time.h":[("X.api","69")],
+    "script/interpreter.cpp":[("X.api","2192-2220","Flag display names. Keep the actual verification flags")],
+    "script/interpreter.h":[("X.api","385")],
+    "dbwrapper.cpp":[("X.api","156-178","index/txindex.cpp:88")],
+    "dbwrapper.h":[("X.api","345")],
+    "index/base.cpp":[("X.api","416-438")],
+    "index/base.h":[("X.api","157")],
+    "index/blockfilterindex.cpp":[("X.api","364-372","Single lookup only. P2P uses ranges and headers")],
+    "index/blockfilterindex.h":[("X.api","85")],
+    "kernel/coinstats.cpp":[
+        ("X.api","9,21,36-44,59-73,97-108,131,137,145,151,163-169,179-185",
+         "Only HASH_SERIALIZED is needed at validation.cpp:6004,6138. Remove other branches and reporting-only counters. "
+         "Keep the shared walk, container setup and serialized result")],
+    "kernel/coinstats.h":[("X.api","8-9,17-20,28-29,35-37,39-71,75-78")],
+    "versionbits.cpp":[("X.api","14-24,119-226","Info display via rpc/blockchain.cpp:1343. Retain GetStateFor"),
+                       ("X.other","281-285","Wrapper for node/miner.cpp:144. Keep shared calculation used at L328")],
+    "versionbits.h":[("X.api","13-14,37-64,86,88"),("X.other","94")],
+    "versionbits_impl.h":[("X.api","26,46,51")],
 }
 
 # Only these declarations in the corresponding header, not every use
@@ -216,11 +276,12 @@ def bitcoin(f):
         return f.all("X.generated","contrib/seeds/generate-seeds.py and header at L9")
     if first=="index":
         if stem in ("index/blockfilterindex","index/base","index/db_key"):
-            return f.all("P.role","Optional service used by net_processing.cpp:3580,3600,3629,3670")
+            f.all("P.role","Optional service used by net_processing.cpp:3607,3639,3647,3685")
+            return f.patch(REVIEW.get(p,[]))
         return f.all("X.api","Coin stats, transaction or spender index serving queries. See node/caches.cpp:62-71")
     if p=="node/interfaces.cpp":
         return f.all("X.api").cut("P.role","559-562,568-572,873,875,877-878,1080",
-            "Only context and getBlockHash subset used in the index, see index/base.cpp:55,114,117,436,455-456,474")
+            "Only context and getBlockHash subset used in the index, see index/base.cpp:55,114,117,455-456,474")
     if first=="interfaces" and p!="interfaces/init.h":
         f.all("X.api")
         if p=="interfaces/chain.h":
@@ -231,12 +292,17 @@ def bitcoin(f):
         if p=="policy/fees/estimator_args.cpp":
             f.cut("X.migration","19-52")
         return f
+    if stem=="util/exec":
+        return f.all("X.tool","bitcoin.cpp dispatcher")
+    if stem in ("util/rbf","crypto/muhash"):
+        return f.all("X.api","Opt-in or stats reporting. See policy/rbf.cpp:24-56 and kernel/coinstats.cpp:163-169")
     if first=="crypto":
         if p.startswith("crypto/ctaes/") or stem=="crypto/aes":
             return f.all("X.wallet","Wallet storage dependency")
         if p.startswith("crypto/sha256_"):
             return f.all("P.platform","Machine-dependent implementation with mixed origin")
-        return f.all("P.shared","Linked support library with mixed clients, including adapted sources")
+        f.all("P.shared","Linked support library with mixed clients, including adapted sources")
+        return f.patch(REVIEW.get(p,[]))
     if p.startswith("univalue/"):
         return f.all("P.fork","JSON library also used for node persistence, see addrdb.cpp")
     if stem in WHICH:
@@ -269,5 +335,6 @@ def bitcoin(f):
                     "MakeRandDeterministicDANGEROUS","Reseed","DisableLogging","HasTestOption"}
             code = "X.test" if name in test or "test" in name.lower() else "X.api"
             f.span(code,i+1,j+1)
+    f.patch(REVIEW.get(p,[]))
     f.mark(r"^\s*friend (?:struct|class) \w*(?:Test|Tester|Fuzz)\w*;", "X.test", only="DP")
     return f

@@ -2,6 +2,10 @@
 from pathlib import Path
 import json
 import re
+import sys
+
+if __name__=="__main__":
+    sys.path.insert(0,str(Path(__file__).resolve().parent))
 
 import goindex
 import system_programs
@@ -272,7 +276,6 @@ CUTS.update({
     "core/types/transaction.go":[("X.api","133-140,691-706"),("X.dead","340-347,497-499,585-587")],
     "core/types/transaction_signing.go":[("X.test","126-132")],
     "core/types/tx_blob.go":[("X.api","82-89")],
-    "core/types/tx_setcode.go":[("X.wallet","91-109")],
     "core/types/tx_legacy.go":[("X.dead","52-60")],
     "core/types/vote.go":[("X.tool","109-131")],
     "core/vm/cas20.go":[("X.api","33-36")],
@@ -358,6 +361,63 @@ CUTS["core/blockchain.go"].extend([
 CUTS["eth/handler.go"].append(("X.target","35,257-261,776-780"))
 
 
+# Follow-up review after initial counts. Check mixed APIs by caller.
+# Declarations alone, method receiver matches and interfaces are not proof.
+VENDOR_PREFIXES=("common/bitutil/bitutil","common/prque/","crypto/blake2b/","crypto/bn256/",
+                 "crypto/bls12381/","crypto/ecies/","graphql/graphiql.go","internal/jsre/deps",
+                 "log/","metrics/","signer/rules/deps","internal/reexec")
+BY_NAME.update({
+    "core/txpool/locals/errors.go":"X.api",
+    "core/types/builder/bid_error.go":"X.api",
+    "triedb/generate.go":"X.dead",
+})
+REVIEW = {
+    "accounts/accounts.go":[("X.wallet","216")],
+    "accounts/errors.go":[("X.wallet","30,34")],
+    "accounts/keystore/keystore.go":[("X.wallet","49")],
+    "consensus/misc/eip4844/eip4844.go":[("X.api","217-219"),("X.dead","232-238")],
+    "core/forkid/forkid.go":[("X.dead","128-137")],
+    "core/rawdb/accessors_chain.go":[("X.dead","107-111,162-168,716-720"),
+        ("X.api","413-432,560-579","Canonical RLP lookups used by accessors_indexes.go:189,276 and chain_iterator.go:127")],
+    "core/rawdb/accessors_state.go":[("X.dead","71-79,97-101")],
+    "core/rawdb/accessors_trie.go":[("X.dead","49-55,89-95,181-202,227-240")],
+    "core/rawdb/chain_freezer.go":[("X.test","69,105,150,165-168,173-174","Manual trigger through database.go:78")],
+    "core/rawdb/database.go":[("X.api","960-1015","Range delete for optional lookup indexes in accessors_indexes.go")],
+    "core/rawdb/schema.go":[("X.tool","148-149,307-312,332-335,359-362")],
+    "core/state/stateupdate.go":[("X.target","252-288")],
+    "core/txpool/blobpool/blobpool.go":[("X.api","1481-1573","Engine client through eth/catalyst/api.go:574,642,653")],
+    "core/txpool/legacypool/legacypool.go":[
+        ("X.test","257,287,359,911-929,970-972","Init notification, detached add helpers and synchronous wait per L933-934")],
+    "core/types/bloom9.go":[("X.api","163-165"),("X.dead","48-52,138-142")],
+    "core/types/builder/bid.go":[("X.api","4,19-81,96-154,201-256,308-320",
+        "Ingress argument types, decoding and outward params via miner/miner_mev.go. Retain producer's internal bid types")],
+    "core/types/receipt.go":[("X.api","53-56"),("X.tool","417-432")],
+    "core/types/transaction_signing.go":[("X.test","120-122")],
+    "core/types/vote.go":[("X.tool","103-107")],
+    "core/vm/errors.go":[("X.api","95-100","RPC interface check only. The VM wrapper is also returned to execution tracing")],
+    "eth/downloader/queue.go":[("X.dead","244-269")],
+    "eth/protocols/eth/dispatcher.go":[("X.test","67-69")],
+    "eth/protocols/eth/receipt.go":[("X.dead","145-153")],
+    "eth/protocols/eth/receipt68.go":[("X.dead","215-226")],
+    "miner/bid_block_permission.go":[("X.api","295-312,329-340")],
+    "miner/bid_simulator.go":[("X.api","325-335,744-871,932-957,962-985",
+        "Sender checks and entry wrappers through miner_mev.go:137,169,181,199,217. Retain producer loop starting 874")],
+    "miner/miner.go":[("X.dead","222-224")],
+    "node/node.go":[("X.dead","764-771")],
+    "p2p/discover/table.go":[("X.test","116,359-367,589-592","Only addFoundNode caller at v5_udp.go:282")],
+    "p2p/discover/v5_udp.go":[("X.dead","237-263,266-277,317-327"),("X.test","281-283"),("X.api","286-288")],
+    "p2p/enode/iter.go":[("X.dead","73-89")],
+    "p2p/enode/node.go":[("X.dead","136-142,227-238,347-353")],
+    "p2p/enode/nodedb.go":[("X.dead","420-425,428-433")],
+    "p2p/enode/urlv4.go":[("X.dead","39-45")],
+    "p2p/netutil/net.go":[("X.config","88-94"),("X.dead","225-235")],
+    "trie/trie_reader.go":[("X.test","30,59-63")],
+    "trie/iterator.go":[("X.api","604-723","Diff traversal through eth/api_debug.go:352"),
+                        ("X.dead","21,725-*","Unused union, prefix and bounded iterators")],
+    "trie/trie.go":[("X.dead","145-152,157-163,273-279")],
+    "trie/secure_trie.go":[("X.dead","47-54")],
+}
+
 def role(f):
     p=f.path
     f.all(decide(f.key,p))
@@ -366,6 +426,14 @@ def role(f):
             f.patch(RPC_SHARED[p])
         if p in CUTS:
             f.patch(CUTS[p])
+        if p.startswith(VENDOR_PREFIXES):
+            return f.all("X.vendor","Repository identifies these prefixes as vendored at build/update-license.go:66-78. "
+                         "Conservatively omit each whole subtree, including local changes")
+        if p.startswith("crypto/keccak/"):
+            return f.all("X.vendor","Explicitly described as vendored and modified at crypto/keccak/README.md:1-3")
+        if p=="crypto/secp256k1/curve.go":
+            return f.all("X.vendor","Source attribution at L1-3,42-43. Keep local wrapper and binding separately")
+        f.patch(REVIEW.get(p,[]))
         if p.startswith("core/systemcontracts/") and p.count("/")>1:
             f.note("Payload declarations for embedded assets. See core/systemcontracts/upgrade.go and the linked source pins")
         if p=="consensus/parlia/abi.go":
@@ -425,11 +493,16 @@ if __name__=="__main__":
     import argparse,sys
     ap=argparse.ArgumentParser()
     ap.add_argument("--graph",required=True,type=Path)
-    base=ap.parse_args().graph.resolve()
+    ap.add_argument("--out",type=Path)
+    args=ap.parse_args()
+    base=args.graph.resolve()
     t,v,u=graph(base)
     before,unresolved=goindex.closure(t,["A2/cmd/geth"])
-    json.dump(dict(root="A2/cmd/geth",unfiltered=before,unresolved_before=sorted(unresolved),
+    payload=json.dumps(dict(root="A2/cmd/geth",unfiltered=before,unresolved_before=sorted(unresolved),
               system_programs=system_programs.resolve(base),
               filtered=v,unresolved_after=sorted(u),errors={p:i["errors"] for p,i in t.items() if i["errors"]}),
-              sys.stdout,indent=2,sort_keys=True)
-    print()
+              indent=2,sort_keys=True)+"\n"
+    if args.out:
+        args.out.write_text(payload,encoding="utf-8")
+    else:
+        sys.stdout.write(payload)

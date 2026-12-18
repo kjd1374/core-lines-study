@@ -165,5 +165,7 @@ def classify(f,graph):
     # Network parameters and allocation constants are inputs. Runtime dispatch
     # and the actual state transitions consuming them remain classified.
     f.mark(r"^\s*(?:pragma\b|.*\bconstant\b.*(?:{{|\bINIT_|\b0x[a-fA-F0-9]{40}\b))","X.config",only="P")
-    f.mark(r"^\s*[^/]*\b(?:INIT_VALIDATORSET_BYTES|INIT_HOLDER_BYTES)\b\s*=","X.seed",only="P")
+    for i,line in enumerate(f.text,1):
+        if f.mask[i-1] in ("X.config","P.contract") and re.match(r"^\s*[^/]*\b(?:INIT_VALIDATORSET_BYTES|INIT_HOLDER_BYTES)\b\s*=",line):
+            f.span("X.seed",i)
     return f

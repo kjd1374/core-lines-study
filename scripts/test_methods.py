@@ -8,6 +8,9 @@ from roles import File
 from measure import corrected, Dedup, record, add
 from common import generated
 from collections import Counter
+from copy import deepcopy
+import check
+from roles import REASONS
 
 
 class Physical(unittest.TestCase):
@@ -114,6 +117,61 @@ class Spans(unittest.TestCase):
         self.assertEqual(self.role(
             'struct State {\n #[cfg(test)] a: u8,\n b: u16,\n}\n'),
             ["D.shared","X.test","D.shared","D.shared"])
+
+
+class Recalculation(unittest.TestCase):
+    """Deliberately corrupt one fact per probe."""
+    def setUp(self):
+        self.row = dict(source="S", path="p.kt", role="mixed", format="Kotlin", language="Kotlin",
+                        physical=6, blank=1, comment=1, code=4, excluded=1, definite=2,
+                        additional=1, upper=3, notes=[],
+                        lines={"B":[[1,1]],"M":[[4,4]],"C":[[2,3],[5,6]]},
+                        roles={"X.api":[[1,2]],"D.ledger":[[3,5]],"P.shared":[[6,6]]})
+
+    def test_interval_math(self):
+        sums, parts, high, pairs, blank = check.validate(self.row, REASONS)
+        self.assertEqual(sums,[1,1,6,1,1,4,1,2,1,3,1,1])
+        self.assertEqual((high,pairs,blank),({3,5,6},set(),{1}))
+        self.assertEqual(parts,{"X.api":1,"D.ledger":2,"P.shared":1})
+
+    def test_coverage(self):
+        for bad in (((1,3),),((1,1),),((0,2),),((1,7),),((2,1),),((2,2),(1,1))):
+            with self.subTest(bad=bad):
+                r=deepcopy(self.row)
+                r["roles"]["X.api"]=bad
+                with self.assertRaises(ValueError):
+                    check.validate(r,REASONS)
+
+    def test_counters(self):
+        for key in check.KEYS[2:10]:
+            with self.subTest(key=key), self.assertRaises(ValueError):
+                check.validate(dict(self.row, **{key:self.row[key]+1}),REASONS)
+
+    def test_generated_evidence(self):
+        r=deepcopy(self.row)
+        r["roles"]["X.generated"]=r["roles"].pop("X.api")
+        with self.assertRaises(ValueError):
+            check.validate(r,REASONS)
+        r["notes"]=["Generator at src/build.py:50"]
+        check.validate(r,REASONS)
+
+    def test_line_witnesses(self):
+        old={"S/a.kt":("digest",{4,6},{4:"a",6:"b"})}
+        for pairs in ([],[[1,4]],[[1,4],[2,4]],[[1,6],[2,4]],[[1,3],[2,6]]):
+            r=dict(self.row,duplicates={"same_line":{"S/a.kt":pairs}})
+            with self.subTest(pairs=pairs), self.assertRaises(ValueError):
+                check.witnesses(r,old,set(),{1,2},["a","b"])
+        r=dict(self.row,duplicates={"same_line":{"S/a.kt":[[1,4],[2,6]]}})
+        check.witnesses(r,old,set(),{1,2},[" a ","b"])
+
+    def test_whole_witness(self):
+        old={"S/a.kt":("digest",{4,6},{})}
+        r=dict(self.row,sha256="digest",duplicates={"identical":["S","a.kt"]})
+        check.witnesses(r,old,set(),{4,6},None)
+        with self.assertRaises(ValueError):
+            check.witnesses(r,old,set(),{4},None)
+        with self.assertRaises(ValueError):
+            check.witnesses(dict(r,sha256="other"),old,set(),{4,6},None)
 
 
 if __name__=="__main__":

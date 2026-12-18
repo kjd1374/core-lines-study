@@ -3,6 +3,10 @@ from pathlib import Path
 import ast
 import json
 import re
+import sys
+
+if __name__=="__main__":
+    sys.path.insert(0,str(Path(__file__).resolve().parent))
 from roles import File,need
 from pyindex import module,index,closure
 
@@ -189,8 +193,23 @@ CUTS["full_node.full_block_utils"].append(("X.dead","199-206,271-328"))
 CUTS["full_node.mempool"].extend([("X.api","95"),("P.role","556-*")])
 CUTS["full_node.mempool_manager"].extend([("X.dead","471-482,1244-1245"),("P.role","484-508")])
 CUTS["full_node.full_node"].extend([
-    ("X.test","969-970"),("P.shared","218,1268,3569-3602","Cache read on weight-proof path. No direct writer reference found"),
+    ("X.test","969-970"),("P.shared","218,1268,3569-3573","Keep cache read on weight-proof path"),
+    ("X.dead","3575-3602","No live reference to the separate cache writer"),
+    ("X.test","3087","Test-only override argument. L3094 also contains the normal synchronization guard"),
     ("D.run","589-619","set_server is called indirectly via getattr in service/start_service.py:126-128")])
+
+# Follow-up pass on serialization, test switches and detached helpers.
+CUTS["full_node.full_node_api"].append(("X.test","388"))
+CUTS["apis.full_node_stub"].append(("X.test","79"))
+CUTS["util.streamable"].append(("X.dead","817-826"))
+CUTS["server.signal_handlers"].append(("X.dead","27-33,52-84","Only used via disconnected asynchronous setup method"))
+CUTS.update({
+    "server.address_manager":[("X.dead","65-77,125-131","Legacy string format. Retain actual peer storage")],
+    "types.mempool_item":[("X.api","4,11,99-121",
+        "JSON rendering and its additions/removals views. Keep to_spend_bundle for mempool_manager.py:974,1157,1203")],
+    "util.task_pipeline":[("X.dead","56-58")],
+    "util.lru_cache":[("X.dead","37-38,58-59,153-155")],
+})
 
 # Handwritten client/ancillary declarations above can also make an import
 # exclusively client/ancillary. Exclude it only when every use is excluded.

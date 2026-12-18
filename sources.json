@@ -370,13 +370,14 @@
     "ref": "2620fb411b0c950dd0abfc4e75fe13393a82c632"
   },
   "CZ": {
-    "repository": "Chia-Network/pos2",
+    "repository": "Chia-Network/pos2-chip",
+    "declaredRepository": "Chia-Network/pos2",
     "commit": "077c692b51a32cde748e6a8f1ccefe5354c81fa8",
-    "committerUTC": null,
+    "committerUTC": "2026-11-18T23:52:15Z",
     "group": "C2",
     "via": "CR",
     "manifest": "Cargo.lock",
-    "reason": "Registry package for chia-pos2 1.0.1. Declared Git revision unavailable via GitHub. Use the SHA-256-locked source archive and registry publication time.",
+    "reason": "chia-pos2 1.0.1. The declared repository URL failed. Matched archive VCS identity to Chia-Network/pos2-chip and checked the sources against the Git blobs.",
     "ref": "1.0.1",
     "archive": "https://static.crates.io/crates/chia-pos2/chia-pos2-1.0.1.crate",
     "archiveSHA256": "2820cbb13340c1502335490d38d45b8efc8f3947a93ff0a80ecbd6f1921cc2cf",

@@ -49,13 +49,17 @@ def partition(mapping, size):
 def validate(row, reasons):
     """Return counts, included lines and duplicate lines. No counter code or lexer."""
     n = row["physical"]
+    demand(isinstance(row["notes"], list) and all(isinstance(note,str) and note.strip() for note in row["notes"]), "Notes")
+    if row["role"]=="X.generated" or "X.generated" in row.get("roles",{}):
+        demand(row["notes"], "Missing generated-source evidence")
     if row["language"] is None:
         demand(row["role"] in reasons and row["role"].startswith("X."), row["role"])
         demand(all(row.get(k,0) is None for k in KEYS[2:7]), "Non-source has lexical counts")
-        demand(all(row[k]==0 for k in KEYS[7:10]), "Included without language")
+        demand(all(type(row[k])==int and row[k]==0 for k in KEYS[7:10]), "Included without language")
         demand(not {"roles","lines","duplicates"} & row.keys(), "Non-source ranges")
         return [1]+[0]*11, {}, set(), set(), set()
     demand(type(n)==int and n>=0, n)
+    demand(row["language"] == row["format"] and bool(row["language"]), "Language")
     lex = partition(row["lines"], n)
     demand(set(lex)=={"B","M","C"}, "Unexpected line class")
     roles = partition(row["roles"], n)
@@ -78,18 +82,18 @@ def validate(row, reasons):
     summary = [1, 1, n, len(lex["B"]), len(lex["M"]), len(lex["C"]), len(lex["C"] - high),
                len(low), len(high - low), len(high), int(bool(low)), int(bool(high))]
     for tag, count in zip(KEYS[2:10], summary[2:10], strict=True):
-        demand(row[tag] == count, (tag, count, row[tag]))
+        demand(type(row[tag])==int and row[tag] == count, (tag, count, row[tag]))
     return summary, per_role, high, pairs, lex["B"]
 
 
-def original(base, row, blank):
+def original(base, row, blank, matched_oid=None):
     if base is None or row["mode"] in {"160000","120000"}:
         return
     buf = (base/"tree"/row["source"]/row["path"]).read_bytes()
     demand(len(buf)==row["bytes"] and digest(buf)==row["sha256"], "Export hash")
-    if row["oid"] is not None:
+    if row["oid"] is not None or matched_oid is not None:
         prefix = b"blob " + str(len(buf)).encode("ascii") + b"\0"
-        demand(hashlib.sha1(prefix+buf).hexdigest()==row["oid"], "Git blob")
+        demand(hashlib.sha1(prefix+buf).hexdigest()==(row["oid"] or matched_oid), "Git blob")
     if row["language"] is not None:
         data = buf.decode("utf-8-sig",errors="surrogateescape")
         lines = re.split(r"\r\n|\r|\n",data)
@@ -103,6 +107,8 @@ def original(base, row, blank):
 def witnesses(row, origins, high, pairs, source):
     here = row["source"]+"/"+row["path"]
     proof = row.get("duplicates",{})
+    demand(isinstance(proof,dict) and set(proof) in (set(),{"same_line"},{"identical"}), "Unknown duplicate mode")
+    demand(bool(proof)==bool(pairs), "Duplicate marker")
     confirmed = set()
     if "identical" in proof:
         previous = "/".join(proof["identical"])
@@ -113,7 +119,9 @@ def witnesses(row, origins, high, pairs, source):
         for previous, matches in proof.get("same_line",{}).items():
             _, ids, text = origins[previous]
             used = set()
+            demand(matches, "Empty line witness")
             for new, old in matches:
+                demand(type(new)==type(old)==int, "Non-integer coordinates")
                 demand(new in pairs and new not in confirmed and old in ids and old not in used,
                        ("Repeated line witness",previous,new,old))
                 if source is not None:
@@ -137,12 +145,18 @@ def check(out, group, base, reasons):
         demand(digest((out/path).read_bytes())==expected, path)
     sources = {k for k,v in PINS.items() if v["group"]==group}
     demand(sources==info["snapshots"].keys(),"Missing snapshot")
-    inventory = {}
+    inventory, package_matches = {}, {}
     for key in sources:
         spec = PINS[key]
         header = info["snapshots"][key]
         for field in ("commit","committerUTC","archiveSHA256"):
             demand(spec.get(field)==header.get(field), (key,field))
+        if spec.get("archiveSHA256"):
+            matches=header["gitMatches"]
+            demand(len(matches)==81 and len({a[0] for a in matches.values()})==81, "Package coverage")
+            for name,(path,oid) in matches.items():
+                demand(re.fullmatch("[0-9a-f]{40}",oid) and ".." not in Path(path).parts, "Package reference")
+                package_matches[(key,name)]=oid
         if base is not None:
             manifest = json.loads((base/"meta"/(key+".json")).read_bytes())
             files = manifest.pop("files")
@@ -159,13 +173,26 @@ def check(out, group, base, reasons):
             r = json.loads(raw)
             src, p = r["source"], r["path"]
             demand(src in sources and (src,p) not in seen, (src,p))
+            demand(p and not Path(p).is_absolute() and ".." not in Path(p).parts, "Unexpected path")
+            if PINS[src].get("archiveSHA256"):
+                demand(r["mode"]=="archive" and r["oid"] is None, "Archive mode")
+            else:
+                demand(r["mode"] in {"100755","100644","120000","160000"}, "Git mode")
+                demand(re.fullmatch(r"[0-9a-f]{40}",r["oid"]), "Object identity")
+            if r["mode"] not in {"120000","160000"}:
+                demand(re.fullmatch(r"[0-9a-f]{64}",r["sha256"]), "Digest")
+            if r["mode"]=="160000":
+                demand(r["role"]=="X.link", "Submodule disposition")
             seen.add((src,p))
             try:
                 if base is not None:
                     demand(inventory.pop((src,p)) == [r[k] for k in ("bytes","sha256","oid","mode")],
                            "Source identity")
                 counts, rs, high, duplicate, blank = validate(r, reasons)
-                text = original(base, r, blank)
+                matched_oid=package_matches.pop((src,p),None)
+                if r["mode"]=="archive" and p not in {".cargo_vcs_info.json","Cargo.toml","Cargo.lock"}:
+                    demand(matched_oid, "Missing Git blob witness for archive entry")
+                text = original(base, r, blank, matched_oid)
                 witnesses(r, origins, high, duplicate, text)
             except Exception as error:
                 raise ValueError(src+"/"+p) from error
@@ -181,7 +208,7 @@ def check(out, group, base, reasons):
             name = r["language"] or "(unmeasured)"
             for label in (("total","all"), ("source",src), ("language",name)):
                 totals[label] = list(map(int.__add__, totals[label], counts))
-    demand(not inventory, "Missing raw records")
+    demand(not inventory and not package_matches, "Missing raw records")
     demand(sha.hexdigest()==info["jsonl_sha256"], "JSONL hash")
     grand = dict(zip(KEYS,totals["total","all"],strict=True))
     demand(sum(roles.values())==grand["code"], "Role total")

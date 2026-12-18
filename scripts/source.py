@@ -26,8 +26,8 @@ def pins():
     return json.loads((ROOT / "sources.json").read_text("utf-8"))
 
 
-def package_source(base, key, spec, download):
-    """Isolated archive checkout when the declared Git URL doesn't resolve."""
+def package_source(base, key, spec, download, read):
+    """Pin the exact Cargo package and cross-check its files in the source repository."""
     import tarfile
     import io
     from urllib.request import Request, urlopen
@@ -66,8 +66,38 @@ def package_source(base, key, spec, download):
     vcs = json.loads((target / ".cargo_vcs_info.json").read_text("utf-8"))
     require(vcs["git"]["sha1"] == spec["commit"] and not vcs["git"].get("dirty"), "Git metadata")
     require(vcs["path_in_vcs"] == spec["subpath"], "Unexpected subdirectory")
+    # Cargo expands two symlinks in the package. Check their literal
+    # Git content, never materialize or follow them on the host.
+    sub=spec["subpath"]+"/"
+    sha=spec["commit"]
+    require(read("show",sha+":"+sub+"cpp")==b"../../src","cpp link")
+    require(read("show",sha+":"+sub+"fse")==b"../../lib/fse","fse link")
+    matches={}
+    tree={}
+    for line in read("ls-tree","-rz","--full-tree",sha).split(b"\0"):
+        if not line:
+            continue
+        info,name=line.split(b"\t",1)
+        mode,kind,oid=info.decode("ascii").split()
+        if mode in ("100644","100755") and kind=="blob":
+            tree[name.decode("utf-8")]=oid
+    for m in rows:
+        p=m["path"]
+        if p in {".cargo_vcs_info.json","Cargo.toml","Cargo.lock"}:
+            continue
+        path=sub+p.removesuffix(".orig")
+        if p.startswith("cpp/"):
+            path="src/"+p[4:]
+        elif p.startswith("fse/"):
+            path="lib/fse/"+p[4:]
+        data=(target/p).read_bytes()
+        oid=hashlib.sha1(b"blob "+str(len(data)).encode("ascii")+b"\0"+data).hexdigest()
+        require(tree.get(path)==oid,(p,path,oid,tree.get(path)))
+        matches[p]=[path,oid]
+    require(len(matches)==81 and len(rows)==84,"Unexpected source package")
     with (meta / (key + ".json")).open("x", encoding="utf-8") as f:
-        json.dump(dict(commit=spec["commit"], tree=None, committerUTC=None,
+        json.dump(dict(commit=spec["commit"],tree=read("rev-parse",sha+"^{tree}").decode().strip(),
+                       committerUTC=spec["committerUTC"],gitMatches=matches,
                        archiveSHA256=spec["archiveSHA256"], files=sorted(rows, key=lambda r: r["path"])),
                   f, ensure_ascii=False, separators=(",", ":"))
         f.write("\n")
@@ -81,8 +111,6 @@ def get_one(base, key, git, download):
     require(re.fullmatch("[0-9a-f]{40}", sha), sha)
     require(re.fullmatch("[A-Za-z0-9_-]+", key), key)
     base.mkdir(parents=True, exist_ok=True)
-    if "archive" in spec:
-        return package_source(base, key, spec, download)
     dest = base / key
     if download:
         require(not dest.exists(), "Use an empty destination")
@@ -93,12 +121,14 @@ def get_one(base, key, git, download):
     def read(*args):
         return sp.check_output(cmd + list(args), env=GIT_ENV)
     require(read("rev-parse", "HEAD").decode().strip() == sha, "Wrong HEAD")
-    if download:
-        return
     date = read("show", "-s", "--format=%ct", sha).decode().strip()
     from datetime import datetime, timezone
     iso = datetime.fromtimestamp(int(date), timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     require(iso == spec["committerUTC"], f"Wrong date {iso}")
+    if "archive" in spec:
+        return package_source(base,key,spec,download,read)
+    if download:
+        return
     # A separate raw-blob tree prevents line-ending conversion, LFS filters,
     # executable bits or symlink traversal from affecting measurement.
     target = base / "tree" / key
