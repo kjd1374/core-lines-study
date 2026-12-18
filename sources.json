@@ -1,0 +1,388 @@
+{
+  "AT": {
+    "repository": "attocash/node",
+    "commit": "575cfc2f77ad3c699e255f1f8ae732f92acebdf5",
+    "committerUTC": "2026-12-17T20:34:44Z",
+    "group": "AT",
+    "via": "selection.json",
+    "ref": "main"
+  },
+  "A1": {
+    "repository": "aleo-labs-protocol/snarkOS",
+    "commit": "25b224eee64f7c569223a4b577ae5d30e0b4b77f",
+    "committerUTC": "2026-12-17T16:15:15Z",
+    "group": "A1",
+    "via": "selection.json",
+    "ref": "staging"
+  },
+  "D1": {
+    "repository": "bitcoin/bitcoin",
+    "commit": "8889a69ded31f973111e9d02d9ea7b47f825f05b",
+    "committerUTC": "2026-12-17T22:04:42Z",
+    "group": "D1",
+    "via": "selection.json",
+    "ref": "master"
+  },
+  "A2": {
+    "repository": "bnb-chain/bsc",
+    "commit": "51bc0a1158d93e30c02113d188dab676c4dd1c7f",
+    "committerUTC": "2026-12-17T07:11:51Z",
+    "group": "A2",
+    "via": "selection.json",
+    "ref": "master"
+  },
+  "C2": {
+    "repository": "Chia-Network/chia-blockchain",
+    "commit": "16fe07f9170eca3f93e40ce1fadbb144080016bb",
+    "committerUTC": "2026-12-18T00:44:59Z",
+    "group": "C2",
+    "via": "selection.json",
+    "ref": "main"
+  },
+  "ATC": {
+    "repository": "attocash/commons",
+    "commit": "979b0103a6c8b554848be5fbd271fc88037e7df7",
+    "committerUTC": "2026-09-08T19:40:59Z",
+    "group": "AT",
+    "via": "AT",
+    "manifest": "build.gradle.kts",
+    "reason": "cash.atto commons 8.0.0",
+    "ref": "v8.0.0"
+  },
+  "AV": {
+    "repository": "aleo-labs-protocol/snarkVM",
+    "commit": "fb3aea174d9283bfe78f0de0739e0cf862af28f2",
+    "committerUTC": "2026-12-17T02:41:14Z",
+    "group": "A1",
+    "via": "A1",
+    "manifest": "Cargo.lock",
+    "reason": "snarkvm pinned revision",
+    "ref": "fb3aea174d9283bfe78f0de0739e0cf862af28f2"
+  },
+  "CR": {
+    "repository": "Chia-Network/chia_rs",
+    "commit": "381c52caf7523e15ca3589fce69f82dc2e1fde90",
+    "committerUTC": "2026-12-03T19:42:19Z",
+    "group": "C2",
+    "via": "C2",
+    "manifest": "poetry.lock",
+    "reason": "Locked Chia package chia_rs 0.56.1",
+    "ref": "0.56.1"
+  },
+  "CB": {
+    "repository": "Chia-Network/chiabip158",
+    "commit": "312c92c055a9c8f27689918f8eba8dcde2e4d69a",
+    "committerUTC": "2025-11-06T18:10:29Z",
+    "group": "C2",
+    "via": "C2",
+    "manifest": "poetry.lock",
+    "reason": "Locked Chia package chiabip158 1.5.4",
+    "ref": "1.5.4"
+  },
+  "CP": {
+    "repository": "Chia-Network/chiapos",
+    "commit": "5e387b7f1b63443c3d18787a06b776a3164f6b15",
+    "committerUTC": "2025-11-05T17:39:55Z",
+    "group": "C2",
+    "via": "C2",
+    "manifest": "poetry.lock",
+    "reason": "Locked Chia package chiapos 2.0.12",
+    "ref": "2.0.12"
+  },
+  "CV": {
+    "repository": "Chia-Network/chiavdf",
+    "commit": "b72bae6f1d013183c7d89a9e5aeef7f8215b26e9",
+    "committerUTC": "2026-11-09T12:03:59Z",
+    "group": "C2",
+    "via": "C2",
+    "manifest": "poetry.lock",
+    "reason": "Locked Chia package chiavdf 1.2.3",
+    "ref": "1.2.3"
+  },
+  "CL": {
+    "repository": "Chia-Network/clvm",
+    "commit": "00c47c9bb7f1e637d37b908e6de80cc7efca3bb6",
+    "committerUTC": "2025-09-17T17:19:57Z",
+    "group": "C2",
+    "via": "C2",
+    "manifest": "poetry.lock",
+    "reason": "Locked Chia package clvm 0.9.15",
+    "ref": "0.9.15"
+  },
+  "BF": {
+    "repository": "bnb-chain/fastssz",
+    "commit": "4734d6f3381062757cd183b26438d8394e99e412",
+    "committerUTC": "2024-03-08T07:27:54Z",
+    "group": "A2",
+    "via": "A2",
+    "manifest": "go.mod",
+    "reason": "Go module or replacement fastssz v0.1.2",
+    "ref": "v0.1.2"
+  },
+  "BI": {
+    "repository": "bnb-chain/ics23",
+    "commit": "c42bf0157251d60bea593054b9bbe9ec55b0dfd6",
+    "committerUTC": "2022-10-25T06:08:28Z",
+    "group": "A2",
+    "via": "A2",
+    "manifest": "go.mod",
+    "reason": "Go module or replacement ics23 v0.1.0",
+    "ref": "v0.1.0"
+  },
+  "BG": {
+    "repository": "bnb-chain/greenfield-cometbft",
+    "commit": "1d6ca8f26cf781b5e2f0b09c6b1daf5b20c66751",
+    "committerUTC": "2025-06-18T08:11:00Z",
+    "group": "A2",
+    "via": "A2",
+    "manifest": "go.mod",
+    "reason": "Go module or replacement greenfield-cometbft v1.3.2",
+    "ref": "v1.3.2"
+  },
+  "BT": {
+    "repository": "bnb-chain/tendermint",
+    "commit": "2e1acfca207bb9bec5599d74b316158c7fa4f706",
+    "committerUTC": "2025-06-16T06:06:38Z",
+    "group": "A2",
+    "via": "A2",
+    "manifest": "go.mod",
+    "reason": "Go module or replacement tendermint v0.31.17",
+    "ref": "v0.31.17"
+  },
+  "CM": {
+    "repository": "Chia-Network/clvm_rs",
+    "commit": "6bffae11e26833582447c2378c5c4dbaff48574e",
+    "committerUTC": "2026-12-03T14:06:36Z",
+    "group": "C2",
+    "via": "CR",
+    "manifest": "Cargo.lock",
+    "reason": "Locked clvmr 0.24.0 and any same-revision siblings per provenance-crates.json",
+    "ref": "6bffae11e26833582447c2378c5c4dbaff48574e"
+  },
+  "CQ": {
+    "repository": "Chia-Network/chia_puzzles",
+    "commit": "6064a10855289d88c9b3752609059871bf5f5769",
+    "committerUTC": "2025-01-08T18:15:43Z",
+    "group": "C2",
+    "via": "CR",
+    "manifest": "Cargo.lock",
+    "reason": "Locked chia-puzzles 0.20.1 and any same-revision siblings per provenance-crates.json",
+    "ref": "6064a10855289d88c9b3752609059871bf5f5769"
+  },
+  "C55": {
+    "repository": "Chia-Network/chia_rs",
+    "commit": "f13ea15aa8261c3b74747d1db9beb48485f920aa",
+    "committerUTC": "2026-11-19T14:17:46Z",
+    "group": "C2",
+    "via": "CR",
+    "manifest": "Cargo.lock",
+    "reason": "Locked chia-bls 0.55.0 and any same-revision siblings per provenance-crates.json",
+    "ref": "f13ea15aa8261c3b74747d1db9beb48485f920aa"
+  },
+  "C52": {
+    "repository": "Chia-Network/chia_rs",
+    "commit": "570bc9b39651c25a110d073aa380a2761cda7765",
+    "committerUTC": "2026-10-22T13:57:30Z",
+    "group": "C2",
+    "via": "CR",
+    "manifest": "Cargo.lock",
+    "reason": "Locked chia-sha2 0.52.1 and any same-revision siblings per provenance-crates.json",
+    "ref": "570bc9b39651c25a110d073aa380a2761cda7765"
+  },
+  "B01": {
+    "repository": "bnb-chain/bsc-genesis-contract",
+    "commit": "af4f3993303213052222f55c721e661862d19638",
+    "committerUTC": "2021-01-11T03:57:14Z",
+    "group": "A2",
+    "via": "A2",
+    "manifest": "core/systemcontracts/upgrade.go",
+    "reason": "mirror mainNet CommitUrl, lines 229, 234, 239",
+    "ref": "af4f3993303213052222f55c721e661862d19638"
+  },
+  "B02": {
+    "repository": "bnb-chain/bsc-genesis-contract",
+    "commit": "ce622fef469d84ee418fa6181f3ac962412a5f4f",
+    "committerUTC": "2021-10-25T07:45:06Z",
+    "group": "A2",
+    "via": "A2",
+    "manifest": "core/systemcontracts/upgrade.go",
+    "reason": "bruno mainNet CommitUrl, lines 271",
+    "ref": "ce622fef469d84ee418fa6181f3ac962412a5f4f"
+  },
+  "B03": {
+    "repository": "bnb-chain/bsc-genesis-contract",
+    "commit": "db8bb560ac5a1265c685b719c7e976dced162310",
+    "committerUTC": "2022-04-28T10:06:59Z",
+    "group": "A2",
+    "via": "A2",
+    "manifest": "core/systemcontracts/upgrade.go",
+    "reason": "euler mainNet CommitUrl, lines 293, 298",
+    "ref": "db8bb560ac5a1265c685b719c7e976dced162310"
+  },
+  "B04": {
+    "repository": "bnb-chain/bsc-genesis-contract",
+    "commit": "8cfa94e657670d60ac1ff0563cddcf4664f77227",
+    "committerUTC": "2022-10-11T02:06:19Z",
+    "group": "A2",
+    "via": "A2",
+    "manifest": "core/systemcontracts/upgrade.go",
+    "reason": "gibbs mainNet CommitUrl, lines 325, 330",
+    "ref": "8cfa94e657670d60ac1ff0563cddcf4664f77227"
+  },
+  "B05": {
+    "repository": "bnb-chain/bsc-genesis-contract",
+    "commit": "c184a00160b6a2d884b4d6efebe1358a047e9e57",
+    "committerUTC": "2022-10-11T01:37:55Z",
+    "group": "A2",
+    "via": "A2",
+    "manifest": "core/systemcontracts/upgrade.go",
+    "reason": "moran mainNet CommitUrl, lines 357, 362, 367",
+    "ref": "c184a00160b6a2d884b4d6efebe1358a047e9e57"
+  },
+  "B06": {
+    "repository": "bnb-chain/bsc-genesis-contract",
+    "commit": "78e13b1d3a5a1b08c9208af94a9b14fc1efda213",
+    "committerUTC": "2023-03-10T02:47:32Z",
+    "group": "A2",
+    "via": "A2",
+    "manifest": "core/systemcontracts/upgrade.go",
+    "reason": "planck mainNet CommitUrl, lines 399, 404, 409",
+    "ref": "78e13b1d3a5a1b08c9208af94a9b14fc1efda213"
+  },
+  "B07": {
+    "repository": "bnb-chain/bsc-genesis-contract",
+    "commit": "b144718e94d7a1ebb24a7103202300f08826f369",
+    "committerUTC": "2023-04-20T08:00:17Z",
+    "group": "A2",
+    "via": "A2",
+    "manifest": "core/systemcontracts/upgrade.go",
+    "reason": "luban mainNet CommitUrl, lines 446, 451, 456, 461, 466",
+    "ref": "b144718e94d7a1ebb24a7103202300f08826f369"
+  },
+  "B08": {
+    "repository": "bnb-chain/bsc-genesis-contract",
+    "commit": "0f352c4623898d92664a46cbfc26c52b79aad838",
+    "committerUTC": "2023-05-10T02:19:50Z",
+    "group": "A2",
+    "via": "A2",
+    "manifest": "core/systemcontracts/upgrade.go",
+    "reason": "plato mainNet CommitUrl, lines 508, 513",
+    "ref": "0f352c4623898d92664a46cbfc26c52b79aad838"
+  },
+  "B09": {
+    "repository": "bnb-chain/bsc-genesis-contract",
+    "commit": "b3a5c1fa8882c0e546dc5ba913ce4db77ec9befe",
+    "committerUTC": "2023-12-06T09:34:57Z",
+    "group": "A2",
+    "via": "A2",
+    "manifest": "core/systemcontracts/upgrade.go",
+    "reason": "kepler mainNet CommitUrl, lines 540, 545, 550",
+    "ref": "b3a5c1fa8882c0e546dc5ba913ce4db77ec9befe"
+  },
+  "B10": {
+    "repository": "bnb-chain/bsc-genesis-contract",
+    "commit": "2dbebb57a0d436d6a30b78c1f123395035249035",
+    "committerUTC": "2024-03-27T07:04:03Z",
+    "group": "A2",
+    "via": "A2",
+    "manifest": "core/systemcontracts/upgrade.go",
+    "reason": "feynman mainNet CommitUrl, lines 582, 587, 592, 597, 602, 607, 612, 617, 622, 627, 632, 637",
+    "ref": "2dbebb57a0d436d6a30b78c1f123395035249035"
+  },
+  "B11": {
+    "repository": "bnb-chain/bsc-genesis-contract",
+    "commit": "b743ce3f1f1e94c349b175cd6593bc263463b33b",
+    "committerUTC": "2024-06-25T08:50:11Z",
+    "group": "A2",
+    "via": "A2",
+    "manifest": "core/systemcontracts/upgrade.go",
+    "reason": "haberFix mainNet CommitUrl, lines 736, 741",
+    "ref": "b743ce3f1f1e94c349b175cd6593bc263463b33b"
+  },
+  "B12": {
+    "repository": "bnb-chain/bsc-genesis-contract",
+    "commit": "398c9364aad5261c1ecd90ac3ab2df89b65c45e3",
+    "committerUTC": "2024-07-24T07:15:36Z",
+    "group": "A2",
+    "via": "A2",
+    "manifest": "core/systemcontracts/upgrade.go",
+    "reason": "bohr mainNet CommitUrl, lines 768, 773",
+    "ref": "398c9364aad5261c1ecd90ac3ab2df89b65c45e3"
+  },
+  "B13": {
+    "repository": "bnb-chain/bsc-genesis-contract",
+    "commit": "020c0459e37d1f9d635c1cff86dd1099ab1383fa",
+    "committerUTC": "2024-10-11T08:08:57Z",
+    "group": "A2",
+    "via": "A2",
+    "manifest": "core/systemcontracts/upgrade.go",
+    "reason": "pascal mainNet CommitUrl, lines 800, 805, 810, 815, 820, 825, 830, 835, 840, 845, 850, 855, 860, 865, 870, 875, 880",
+    "ref": "020c0459e37d1f9d635c1cff86dd1099ab1383fa"
+  },
+  "B14": {
+    "repository": "bnb-chain/bsc-genesis-contract",
+    "commit": "44ebc6c17a00bd24db3240141a78091528dcebbb",
+    "committerUTC": "2025-03-25T08:49:21Z",
+    "group": "A2",
+    "via": "A2",
+    "manifest": "core/systemcontracts/upgrade.go",
+    "reason": "lorentz mainNet CommitUrl, lines 982",
+    "ref": "44ebc6c17a00bd24db3240141a78091528dcebbb"
+  },
+  "B15": {
+    "repository": "bnb-chain/bsc-genesis-contract",
+    "commit": "bf3ac733f8aaf93ed88ca0ad2dcddd051166e4e1",
+    "committerUTC": "2025-05-15T07:57:50Z",
+    "group": "A2",
+    "via": "A2",
+    "manifest": "core/systemcontracts/upgrade.go",
+    "reason": "maxwell mainNet CommitUrl, lines 1004",
+    "ref": "bf3ac733f8aaf93ed88ca0ad2dcddd051166e4e1"
+  },
+  "B16": {
+    "repository": "bnb-chain/bsc-genesis-contract",
+    "commit": "34618f607f8356cf147dde6a69fae150bd53d5bf",
+    "committerUTC": "2025-09-25T06:03:11Z",
+    "group": "A2",
+    "via": "A2",
+    "manifest": "core/systemcontracts/upgrade.go",
+    "reason": "fermi mainNet CommitUrl, lines 1037",
+    "ref": "34618f607f8356cf147dde6a69fae150bd53d5bf"
+  },
+  "B17": {
+    "repository": "bnb-chain/bsc-genesis-contract",
+    "commit": "041881a02475638b19f3d840871b7621cdebd8f8",
+    "committerUTC": "2026-06-15T07:01:30Z",
+    "group": "A2",
+    "via": "A2",
+    "manifest": "core/systemcontracts/upgrade.go",
+    "reason": "pasteur mainNet CommitUrl, lines 1070, 1075",
+    "ref": "041881a02475638b19f3d840871b7621cdebd8f8"
+  },
+  "B18": {
+    "repository": "bnb-chain/bsc-genesis-contract",
+    "commit": "2620fb411b0c950dd0abfc4e75fe13393a82c632",
+    "committerUTC": "2026-09-10T06:53:39Z",
+    "group": "A2",
+    "via": "A2",
+    "manifest": "core/systemcontracts/upgrade.go",
+    "reason": "jenner mainNet CommitUrl, lines 1118",
+    "ref": "2620fb411b0c950dd0abfc4e75fe13393a82c632"
+  },
+  "CZ": {
+    "repository": "Chia-Network/pos2",
+    "commit": "077c692b51a32cde748e6a8f1ccefe5354c81fa8",
+    "committerUTC": null,
+    "group": "C2",
+    "via": "CR",
+    "manifest": "Cargo.lock",
+    "reason": "Registry package for chia-pos2 1.0.1. Declared Git revision unavailable via GitHub. Use the SHA-256-locked source archive and registry publication time.",
+    "ref": "1.0.1",
+    "archive": "https://static.crates.io/crates/chia-pos2/chia-pos2-1.0.1.crate",
+    "archiveSHA256": "2820cbb13340c1502335490d38d45b8efc8f3947a93ff0a80ecbd6f1921cc2cf",
+    "publishedUTC": "2026-11-18T23:56:51.922046Z",
+    "registry": "https://crates.io/api/v1/crates/chia-pos2/1.0.1",
+    "package": "chia-pos2",
+    "subpath": "crates/chia-pos2"
+  }
+}
