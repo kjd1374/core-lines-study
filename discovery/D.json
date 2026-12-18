@@ -1,0 +1,120 @@
+{
+  "key": "D",
+  "url": "https://api.coinpaprika.com/v1/coins",
+  "began": "2026-12-18T03:02:19.631Z",
+  "ended": "2026-12-18T03:02:20.302Z",
+  "bytes": 7656480,
+  "rawSHA256": "3165e4cd08e1f55579d41f99c451c47ab0920d81bc724908ee8555dd348ca305",
+  "rowsReturned": 63117,
+  "positiveActiveCoins": 675,
+  "hits": [
+    {
+      "slot": "D1",
+      "id": "btc-bitcoin",
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "rank": 1,
+      "type": "coin",
+      "is_active": true
+    },
+    {
+      "slot": "D2",
+      "id": "eth-ethereum",
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "rank": 2,
+      "type": "coin",
+      "is_active": true
+    },
+    {
+      "slot": "D3",
+      "id": "bnb-binance-coin",
+      "name": "BNB",
+      "symbol": "BNB",
+      "rank": 5,
+      "type": "coin",
+      "is_active": true
+    },
+    {
+      "slot": "D4",
+      "id": "xrp-xrp",
+      "name": "XRP",
+      "symbol": "XRP",
+      "rank": 6,
+      "type": "coin",
+      "is_active": true
+    },
+    {
+      "slot": "D5",
+      "id": "sol-solana",
+      "name": "Solana",
+      "symbol": "SOL",
+      "rank": 7,
+      "type": "coin",
+      "is_active": true
+    },
+    {
+      "slot": "D6",
+      "id": "trx-tron",
+      "name": "TRON",
+      "symbol": "TRX",
+      "rank": 8,
+      "type": "coin",
+      "is_active": true
+    },
+    {
+      "slot": "D7",
+      "id": "hype-hyperliquid",
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "rank": 9,
+      "type": "coin",
+      "is_active": true
+    },
+    {
+      "slot": "D8",
+      "id": "zec-zcash",
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "rank": 11,
+      "type": "coin",
+      "is_active": true
+    },
+    {
+      "slot": "D9",
+      "id": "doge-dogecoin",
+      "name": "Dogecoin",
+      "symbol": "DOGE",
+      "rank": 14,
+      "type": "coin",
+      "is_active": true
+    },
+    {
+      "slot": "D10",
+      "id": "xmr-monero",
+      "name": "Monero",
+      "symbol": "XMR",
+      "rank": 15,
+      "type": "coin",
+      "is_active": true
+    },
+    {
+      "slot": "D11",
+      "id": "wbt-whitebit",
+      "name": "WhiteBIT Coin",
+      "symbol": "WBT",
+      "rank": 19,
+      "type": "coin",
+      "is_active": true
+    },
+    {
+      "slot": "D12",
+      "id": "ada-cardano",
+      "name": "Cardano",
+      "symbol": "ADA",
+      "rank": 21,
+      "type": "coin",
+      "is_active": true
+    }
+  ]
+}

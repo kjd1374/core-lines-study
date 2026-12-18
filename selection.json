@@ -1,0 +1,2376 @@
+{
+  "cutoff": "2026-12-18T03:00:00Z",
+  "planCommit": "ba5aaf6ef886cac9da1a88649b42e80fc5a724ca",
+  "baseline": {
+    "slot": "AT",
+    "network": "Atto",
+    "node": "Atto Node (voter)",
+    "implementation": [
+      "AT"
+    ],
+    "why": "Customer baseline. The live voting node maintains its own ledger, validates state, exchanges peer data and votes. Use local signing, with peer networking and storage. No separate remote signer service is necessary.",
+    "license": "Custom Atto Node License. See the additional public token network fork allocation condition, including its 1% provision. Public source with an extra condition. No claim of OSI approval. Fixed comparator outside the candidate screen.",
+    "paths": [
+      {
+        "id": "AT",
+        "label": "node",
+        "path": "README.md",
+        "from": 1,
+        "to": 11,
+        "sha256": "fc883b51dde79ea1cb81f5843a0c52c13052b06076de7459c607de40aa15283f",
+        "fetchedUTC": "2026-12-18T03:03:44.753Z",
+        "url": "https://github.com/attocash/node/blob/575cfc2f77ad3c699e255f1f8ae732f92acebdf5/README.md#L1-L11"
+      },
+      {
+        "id": "AT",
+        "label": "ledger and votes",
+        "path": "README.md",
+        "from": 27,
+        "to": 40,
+        "sha256": "fc883b51dde79ea1cb81f5843a0c52c13052b06076de7459c607de40aa15283f",
+        "fetchedUTC": "2026-12-18T03:03:44.753Z",
+        "url": "https://github.com/attocash/node/blob/575cfc2f77ad3c699e255f1f8ae732f92acebdf5/README.md#L27-L40"
+      },
+      {
+        "id": "AT",
+        "label": "native build",
+        "path": "README.md",
+        "from": 312,
+        "to": 322,
+        "sha256": "fc883b51dde79ea1cb81f5843a0c52c13052b06076de7459c607de40aa15283f",
+        "fetchedUTC": "2026-12-18T03:03:44.753Z",
+        "url": "https://github.com/attocash/node/blob/575cfc2f77ad3c699e255f1f8ae732f92acebdf5/README.md#L312-L322"
+      },
+      {
+        "id": "AT",
+        "label": "binary",
+        "path": "Dockerfile",
+        "from": 13,
+        "to": 26,
+        "sha256": "005a3c7dc022a2a3f102d27ff3db4f0b5d705be2d64ee7892b7f91edc24f89d5",
+        "fetchedUTC": "2026-12-18T03:07:59.644Z",
+        "url": "https://github.com/attocash/node/blob/575cfc2f77ad3c699e255f1f8ae732f92acebdf5/Dockerfile#L13-L26"
+      },
+      {
+        "id": "AT",
+        "label": "LIVE profile",
+        "path": "src/main/resources/application-live.yaml",
+        "from": 1,
+        "to": 7,
+        "sha256": "b6501c85ed10aa345f26d21b00feab02ea64fa61ec1f0d6e825a71a7172c99da",
+        "fetchedUTC": "2026-12-18T03:08:00.475Z",
+        "url": "https://github.com/attocash/node/blob/575cfc2f77ad3c699e255f1f8ae732f92acebdf5/src/main/resources/application-live.yaml#L1-L7"
+      },
+      {
+        "label": "voter guide",
+        "url": "https://atto.cash/docs/integration/node"
+      },
+      {
+        "id": "AT",
+        "label": "terms",
+        "path": "LICENSE",
+        "from": 26,
+        "to": 56,
+        "sha256": "1f0d72af94de644c2a305c49f8e7e0bb2aa30522bd0b153475ee4521312c0b6d",
+        "fetchedUTC": "2026-12-18T03:05:04.847Z",
+        "url": "https://github.com/attocash/node/blob/575cfc2f77ad3c699e255f1f8ae732f92acebdf5/LICENSE#L26-L56"
+      }
+    ],
+    "maint": [
+      {
+        "id": "AT",
+        "kind": "release",
+        "ref": "v1.40",
+        "date": "2026-11-11T19:59:06Z",
+        "url": "https://github.com/attocash/node/releases/tag/v1.40",
+        "reason": "Peer transport and transaction recovery"
+      }
+    ],
+    "action": "baseline"
+  },
+  "log": [
+    {
+      "index": 1,
+      "slot": "A1",
+      "network": "Aleo",
+      "node": "snarkOS (validator)",
+      "implementation": [
+        "A1"
+      ],
+      "eligible": true,
+      "why": "The Aleo project identifies snarkOS as the node that maintains application state. Its mainnet validator participates in consensus. The release schedules mainnet changes. The default staging branch is the study pin.",
+      "license": "Apache-2.0",
+      "paths": [
+        {
+          "id": "A1",
+          "label": "network and roles",
+          "path": "README.md",
+          "from": 39,
+          "to": 50,
+          "sha256": "4eee658a7ffb200e025dfd70b7f2b5648d1cfc76dc65edaf808fa75dcdda48aa",
+          "fetchedUTC": "2026-12-18T03:03:46.870Z",
+          "url": "https://github.com/aleo-labs-protocol/snarkOS/blob/25b224eee64f7c569223a4b577ae5d30e0b4b77f/README.md#L39-L50"
+        },
+        {
+          "id": "A1",
+          "label": "mainnet build",
+          "path": "README.md",
+          "from": 84,
+          "to": 104,
+          "sha256": "4eee658a7ffb200e025dfd70b7f2b5648d1cfc76dc65edaf808fa75dcdda48aa",
+          "fetchedUTC": "2026-12-18T03:03:46.870Z",
+          "url": "https://github.com/aleo-labs-protocol/snarkOS/blob/25b224eee64f7c569223a4b577ae5d30e0b4b77f/README.md#L84-L104"
+        },
+        {
+          "id": "A1",
+          "label": "validator launch",
+          "path": "README.md",
+          "from": 189,
+          "to": 193,
+          "sha256": "4eee658a7ffb200e025dfd70b7f2b5648d1cfc76dc65edaf808fa75dcdda48aa",
+          "fetchedUTC": "2026-12-18T03:03:46.870Z",
+          "url": "https://github.com/aleo-labs-protocol/snarkOS/blob/25b224eee64f7c569223a4b577ae5d30e0b4b77f/README.md#L189-L193"
+        },
+        {
+          "label": "Aleo",
+          "url": "https://aleo.org/"
+        }
+      ],
+      "maint": [
+        {
+          "id": "A1",
+          "kind": "release",
+          "ref": "v5.1.0",
+          "date": "2026-12-09T23:17:16Z",
+          "url": "https://github.com/aleo-labs-protocol/snarkOS/releases/tag/v5.1.0",
+          "reason": "Mainnet V24 and router version transition"
+        }
+      ],
+      "action": "select"
+    },
+    {
+      "index": 2,
+      "slot": "B1",
+      "network": null,
+      "eligible": false,
+      "duplicateOf": null,
+      "why": "Curated agent skills repository. No specific production ledger.",
+      "paths": [
+        {
+          "id": "B1",
+          "label": "project",
+          "path": "README.md",
+          "from": 34,
+          "to": 38,
+          "sha256": "46e87984c83398b30e2531941c4ad39519eb0857966de2748aa9c44e0011722a",
+          "fetchedUTC": "2026-12-18T03:04:16.181Z",
+          "url": "https://github.com/VoltAgent/claude-code-skills/blob/5bf3e6921d9067e6245488203f15d9c342c04844/README.md#L34-L38"
+        }
+      ],
+      "action": "exclude"
+    },
+    {
+      "index": 3,
+      "slot": "C1",
+      "network": null,
+      "eligible": false,
+      "duplicateOf": "B1",
+      "why": "Same skills catalogue as B1.",
+      "paths": [
+        {
+          "id": "B1",
+          "label": "project",
+          "path": "README.md",
+          "from": 34,
+          "to": 38,
+          "sha256": "46e87984c83398b30e2531941c4ad39519eb0857966de2748aa9c44e0011722a",
+          "fetchedUTC": "2026-12-18T03:04:16.181Z",
+          "url": "https://github.com/VoltAgent/claude-code-skills/blob/5bf3e6921d9067e6245488203f15d9c342c04844/README.md#L34-L38"
+        }
+      ],
+      "action": "duplicate"
+    },
+    {
+      "index": 4,
+      "slot": "D1",
+      "network": "Bitcoin",
+      "node": "Bitcoin Core (bitcoind)",
+      "implementation": [
+        "D1"
+      ],
+      "eligible": true,
+      "why": "The directory points directly to Bitcoin Core. A full peer verifies the Bitcoin chain under its own consensus rules. Its headless program and public network operation are documented.",
+      "license": "MIT",
+      "paths": [
+        {
+          "id": "D1",
+          "label": "full verification",
+          "path": "README.md",
+          "from": 9,
+          "to": 28,
+          "sha256": "45916e6961540c536e8b17b3a4d3305393afce5b407d1ea3da82c246cba8aa5d",
+          "fetchedUTC": "2026-12-18T03:03:48.977Z",
+          "url": "https://github.com/bitcoin/bitcoin/blob/8889a69ded31f973111e9d02d9ea7b47f825f05b/README.md#L9-L28"
+        },
+        {
+          "id": "D1",
+          "label": "build",
+          "path": "doc/build-unix.md",
+          "from": 1,
+          "to": 14,
+          "sha256": "3a6a1eaa953711a7f914a681c03eee40456918f9cd7743fda337b437dcdcf486",
+          "fetchedUTC": "2026-12-18T03:08:00.886Z",
+          "url": "https://github.com/bitcoin/bitcoin/blob/8889a69ded31f973111e9d02d9ea7b47f825f05b/doc/build-unix.md#L1-L14"
+        },
+        {
+          "id": "D1",
+          "label": "headless run",
+          "path": "doc/README.md",
+          "from": 10,
+          "to": 20,
+          "sha256": "14c0e7f2afd35dcb908641355f80991bd4f748fd2965b9330d629a75b1fe72ff",
+          "fetchedUTC": "2026-12-18T03:08:01.293Z",
+          "url": "https://github.com/bitcoin/bitcoin/blob/8889a69ded31f973111e9d02d9ea7b47f825f05b/doc/README.md#L10-L20"
+        },
+        {
+          "label": "production guide",
+          "url": "https://bitcoin.org/en/full-node"
+        },
+        {
+          "label": "distribution",
+          "url": "https://bitcoincore.org/en/download/"
+        }
+      ],
+      "maint": [
+        {
+          "id": "D1",
+          "kind": "release",
+          "ref": "v31.3",
+          "date": "2026-11-20T11:29:43Z",
+          "url": "https://github.com/bitcoin/bitcoin/releases/tag/v31.3",
+          "reason": "Production bug-fix release"
+        },
+        {
+          "id": "D1",
+          "kind": "runtime",
+          "ref": "a0545eb8577580c1222de5951b07079ed7a81f31",
+          "date": "2026-11-30T20:15:41Z",
+          "url": "https://github.com/bitcoin/bitcoin/commit/a0545eb8577580c1222de5951b07079ed7a81f31",
+          "path": "src/net_processing.cpp",
+          "reason": "Peer transaction handling after a package fee failure"
+        }
+      ],
+      "action": "select"
+    },
+    {
+      "index": 5,
+      "slot": "A2",
+      "network": "BNB Smart Chain",
+      "node": "BSC geth (Parlia)",
+      "implementation": [
+        "A2"
+      ],
+      "eligible": true,
+      "why": "The fork maintains its own ledger and validator set. Parlia uses system contracts and its own block-production rules. Use the documented mainnet binary. The maintenance evidence is the mainnet upgrade, independent of the newer testnet announcement.",
+      "license": "LGPL-3.0 library and GPL-3.0 command programs per README",
+      "paths": [
+        {
+          "id": "A2",
+          "label": "chain",
+          "path": "README.md",
+          "from": 13,
+          "to": 17,
+          "sha256": "3f674aebfa3cbed151df1b0759529059682abbb95001139c365a448d507c0ed9",
+          "fetchedUTC": "2026-12-18T03:03:51.116Z",
+          "url": "https://github.com/bnb-chain/bsc/blob/51bc0a1158d93e30c02113d188dab676c4dd1c7f/README.md#L13-L17"
+        },
+        {
+          "id": "A2",
+          "label": "Parlia",
+          "path": "README.md",
+          "from": 40,
+          "to": 45,
+          "sha256": "3f674aebfa3cbed151df1b0759529059682abbb95001139c365a448d507c0ed9",
+          "fetchedUTC": "2026-12-18T03:03:51.116Z",
+          "url": "https://github.com/bnb-chain/bsc/blob/51bc0a1158d93e30c02113d188dab676c4dd1c7f/README.md#L40-L45"
+        },
+        {
+          "id": "A2",
+          "label": "build",
+          "path": "README.md",
+          "from": 54,
+          "to": 65,
+          "sha256": "3f674aebfa3cbed151df1b0759529059682abbb95001139c365a448d507c0ed9",
+          "fetchedUTC": "2026-12-18T03:03:51.116Z",
+          "url": "https://github.com/bnb-chain/bsc/blob/51bc0a1158d93e30c02113d188dab676c4dd1c7f/README.md#L54-L65"
+        },
+        {
+          "id": "A2",
+          "label": "node run",
+          "path": "README.md",
+          "from": 107,
+          "to": 155,
+          "sha256": "3f674aebfa3cbed151df1b0759529059682abbb95001139c365a448d507c0ed9",
+          "fetchedUTC": "2026-12-18T03:03:51.116Z",
+          "url": "https://github.com/bnb-chain/bsc/blob/51bc0a1158d93e30c02113d188dab676c4dd1c7f/README.md#L107-L155"
+        },
+        {
+          "id": "A2",
+          "label": "licenses",
+          "path": "README.md",
+          "from": 297,
+          "to": 305,
+          "sha256": "3f674aebfa3cbed151df1b0759529059682abbb95001139c365a448d507c0ed9",
+          "fetchedUTC": "2026-12-18T03:03:51.116Z",
+          "url": "https://github.com/bnb-chain/bsc/blob/51bc0a1158d93e30c02113d188dab676c4dd1c7f/README.md#L297-L305"
+        },
+        {
+          "label": "network guide",
+          "url": "https://docs.bnbchain.org/bnb-smart-chain/overview/"
+        }
+      ],
+      "maint": [
+        {
+          "id": "A2",
+          "kind": "release",
+          "ref": "v1.8.2",
+          "date": "2026-11-03T02:12:36Z",
+          "url": "https://github.com/bnb-chain/bsc/releases/tag/v1.8.2",
+          "reason": "Mainnet Jenner activation and block rules"
+        }
+      ],
+      "action": "select"
+    },
+    {
+      "index": 6,
+      "slot": "B2",
+      "network": null,
+      "eligible": false,
+      "duplicateOf": null,
+      "why": "Development course with examples.",
+      "paths": [
+        {
+          "id": "B2",
+          "label": "project",
+          "path": "README.md",
+          "from": 7,
+          "to": 10,
+          "sha256": "e5868c0027de3c0243b799621f52157c8740819ff7c6ed98e56fa9597522e13c",
+          "fetchedUTC": "2026-12-18T03:04:19.032Z",
+          "url": "https://github.com/smartcontractkit/full-blockchain-solidity-course-js/blob/3e1b1d8bc558df64d19fd31ac363089a2e5d69ff/README.md#L7-L10"
+        }
+      ],
+      "action": "exclude"
+    },
+    {
+      "index": 7,
+      "slot": "C2",
+      "network": "Chia",
+      "node": "chia-blockchain (chia_full_node)",
+      "implementation": [
+        "C2"
+      ],
+      "eligible": true,
+      "why": "Chia documents a live mainnet, its own consensus and full-node operation. Use the headless full node. The service group for node can run separately from farmer, timelord and wallet.",
+      "license": "Apache-2.0",
+      "paths": [
+        {
+          "id": "C2",
+          "label": "network",
+          "path": "README.md",
+          "from": 8,
+          "to": 16,
+          "sha256": "e189675d7b3a85593e37967a42aeed9bff642d1bc35c6f88d8825752b579b74e",
+          "fetchedUTC": "2026-12-18T03:03:53.215Z",
+          "url": "https://github.com/Chia-Network/chia-blockchain/blob/16fe07f9170eca3f93e40ce1fadbb144080016bb/README.md#L8-L16"
+        },
+        {
+          "id": "C2",
+          "label": "operation",
+          "path": "README.md",
+          "from": 23,
+          "to": 42,
+          "sha256": "e189675d7b3a85593e37967a42aeed9bff642d1bc35c6f88d8825752b579b74e",
+          "fetchedUTC": "2026-12-18T03:03:53.215Z",
+          "url": "https://github.com/Chia-Network/chia-blockchain/blob/16fe07f9170eca3f93e40ce1fadbb144080016bb/README.md#L23-L42"
+        },
+        {
+          "id": "C2",
+          "label": "source install",
+          "path": "install.sh",
+          "from": 189,
+          "to": 198,
+          "sha256": "e60ccaa3e90162b278ae689bdf2ed8a2f76f4d1e949bf5207932b0f0545059b7",
+          "fetchedUTC": "2026-12-18T03:08:04.234Z",
+          "url": "https://github.com/Chia-Network/chia-blockchain/blob/16fe07f9170eca3f93e40ce1fadbb144080016bb/install.sh#L189-L198"
+        },
+        {
+          "id": "C2",
+          "label": "executables",
+          "path": "pyproject.toml",
+          "from": 20,
+          "to": 24,
+          "sha256": "8a5abdaabdc5c228f9121d0800793f0d01b369686590d51a591231b42d7dfc51",
+          "fetchedUTC": "2026-12-18T03:08:03.899Z",
+          "url": "https://github.com/Chia-Network/chia-blockchain/blob/16fe07f9170eca3f93e40ce1fadbb144080016bb/pyproject.toml#L20-L24"
+        },
+        {
+          "id": "C2",
+          "label": "node group",
+          "path": "chia/util/service_groups.py",
+          "from": 37,
+          "to": 41,
+          "sha256": "ff66839a1fb3821d1a0a63779619762d8785bf16ab69c41b6186f90cceaf25bb",
+          "fetchedUTC": "2026-12-18T03:13:31.314Z",
+          "url": "https://github.com/Chia-Network/chia-blockchain/blob/16fe07f9170eca3f93e40ce1fadbb144080016bb/chia/util/service_groups.py#L37-L41"
+        },
+        {
+          "label": "official installation",
+          "url": "https://docs.chia.net/installation/"
+        }
+      ],
+      "maint": [
+        {
+          "id": "C2",
+          "kind": "release",
+          "ref": "2.7.6",
+          "date": "2026-12-02T18:03:29Z",
+          "url": "https://github.com/Chia-Network/chia-blockchain/releases/tag/2.7.6",
+          "reason": "Block fee policy and fee estimation changes"
+        }
+      ],
+      "action": "select"
+    },
+    {
+      "index": 8,
+      "slot": "D2",
+      "network": "Ethereum",
+      "node": "Geth + Lighthouse",
+      "implementation": [
+        "D2",
+        "D2b"
+      ],
+      "eligible": true,
+      "why": "Ethereum has multiple clients. Start with the directory-linked execution implementation. Its official pairing guide requires a consensus client and lists Lighthouse first. These form one mainnet node, with execution state and beacon consensus.",
+      "license": "Geth LGPL-3.0 library and GPL-3.0 command programs, Lighthouse Apache-2.0",
+      "paths": [
+        {
+          "id": "D2",
+          "label": "execution build",
+          "path": "README.md",
+          "from": 16,
+          "to": 26,
+          "sha256": "f78f3bd17b128c895b9f9b03256670b7903babb38e99592a6a7893f905579b69",
+          "fetchedUTC": "2026-12-18T03:03:55.234Z",
+          "url": "https://github.com/ethereum/go-ethereum/blob/34a164e3c5812f4f10ceb58367eb949a5eb5ee42/README.md#L16-L26"
+        },
+        {
+          "id": "D2",
+          "label": "programs",
+          "path": "README.md",
+          "from": 35,
+          "to": 46,
+          "sha256": "f78f3bd17b128c895b9f9b03256670b7903babb38e99592a6a7893f905579b69",
+          "fetchedUTC": "2026-12-18T03:03:55.234Z",
+          "url": "https://github.com/ethereum/go-ethereum/blob/34a164e3c5812f4f10ceb58367eb949a5eb5ee42/README.md#L35-L46"
+        },
+        {
+          "id": "D2",
+          "label": "terms",
+          "path": "README.md",
+          "from": 247,
+          "to": 255,
+          "sha256": "f78f3bd17b128c895b9f9b03256670b7903babb38e99592a6a7893f905579b69",
+          "fetchedUTC": "2026-12-18T03:03:55.234Z",
+          "url": "https://github.com/ethereum/go-ethereum/blob/34a164e3c5812f4f10ceb58367eb949a5eb5ee42/README.md#L247-L255"
+        },
+        {
+          "label": "pairing",
+          "url": "https://geth.ethereum.org/docs/getting-started/consensus-clients"
+        },
+        {
+          "id": "D2b",
+          "label": "beacon mainnet",
+          "path": "README.md",
+          "from": 1,
+          "to": 23,
+          "sha256": "9be6013fcf44b68ce829181d10f0950ac646109ba853126dae543e7cfb354d4b",
+          "fetchedUTC": "2026-12-18T03:06:09.362Z",
+          "url": "https://github.com/sigp/lighthouse/blob/57c2abc13078bf949e4d19df6178a644b064c32c/README.md#L1-L23"
+        },
+        {
+          "label": "install",
+          "url": "https://lighthouse-book.sigmaprime.io/installation.html"
+        },
+        {
+          "label": "run both",
+          "url": "https://lighthouse-book.sigmaprime.io/run_a_node.html"
+        },
+        {
+          "label": "Ethereum node guide",
+          "url": "https://ethereum.org/en/run-a-node/"
+        }
+      ],
+      "maint": [
+        {
+          "id": "D2",
+          "kind": "release",
+          "ref": "v1.17.11",
+          "date": "2026-12-03T04:15:36Z",
+          "url": "https://github.com/ethereum/go-ethereum/releases/tag/v1.17.11",
+          "reason": "Execution client maintenance and trie changes"
+        },
+        {
+          "id": "D2b",
+          "kind": "release",
+          "ref": "v8.3.3",
+          "date": "2026-11-09T07:12:58Z",
+          "url": "https://github.com/sigp/lighthouse/releases/tag/v8.3.3",
+          "reason": "Beacon-node patch for all operators"
+        }
+      ],
+      "action": "reserve"
+    },
+    {
+      "index": 9,
+      "slot": "A3",
+      "network": "Bitcoin",
+      "eligible": false,
+      "duplicateOf": "D1",
+      "why": "Educational Bitcoin implementation. The network was already represented by D1.",
+      "paths": [
+        {
+          "id": "A3",
+          "label": "purpose",
+          "path": "README.md",
+          "from": 1,
+          "to": 6,
+          "sha256": "84cac966211057fed27fa692107e557c689e4c6f580307b23fe37a13027c2e1b",
+          "fetchedUTC": "2026-12-18T03:04:20.987Z",
+          "url": "https://github.com/karpathy/cryptos/blob/e59d4ca9a77da7459e0e792e9a3a82882c41a11d/README.md#L1-L6"
+        }
+      ],
+      "action": "duplicate"
+    },
+    {
+      "index": 10,
+      "slot": "B3",
+      "network": null,
+      "eligible": false,
+      "duplicateOf": null,
+      "why": "Learning and research links spanning many projects.",
+      "paths": [
+        {
+          "id": "B3",
+          "label": "project",
+          "path": "README.md",
+          "from": 1,
+          "to": 4,
+          "sha256": "8137800bddabbc4afcbcbfbedcb9613e8bc487f483c0e3e17c8174454791d46a",
+          "fetchedUTC": "2026-12-18T03:04:23.045Z",
+          "url": "https://github.com/OffcierCia/DeFi-Developer-Road-Map/blob/90d3fa4807f02bd3280c3049b7fee9231ea15192/README.md#L1-L4"
+        }
+      ],
+      "action": "exclude"
+    },
+    {
+      "index": 11,
+      "slot": "C3",
+      "network": null,
+      "eligible": false,
+      "duplicateOf": null,
+      "why": "Index of blockchain projects.",
+      "paths": [
+        {
+          "id": "C3",
+          "label": "project",
+          "path": "README.md",
+          "from": 1,
+          "to": 6,
+          "sha256": "7af808ccdca51e35de3db1991241370357589c8f7fd412c8a85572367e919406",
+          "fetchedUTC": "2026-12-18T03:04:25.173Z",
+          "url": "https://github.com/yjjnls/awesome-blockchain/blob/2f2831c418543707811974a3a601f4336845ecb0/README.md#L1-L6"
+        }
+      ],
+      "action": "exclude"
+    },
+    {
+      "index": 12,
+      "slot": "D3",
+      "network": "BNB Smart Chain",
+      "eligible": false,
+      "duplicateOf": "A2",
+      "why": "The BNB entry links the BSC explorer. Its network is already represented by A2. No additional chain inferred from the asset name.",
+      "paths": [
+        {
+          "label": "BSC",
+          "url": "https://docs.bnbchain.org/bnb-smart-chain/overview/"
+        }
+      ],
+      "action": "duplicate"
+    },
+    {
+      "index": 13,
+      "slot": "A4",
+      "network": null,
+      "eligible": false,
+      "duplicateOf": null,
+      "why": "Service and tool list for Bitcoin developers. Lists do not nominate the network.",
+      "paths": [
+        {
+          "id": "A4",
+          "label": "project",
+          "path": "README.md",
+          "from": 1,
+          "to": 5,
+          "sha256": "f72ba94a69a948d1b681d52920f569e45da256409833c85fa353a6798413d7e3",
+          "fetchedUTC": "2026-12-18T03:04:27.297Z",
+          "url": "https://github.com/igorbarinov/awesome-bitcoin/blob/ea40972a8f15f4e4e63242131bc182c705a30cbf/README.md#L1-L5"
+        }
+      ],
+      "action": "exclude"
+    },
+    {
+      "index": 14,
+      "slot": "B4",
+      "network": null,
+      "eligible": false,
+      "duplicateOf": null,
+      "why": "Solidity resources.",
+      "paths": [
+        {
+          "id": "B4",
+          "label": "project",
+          "path": "README.md",
+          "from": 17,
+          "to": 21,
+          "sha256": "a07afbe02f427b4f88ddea9f10a5176b065034d79556eb2894b590add127a9ea",
+          "fetchedUTC": "2026-12-18T03:04:29.378Z",
+          "url": "https://github.com/bkrem/awesome-solidity/blob/06adc6d381efa7d72a5c348b29a97a5d4bccd11a/README.md#L17-L21"
+        }
+      ],
+      "action": "exclude"
+    },
+    {
+      "index": 15,
+      "slot": "C4",
+      "network": null,
+      "eligible": false,
+      "duplicateOf": null,
+      "why": "Agent and tooling directory.",
+      "paths": [
+        {
+          "id": "C4",
+          "label": "project",
+          "path": "README.md",
+          "from": 1,
+          "to": 14,
+          "sha256": "68c4dbfe05d1e040618547d3e4c76ea64d1ab4b4320d98437c752120ed15d09f",
+          "fetchedUTC": "2026-12-18T03:04:31.406Z",
+          "url": "https://github.com/jim-schwoebel/awesome_ai_agents/blob/51b1a7ebc7ad9bfa91632ef77a315faca0bb8356/README.md#L1-L14"
+        }
+      ],
+      "action": "exclude"
+    },
+    {
+      "index": 16,
+      "slot": "D4",
+      "network": "XRP Ledger",
+      "node": "xrpld",
+      "implementation": [
+        "D4"
+      ],
+      "eligible": true,
+      "why": "Follow the directory repository redirect from ripple/rippled to XRPLF/xrpld. This is the production ledger server with its own consensus network.",
+      "license": "ISC",
+      "paths": [
+        {
+          "id": "D4",
+          "label": "server",
+          "path": "README.md",
+          "from": 3,
+          "to": 22,
+          "sha256": "79f4888a26ed2fb31e2f8f3a42a4f8f11b03eb2905896dbe62eaa0ce78d2c78a",
+          "fetchedUTC": "2026-12-18T03:05:34.456Z",
+          "url": "https://github.com/XRPLF/xrpld/blob/15e64a5aa610029d2f2f8729b51776521411ba47/README.md#L3-L22"
+        },
+        {
+          "id": "D4",
+          "label": "build",
+          "path": "BUILD.md",
+          "from": 141,
+          "to": 159,
+          "sha256": "e5d4974e27b674e728ff192cf8e6e92b938e76363869d2a7ffb21ec56a4e0714",
+          "fetchedUTC": "2026-12-18T03:08:02.121Z",
+          "url": "https://github.com/XRPLF/xrpld/blob/15e64a5aa610029d2f2f8729b51776521411ba47/BUILD.md#L141-L159"
+        },
+        {
+          "label": "network and operation",
+          "url": "https://xrpl.org/docs/infrastructure/installation/install-xrpld-on-ubuntu"
+        }
+      ],
+      "maint": [
+        {
+          "id": "D4",
+          "kind": "release",
+          "ref": "3.5.0",
+          "date": "2026-12-04T22:22:15Z",
+          "url": "https://github.com/XRPLF/xrpld/releases/tag/3.5.0",
+          "reason": "Ledger transaction changes including MPToken key rotation"
+        }
+      ],
+      "action": "reserve"
+    },
+    {
+      "index": 17,
+      "slot": "A5",
+      "network": "Moonbeam",
+      "eligible": false,
+      "duplicateOf": null,
+      "why": "The matched node implements a Polkadot parachain. No qualifying standalone L1 in this path.",
+      "paths": [
+        {
+          "id": "A5",
+          "label": "architecture",
+          "path": "README.md",
+          "from": 5,
+          "to": 10,
+          "sha256": "525f8f45a346b1f4693a52cf33ef560d66f3cb3df132d3f47a7b83b1b940bc43",
+          "fetchedUTC": "2026-12-18T03:04:33.366Z",
+          "url": "https://github.com/moonbeam-foundation/moonbeam/blob/04c8feef1486c10d7aa5b7a613e4a56925cbd495/README.md#L5-L10"
+        },
+        {
+          "label": "parachain model",
+          "url": "https://docs.polkadot.com/reference/parachains/"
+        }
+      ],
+      "action": "exclude"
+    },
+    {
+      "index": 18,
+      "slot": "B5",
+      "network": null,
+      "eligible": false,
+      "duplicateOf": null,
+      "why": "Cross-network payment standard. No standalone ledger.",
+      "paths": [
+        {
+          "id": "B5",
+          "label": "project",
+          "path": "README.md",
+          "from": 4,
+          "to": 8,
+          "sha256": "12ecbba8ad690f64aa5872caa5b80ae802ae856abdd216e74ce34f4ed2f15a1e",
+          "fetchedUTC": "2026-12-18T03:04:35.407Z",
+          "url": "https://github.com/x402-foundation/x402/blob/b2028c6ab75149c8baaf6bcb9195bbd74452bcdf/README.md#L4-L8"
+        }
+      ],
+      "action": "exclude"
+    },
+    {
+      "index": 19,
+      "slot": "C5",
+      "network": "Bitcoin",
+      "eligible": false,
+      "duplicateOf": "D1",
+      "why": "Same teaching project as A3. Bitcoin is represented by D1.",
+      "paths": [
+        {
+          "id": "A3",
+          "label": "purpose",
+          "path": "README.md",
+          "from": 1,
+          "to": 6,
+          "sha256": "84cac966211057fed27fa692107e557c689e4c6f580307b23fe37a13027c2e1b",
+          "fetchedUTC": "2026-12-18T03:04:20.987Z",
+          "url": "https://github.com/karpathy/cryptos/blob/e59d4ca9a77da7459e0e792e9a3a82882c41a11d/README.md#L1-L6"
+        }
+      ],
+      "action": "duplicate"
+    },
+    {
+      "index": 20,
+      "slot": "D5",
+      "network": "Solana",
+      "node": "Agave",
+      "implementation": [
+        "D5"
+      ],
+      "eligible": true,
+      "why": "Follow the directory organization to its archived Solana implementation. Its handoff names Agave. Use Anza’s production validator for the Solana ledger and consensus, with a release build.",
+      "license": "Apache-2.0",
+      "paths": [
+        {
+          "id": "D5old",
+          "label": "handoff",
+          "path": "README.md",
+          "from": 1,
+          "to": 7,
+          "sha256": "f600c60714430b03f7085f01598b96e96583c2fdccbd7ce16b840a233577e727",
+          "fetchedUTC": "2026-12-18T03:12:43.575Z",
+          "url": "https://github.com/solana-labs/solana/blob/7700cb3128c1f19820de67b81aa45d18f73d2ac0/README.md#L1-L7"
+        },
+        {
+          "id": "D5",
+          "label": "production warning",
+          "path": "README.md",
+          "from": 47,
+          "to": 54,
+          "sha256": "c7b8070a7e338db7645534e93e5e8aa50245e0525c9ff03c2225c4cd478fe60b",
+          "fetchedUTC": "2026-12-18T03:05:36.906Z",
+          "url": "https://github.com/anza-xyz/agave/blob/65fb3f0baccb6f4b8791b6c798b3fbfc9ffc4648/README.md#L47-L54"
+        },
+        {
+          "label": "build",
+          "url": "https://docs.anza.xyz/cli/install#build-from-source"
+        },
+        {
+          "label": "validator",
+          "url": "https://docs.anza.xyz/operations/setup-a-validator"
+        }
+      ],
+      "maint": [
+        {
+          "id": "D5",
+          "kind": "release",
+          "ref": "v4.5.0",
+          "date": "2026-12-08T21:55:58Z",
+          "url": "https://github.com/anza-xyz/agave/releases/tag/v4.5.0",
+          "reason": "Stable release recommended for general use"
+        },
+        {
+          "id": "D5",
+          "kind": "runtime",
+          "ref": "53d2dcee03bc384307519cc0a51593c37464789a",
+          "date": "2026-12-02T22:19:11Z",
+          "url": "https://github.com/anza-xyz/agave/commit/53d2dcee03bc384307519cc0a51593c37464789a",
+          "path": "core/src/replay_stage.rs",
+          "reason": "Replay scheduling behavior"
+        }
+      ],
+      "action": "reserve"
+    },
+    {
+      "index": 21,
+      "slot": "A6",
+      "network": "Celo",
+      "eligible": false,
+      "duplicateOf": null,
+      "why": "The old client is in maintenance mode. The current network is an Ethereum L2.",
+      "paths": [
+        {
+          "id": "A6",
+          "label": "legacy client",
+          "path": "README.md",
+          "from": 1,
+          "to": 7,
+          "sha256": "aa96014f1c9f5df6725775c1b2d01ec61552f485abef42f2a57ad0f9037f3fd3",
+          "fetchedUTC": "2026-12-18T03:04:37.655Z",
+          "url": "https://github.com/celo-org/celo-blockchain/blob/b1b88599dae455ccc08a1084acea6ccdcb817612/README.md#L1-L7"
+        },
+        {
+          "label": "network",
+          "url": "https://docs.celo.org/"
+        }
+      ],
+      "action": "exclude"
+    },
+    {
+      "index": 22,
+      "slot": "B6",
+      "network": "Optimism",
+      "eligible": false,
+      "duplicateOf": null,
+      "why": "Rollup implementation that submits L2 batches and outputs to L1.",
+      "paths": [
+        {
+          "id": "B6",
+          "label": "components",
+          "path": "README.md",
+          "from": 71,
+          "to": 84,
+          "sha256": "1f27d5bab9318043d228223dce461452bcdd02a2fb629375ba8111d2e9f319f4",
+          "fetchedUTC": "2026-12-18T03:04:39.683Z",
+          "url": "https://github.com/ethereum-optimism/optimism/blob/107f14f685e73365880828d383bc8918b7d004ce/README.md#L71-L84"
+        }
+      ],
+      "action": "exclude"
+    },
+    {
+      "index": 23,
+      "slot": "C6",
+      "network": null,
+      "eligible": false,
+      "duplicateOf": null,
+      "why": "Curated training material.",
+      "paths": [
+        {
+          "id": "C6",
+          "label": "project",
+          "path": "README.md",
+          "from": 5,
+          "to": 9,
+          "sha256": "dcdc99dd3776185bac4bead68d42eadd8c995b139a9a17c937e9461533803e25",
+          "fetchedUTC": "2026-12-18T03:04:41.785Z",
+          "url": "https://github.com/frankiefab100/Blockchain-Development-Resources/blob/cfcee9a3d180cb80d7b1e1ddedf21d610ad22803/README.md#L5-L9"
+        }
+      ],
+      "action": "exclude"
+    },
+    {
+      "index": 24,
+      "slot": "D6",
+      "network": "TRON",
+      "node": "java-tron FullNode",
+      "implementation": [
+        "D6"
+      ],
+      "eligible": true,
+      "why": "The directory and network guide point to the TRON server. It synchronizes and verifies its own chain with delegated block producers.",
+      "license": "LGPL-3.0",
+      "paths": [
+        {
+          "id": "D6",
+          "label": "build",
+          "path": "README.md",
+          "from": 36,
+          "to": 70,
+          "sha256": "66408e9dc09a7fcb8de0578e7f3eaf38986604c8088825688ef1b212956b79e6",
+          "fetchedUTC": "2026-12-18T03:05:38.996Z",
+          "url": "https://github.com/tronprotocol/java-tron/blob/71654e1700b56712815d922e781538d18a648953/README.md#L36-L70"
+        },
+        {
+          "id": "D6",
+          "label": "mainnet",
+          "path": "README.md",
+          "from": 119,
+          "to": 153,
+          "sha256": "66408e9dc09a7fcb8de0578e7f3eaf38986604c8088825688ef1b212956b79e6",
+          "fetchedUTC": "2026-12-18T03:05:38.996Z",
+          "url": "https://github.com/tronprotocol/java-tron/blob/71654e1700b56712815d922e781538d18a648953/README.md#L119-L153"
+        },
+        {
+          "label": "full node guide",
+          "url": "https://developers.tron.network/docs/deploy-the-fullnode-or-supernode"
+        }
+      ],
+      "maint": [
+        {
+          "id": "D6",
+          "kind": "release",
+          "ref": "GreatVoyage-v4.8.2.4",
+          "date": "2026-10-22T09:22:23Z",
+          "url": "https://github.com/tronprotocol/java-tron/releases/tag/GreatVoyage-v4.8.2.4",
+          "reason": "Mandatory execution and contract storage update"
+        }
+      ],
+      "action": "reserve"
+    },
+    {
+      "index": 25,
+      "slot": "A7",
+      "network": null,
+      "eligible": false,
+      "duplicateOf": null,
+      "why": "Ranked catalogue of software.",
+      "paths": [
+        {
+          "id": "A7",
+          "label": "project",
+          "path": "README.md",
+          "from": 18,
+          "to": 23,
+          "sha256": "6de9459b16e483507622768b49c1a87d94be42534c4c795aac1acb578257e044",
+          "fetchedUTC": "2026-12-18T03:04:44.090Z",
+          "url": "https://github.com/lukasmasuch/best-of-crypto/blob/902ffb5e8667ec279c6d4480bddef9e97b614e36/README.md#L18-L23"
+        }
+      ],
+      "action": "exclude"
+    },
+    {
+      "index": 26,
+      "slot": "B7",
+      "network": null,
+      "eligible": false,
+      "duplicateOf": null,
+      "why": "Foundry course.",
+      "paths": [
+        {
+          "id": "B7",
+          "label": "project",
+          "path": "README.md",
+          "from": 678,
+          "to": 697,
+          "sha256": "e5a775ae5e2a4fe877b3231956a35dfd95f83213e4dfa604eb6792d048d79a78",
+          "fetchedUTC": "2026-12-18T03:04:46.750Z",
+          "url": "https://github.com/Cyfrin/foundry-full-course-cu/blob/b92616c4212d40cacfeeff4ea0f30501cafad094/README.md#L678-L697"
+        }
+      ],
+      "action": "exclude"
+    },
+    {
+      "index": 27,
+      "slot": "C7",
+      "network": null,
+      "eligible": false,
+      "duplicateOf": null,
+      "why": "Development guide with an explicit maintenance disclaimer.",
+      "paths": [
+        {
+          "id": "C7",
+          "label": "project",
+          "path": "README.md",
+          "from": 1,
+          "to": 4,
+          "sha256": "92627c75c7f82f2962bf6b8010605c25b72d2c619eac1cad46dab0dc7b87b528",
+          "fetchedUTC": "2026-12-18T03:04:49.191Z",
+          "url": "https://github.com/dcbuild3r/blockchain-development-guide/blob/5746fbc8d3b0fee2b065c9228fa99201209c2c2c/README.md#L1-L4"
+        }
+      ],
+      "action": "exclude"
+    },
+    {
+      "index": 28,
+      "slot": "D7",
+      "network": "Hyperliquid",
+      "eligible": false,
+      "duplicateOf": null,
+      "why": "Insufficient open-source build evidence. The documented route downloads a mainnet binary. The published repository contains operations files and pruning scripts. No buildable production node is evident here. This does not establish that no source exists elsewhere.",
+      "paths": [
+        {
+          "id": "D7",
+          "label": "binary instructions",
+          "path": "README.md",
+          "from": 28,
+          "to": 46,
+          "sha256": "51115647477b18c91e83739d8b26444ac6ab4ff15612101cae6c255a95d21f41",
+          "fetchedUTC": "2026-12-18T03:05:41.067Z",
+          "url": "https://github.com/hyperliquid-dex/node/blob/405cc08b17a727ee51b0f9128918955a84439915/README.md#L28-L46"
+        },
+        {
+          "label": "pinned tree",
+          "url": "https://github.com/hyperliquid-dex/node/tree/405cc08b17a727ee51b0f9128918955a84439915"
+        }
+      ],
+      "action": "exclude"
+    },
+    {
+      "index": 29,
+      "slot": "A8",
+      "network": null,
+      "eligible": false,
+      "duplicateOf": null,
+      "why": "Database and dashboard indexing privacy projects.",
+      "paths": [
+        {
+          "id": "A8",
+          "label": "project",
+          "path": "README.md",
+          "from": 1,
+          "to": 6,
+          "sha256": "b003d762e5000413f99c01546660d9e117798e03d9625db42b21a51ba0aa2575",
+          "fetchedUTC": "2026-12-18T03:04:51.350Z",
+          "url": "https://github.com/web3privacy/web3privacy/blob/6b7f8b98b7d0966f11b4ee6891ddc00c15fe1f19/README.md#L1-L6"
+        }
+      ],
+      "action": "exclude"
+    },
+    {
+      "index": 30,
+      "slot": "B8",
+      "network": null,
+      "eligible": false,
+      "duplicateOf": "C3",
+      "why": "Same blockchain index as C3.",
+      "paths": [
+        {
+          "id": "C3",
+          "label": "index",
+          "path": "README.md",
+          "from": 1,
+          "to": 6,
+          "sha256": "7af808ccdca51e35de3db1991241370357589c8f7fd412c8a85572367e919406",
+          "fetchedUTC": "2026-12-18T03:04:25.173Z",
+          "url": "https://github.com/yjjnls/awesome-blockchain/blob/2f2831c418543707811974a3a601f4336845ecb0/README.md#L1-L6"
+        }
+      ],
+      "action": "duplicate"
+    },
+    {
+      "index": 31,
+      "slot": "C8",
+      "network": null,
+      "eligible": false,
+      "duplicateOf": null,
+      "why": "General C++ library catalogue.",
+      "paths": [
+        {
+          "id": "C8",
+          "label": "project",
+          "path": "README.md",
+          "from": 1,
+          "to": 4,
+          "sha256": "cb9928c555578f54c49817afb361220e2ca69fe450c9f55cbc3c631514032460",
+          "fetchedUTC": "2026-12-18T03:04:53.962Z",
+          "url": "https://github.com/uhub/awesome-cpp/blob/d4181247c87bfe26390db896226c3299b8dfbfa3/README.md#L1-L4"
+        }
+      ],
+      "action": "exclude"
+    },
+    {
+      "index": 32,
+      "slot": "D8",
+      "network": "Zcash",
+      "node": "Zebra (zebrad)",
+      "implementation": [
+        "D8"
+      ],
+      "eligible": true,
+      "why": "The directory points to zcashd. Its own notice names Zebra first as successor. Use this production Zcash full node for the independent ledger and consensus. The old example tag in the installation text is not the study pin.",
+      "license": "Apache-2.0 and MIT license files",
+      "paths": [
+        {
+          "id": "D8old",
+          "label": "succession",
+          "path": "README.md",
+          "from": 11,
+          "to": 15,
+          "sha256": "fd6b3601b66bf92377ad0334fc337474f03df239366958faf1841bac65b93030",
+          "fetchedUTC": "2026-12-18T03:05:43.154Z",
+          "url": "https://github.com/zcash/zcash/blob/558f686599586f55def3db86955d74d3be44605e/README.md#L11-L15"
+        },
+        {
+          "id": "D8",
+          "label": "full node",
+          "path": "README.md",
+          "from": 22,
+          "to": 29,
+          "sha256": "0d463817e78893d7a48fa0c9dfa1c61a8cfd69882300ff4f18f6d513a8b5d304",
+          "fetchedUTC": "2026-12-18T03:05:45.186Z",
+          "url": "https://github.com/ZcashFoundation/zebra/blob/4cb7631c626e1efa705461ba26a32ce907daf515/README.md#L22-L29"
+        },
+        {
+          "id": "D8",
+          "label": "build and start",
+          "path": "README.md",
+          "from": 123,
+          "to": 139,
+          "sha256": "0d463817e78893d7a48fa0c9dfa1c61a8cfd69882300ff4f18f6d513a8b5d304",
+          "fetchedUTC": "2026-12-18T03:05:45.186Z",
+          "url": "https://github.com/ZcashFoundation/zebra/blob/4cb7631c626e1efa705461ba26a32ce907daf515/README.md#L123-L139"
+        },
+        {
+          "label": "Zebra book",
+          "url": "https://zebra.zfnd.org/"
+        }
+      ],
+      "maint": [
+        {
+          "id": "D8",
+          "kind": "release",
+          "ref": "v8.0.1",
+          "date": "2026-12-16T20:41:28Z",
+          "url": "https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.1",
+          "reason": "Peer recovery and startup behavior"
+        }
+      ],
+      "action": "reserve"
+    },
+    {
+      "index": 33,
+      "slot": "D9",
+      "network": "Dogecoin",
+      "node": "Dogecoin Core (dogecoind)",
+      "implementation": [
+        "D9"
+      ],
+      "eligible": true,
+      "why": "The directory links the maintained production implementation. It verifies its own chain. Merged mining does not require a parent network to settle balances. The runtime commit supplies the maintenance test despite the age of the release tag.",
+      "license": "MIT",
+      "paths": [
+        {
+          "id": "D9",
+          "label": "implementation",
+          "path": "README.md",
+          "from": 13,
+          "to": 32,
+          "sha256": "6ba5c004ed79526d4ab097553f7c1b8aaf3b502f3f43b170e78e26ee9d215b0c",
+          "fetchedUTC": "2026-12-18T03:05:47.195Z",
+          "url": "https://github.com/dogecoin/dogecoin/blob/13ab626ec4d18fdf4e6c82eac8b84e8831cbc667/README.md#L13-L32"
+        },
+        {
+          "id": "D9",
+          "label": "build",
+          "path": "doc/build-unix.md",
+          "from": 94,
+          "to": 102,
+          "sha256": "7e0364f449e7a5766cd2dd5bf058bfe8a71a7c6b29cf3570b2d4b1331a534d62",
+          "fetchedUTC": "2026-12-18T03:08:01.736Z",
+          "url": "https://github.com/dogecoin/dogecoin/blob/13ab626ec4d18fdf4e6c82eac8b84e8831cbc667/doc/build-unix.md#L94-L102"
+        },
+        {
+          "label": "node operation",
+          "url": "https://dogecoin.com/dogepedia/how-tos/operating-a-node/"
+        }
+      ],
+      "maint": [
+        {
+          "id": "D9",
+          "kind": "runtime",
+          "ref": "268917deb1ccb0d8ad8c88a8506696fe54261de3",
+          "date": "2026-08-01T20:48:44Z",
+          "url": "https://github.com/dogecoin/dogecoin/commit/268917deb1ccb0d8ad8c88a8506696fe54261de3",
+          "path": "src/net.cpp",
+          "reason": "Changed inbound peer distribution behavior"
+        }
+      ],
+      "action": "reserve"
+    },
+    {
+      "index": 34,
+      "slot": "D10",
+      "network": "Monero",
+      "node": "Monero (monerod)",
+      "implementation": [
+        "D10"
+      ],
+      "eligible": true,
+      "why": "The directory links the official daemon for syncing and validating Monero’s own ledger. Its production release includes a timestamp validation change.",
+      "license": "Three-clause redistribution terms in LICENSE. GitHub reports NOASSERTION.",
+      "paths": [
+        {
+          "id": "D10",
+          "label": "build",
+          "path": "README.md",
+          "from": 198,
+          "to": 226,
+          "sha256": "8f5f36b1456a881e02245381960f716e82273c109dfd3ee27e2a5f518f8a8423",
+          "fetchedUTC": "2026-12-18T03:05:49.686Z",
+          "url": "https://github.com/monero-project/monero/blob/e82d770be7221b50d5e4b9f13cb37be4726d05fb/README.md#L198-L226"
+        },
+        {
+          "id": "D10",
+          "label": "daemon",
+          "path": "README.md",
+          "from": 527,
+          "to": 537,
+          "sha256": "8f5f36b1456a881e02245381960f716e82273c109dfd3ee27e2a5f518f8a8423",
+          "fetchedUTC": "2026-12-18T03:05:49.686Z",
+          "url": "https://github.com/monero-project/monero/blob/e82d770be7221b50d5e4b9f13cb37be4726d05fb/README.md#L527-L537"
+        },
+        {
+          "id": "D10",
+          "label": "terms",
+          "path": "LICENSE",
+          "from": 5,
+          "to": 21,
+          "sha256": "1f99d6b6e1ae17de27147ff2e1e0238fa8c7d5a8accd0f1ac062c89365516abd",
+          "fetchedUTC": "2026-12-18T03:08:02.466Z",
+          "url": "https://github.com/monero-project/monero/blob/e82d770be7221b50d5e4b9f13cb37be4726d05fb/LICENSE#L5-L21"
+        },
+        {
+          "label": "official distribution",
+          "url": "https://www.getmonero.org/downloads/"
+        }
+      ],
+      "maint": [
+        {
+          "id": "D10",
+          "kind": "release",
+          "ref": "v0.18.5.5",
+          "date": "2026-12-07T15:33:40Z",
+          "url": "https://github.com/monero-project/monero/releases/tag/v0.18.5.5",
+          "reason": "Daemon timestamp validation"
+        }
+      ],
+      "action": "reserve"
+    },
+    {
+      "index": 35,
+      "slot": "D11",
+      "network": "Whitechain",
+      "eligible": false,
+      "duplicateOf": null,
+      "why": "The directory website and explorer identify Whitechain. The project describes Ethereum settlement as an L2. No separate qualifying L1 identified.",
+      "paths": [
+        {
+          "label": "asset",
+          "url": "https://whitebit.com/wbt"
+        },
+        {
+          "label": "project",
+          "url": "https://whitechain.io/"
+        },
+        {
+          "label": "architecture",
+          "url": "https://docs.whitechain.io/learn/introduction"
+        }
+      ],
+      "action": "exclude"
+    },
+    {
+      "index": 36,
+      "slot": "D12",
+      "network": "Cardano",
+      "node": "cardano-node",
+      "implementation": [
+        "D12"
+      ],
+      "eligible": true,
+      "why": "The directory source points to a network library. Resolve through the official Cardano node documentation to the production executable combining ledger, consensus and networking. The project recommends this release for mainnet.",
+      "license": "Apache-2.0",
+      "paths": [
+        {
+          "label": "Cardano nodes",
+          "url": "https://docs.cardano.org/about-cardano/learn/cardano-node"
+        },
+        {
+          "id": "D12",
+          "label": "components",
+          "path": "README.md",
+          "from": 8,
+          "to": 22,
+          "sha256": "e6ecccc565666ec9d184035daf742bdd28165e94d644fc096f48d16ac8da993f",
+          "fetchedUTC": "2026-12-18T03:05:51.756Z",
+          "url": "https://github.com/IntersectMBO/cardano-node/blob/ecfe27f983af9909dd143ee2951fead2154ad0ed/README.md#L8-L22"
+        },
+        {
+          "id": "D12",
+          "label": "operator guides",
+          "path": "README.md",
+          "from": 48,
+          "to": 54,
+          "sha256": "e6ecccc565666ec9d184035daf742bdd28165e94d644fc096f48d16ac8da993f",
+          "fetchedUTC": "2026-12-18T03:05:51.756Z",
+          "url": "https://github.com/IntersectMBO/cardano-node/blob/ecfe27f983af9909dd143ee2951fead2154ad0ed/README.md#L48-L54"
+        },
+        {
+          "id": "D12",
+          "label": "build guide",
+          "path": "CONTRIBUTING.md",
+          "from": 6,
+          "to": 12,
+          "sha256": "d58076d41850da82eca93182405ab33b977604e7e4151566ff14eec13c448e46",
+          "fetchedUTC": "2026-12-18T03:13:19.422Z",
+          "url": "https://github.com/IntersectMBO/cardano-node/blob/ecfe27f983af9909dd143ee2951fead2154ad0ed/CONTRIBUTING.md#L6-L12"
+        },
+        {
+          "id": "D12",
+          "label": "server target",
+          "path": "cardano-node/cardano-node.cabal",
+          "from": 191,
+          "to": 198,
+          "sha256": "3a4adf4408cedb2c2c1bb1317a332284748da61526be39b00ed548e453258a53",
+          "fetchedUTC": "2026-12-18T03:13:19.853Z",
+          "url": "https://github.com/IntersectMBO/cardano-node/blob/ecfe27f983af9909dd143ee2951fead2154ad0ed/cardano-node/cardano-node.cabal#L191-L198"
+        },
+        {
+          "label": "run",
+          "url": "https://developers.cardano.org/docs/operate-a-stake-pool/node-operations/running-cardano"
+        }
+      ],
+      "maint": [
+        {
+          "id": "D12",
+          "kind": "release",
+          "ref": "11.2.4",
+          "date": "2026-12-14T22:55:11Z",
+          "url": "https://github.com/IntersectMBO/cardano-node/releases/tag/11.2.4",
+          "reason": "Mainnet release including ledger snapshot memory changes"
+        }
+      ],
+      "action": "reserve"
+    }
+  ],
+  "sources": {
+    "A1": {
+      "requestedRepo": "aleo-labs-protocol/snarkOS",
+      "canonical": "aleo-labs-protocol/snarkOS",
+      "defaultBranch": "staging",
+      "branch": "staging",
+      "observedTip": "25b224eee64f7c569223a4b577ae5d30e0b4b77f",
+      "tipUTC": "2026-12-17T16:15:15Z",
+      "tipRead": "2026-12-18T03:03:45.825Z",
+      "sha": "25b224eee64f7c569223a4b577ae5d30e0b4b77f",
+      "committerUTC": "2026-12-17T16:15:15Z",
+      "authorUTC": "2026-12-17T16:15:15Z",
+      "at": "2026-12-18T03:03:46.421Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "fork": false,
+      "url": "https://github.com/aleo-labs-protocol/snarkOS/commit/25b224eee64f7c569223a4b577ae5d30e0b4b77f",
+      "historyQuery": "https://api.github.com/repos/aleo-labs-protocol/snarkOS/commits?sha=staging&until=2026-12-18T03%3A00%3A00Z&per_page=25"
+    },
+    "B1": {
+      "requestedRepo": "VoltAgent/claude-code-skills",
+      "canonical": "VoltAgent/claude-code-skills",
+      "defaultBranch": "main",
+      "branch": "main",
+      "observedTip": "5bf3e6921d9067e6245488203f15d9c342c04844",
+      "tipUTC": "2026-12-15T13:24:15Z",
+      "tipRead": "2026-12-18T03:04:15.244Z",
+      "sha": "5bf3e6921d9067e6245488203f15d9c342c04844",
+      "committerUTC": "2026-12-15T13:24:15Z",
+      "authorUTC": "2026-12-15T13:24:15Z",
+      "at": "2026-12-18T03:04:15.765Z",
+      "license": "MIT",
+      "archived": false,
+      "fork": false,
+      "url": "https://github.com/VoltAgent/claude-code-skills/commit/5bf3e6921d9067e6245488203f15d9c342c04844",
+      "historyQuery": "https://api.github.com/repos/VoltAgent/claude-code-skills/commits?sha=main&until=2026-12-18T03%3A00%3A00Z&per_page=25"
+    },
+    "D1": {
+      "requestedRepo": "bitcoin/bitcoin",
+      "canonical": "bitcoin/bitcoin",
+      "defaultBranch": "master",
+      "branch": "master",
+      "observedTip": "8889a69ded31f973111e9d02d9ea7b47f825f05b",
+      "tipUTC": "2026-12-17T22:04:42Z",
+      "tipRead": "2026-12-18T03:03:47.975Z",
+      "sha": "8889a69ded31f973111e9d02d9ea7b47f825f05b",
+      "committerUTC": "2026-12-17T22:04:42Z",
+      "authorUTC": "2026-12-17T22:04:42Z",
+      "at": "2026-12-18T03:03:48.551Z",
+      "license": "MIT",
+      "archived": false,
+      "fork": false,
+      "url": "https://github.com/bitcoin/bitcoin/commit/8889a69ded31f973111e9d02d9ea7b47f825f05b",
+      "historyQuery": "https://api.github.com/repos/bitcoin/bitcoin/commits?sha=master&until=2026-12-18T03%3A00%3A00Z&per_page=25"
+    },
+    "A2": {
+      "requestedRepo": "bnb-chain/bsc",
+      "canonical": "bnb-chain/bsc",
+      "defaultBranch": "master",
+      "branch": "master",
+      "observedTip": "51bc0a1158d93e30c02113d188dab676c4dd1c7f",
+      "tipUTC": "2026-12-17T07:11:51Z",
+      "tipRead": "2026-12-18T03:03:50.085Z",
+      "sha": "51bc0a1158d93e30c02113d188dab676c4dd1c7f",
+      "committerUTC": "2026-12-17T07:11:51Z",
+      "authorUTC": "2026-12-17T07:11:51Z",
+      "at": "2026-12-18T03:03:50.647Z",
+      "license": "LGPL-3.0",
+      "archived": false,
+      "fork": false,
+      "url": "https://github.com/bnb-chain/bsc/commit/51bc0a1158d93e30c02113d188dab676c4dd1c7f",
+      "historyQuery": "https://api.github.com/repos/bnb-chain/bsc/commits?sha=master&until=2026-12-18T03%3A00%3A00Z&per_page=25"
+    },
+    "B2": {
+      "requestedRepo": "smartcontractkit/full-blockchain-solidity-course-js",
+      "canonical": "smartcontractkit/full-blockchain-solidity-course-js",
+      "defaultBranch": "main",
+      "branch": "main",
+      "observedTip": "3e1b1d8bc558df64d19fd31ac363089a2e5d69ff",
+      "tipUTC": "2024-05-23T08:18:32Z",
+      "tipRead": "2026-12-18T03:04:17.739Z",
+      "sha": "3e1b1d8bc558df64d19fd31ac363089a2e5d69ff",
+      "committerUTC": "2024-05-23T08:18:32Z",
+      "authorUTC": "2024-05-23T08:18:32Z",
+      "at": "2026-12-18T03:04:18.559Z",
+      "license": null,
+      "archived": false,
+      "fork": false,
+      "url": "https://github.com/smartcontractkit/full-blockchain-solidity-course-js/commit/3e1b1d8bc558df64d19fd31ac363089a2e5d69ff",
+      "historyQuery": "https://api.github.com/repos/smartcontractkit/full-blockchain-solidity-course-js/commits?sha=main&until=2026-12-18T03%3A00%3A00Z&per_page=25"
+    },
+    "C2": {
+      "requestedRepo": "Chia-Network/chia-blockchain",
+      "canonical": "Chia-Network/chia-blockchain",
+      "defaultBranch": "main",
+      "branch": "main",
+      "observedTip": "16fe07f9170eca3f93e40ce1fadbb144080016bb",
+      "tipUTC": "2026-12-18T00:44:59Z",
+      "tipRead": "2026-12-18T03:03:52.285Z",
+      "sha": "16fe07f9170eca3f93e40ce1fadbb144080016bb",
+      "committerUTC": "2026-12-18T00:44:59Z",
+      "authorUTC": "2026-12-18T00:44:59Z",
+      "at": "2026-12-18T03:03:52.833Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "fork": false,
+      "url": "https://github.com/Chia-Network/chia-blockchain/commit/16fe07f9170eca3f93e40ce1fadbb144080016bb",
+      "historyQuery": "https://api.github.com/repos/Chia-Network/chia-blockchain/commits?sha=main&until=2026-12-18T03%3A00%3A00Z&per_page=25"
+    },
+    "D2": {
+      "requestedRepo": "ethereum/go-ethereum",
+      "canonical": "ethereum/go-ethereum",
+      "defaultBranch": "master",
+      "branch": "master",
+      "observedTip": "34a164e3c5812f4f10ceb58367eb949a5eb5ee42",
+      "tipUTC": "2026-12-17T20:13:20Z",
+      "tipRead": "2026-12-18T03:03:54.294Z",
+      "sha": "34a164e3c5812f4f10ceb58367eb949a5eb5ee42",
+      "committerUTC": "2026-12-17T20:13:20Z",
+      "authorUTC": "2026-12-17T20:13:20Z",
+      "at": "2026-12-18T03:03:54.809Z",
+      "license": "LGPL-3.0",
+      "archived": false,
+      "fork": false,
+      "url": "https://github.com/ethereum/go-ethereum/commit/34a164e3c5812f4f10ceb58367eb949a5eb5ee42",
+      "historyQuery": "https://api.github.com/repos/ethereum/go-ethereum/commits?sha=master&until=2026-12-18T03%3A00%3A00Z&per_page=25"
+    },
+    "A3": {
+      "requestedRepo": "karpathy/cryptos",
+      "canonical": "karpathy/cryptos",
+      "defaultBranch": "main",
+      "branch": "main",
+      "observedTip": "e59d4ca9a77da7459e0e792e9a3a82882c41a11d",
+      "tipUTC": "2021-06-21T04:53:07Z",
+      "tipRead": "2026-12-18T03:04:19.995Z",
+      "sha": "e59d4ca9a77da7459e0e792e9a3a82882c41a11d",
+      "committerUTC": "2021-06-21T04:53:07Z",
+      "authorUTC": "2021-06-21T04:53:07Z",
+      "at": "2026-12-18T03:04:20.529Z",
+      "license": null,
+      "archived": false,
+      "fork": false,
+      "url": "https://github.com/karpathy/cryptos/commit/e59d4ca9a77da7459e0e792e9a3a82882c41a11d",
+      "historyQuery": "https://api.github.com/repos/karpathy/cryptos/commits?sha=main&until=2026-12-18T03%3A00%3A00Z&per_page=25"
+    },
+    "B3": {
+      "requestedRepo": "OffcierCia/DeFi-Developer-Road-Map",
+      "canonical": "OffcierCia/DeFi-Developer-Road-Map",
+      "defaultBranch": "main",
+      "branch": "main",
+      "observedTip": "90d3fa4807f02bd3280c3049b7fee9231ea15192",
+      "tipUTC": "2026-11-03T17:59:50Z",
+      "tipRead": "2026-12-18T03:04:22.065Z",
+      "sha": "90d3fa4807f02bd3280c3049b7fee9231ea15192",
+      "committerUTC": "2026-11-03T17:59:50Z",
+      "authorUTC": "2026-11-03T17:59:50Z",
+      "at": "2026-12-18T03:04:22.580Z",
+      "license": "NOASSERTION",
+      "archived": false,
+      "fork": false,
+      "url": "https://github.com/OffcierCia/DeFi-Developer-Road-Map/commit/90d3fa4807f02bd3280c3049b7fee9231ea15192",
+      "historyQuery": "https://api.github.com/repos/OffcierCia/DeFi-Developer-Road-Map/commits?sha=main&until=2026-12-18T03%3A00%3A00Z&per_page=25"
+    },
+    "C3": {
+      "requestedRepo": "yjjnls/awesome-blockchain",
+      "canonical": "yjjnls/awesome-blockchain",
+      "defaultBranch": "master",
+      "branch": "master",
+      "observedTip": "2f2831c418543707811974a3a601f4336845ecb0",
+      "tipUTC": "2026-11-23T07:43:40Z",
+      "tipRead": "2026-12-18T03:04:24.065Z",
+      "sha": "2f2831c418543707811974a3a601f4336845ecb0",
+      "committerUTC": "2026-11-23T07:43:40Z",
+      "authorUTC": "2026-11-23T07:43:40Z",
+      "at": "2026-12-18T03:04:24.736Z",
+      "license": "MIT",
+      "archived": false,
+      "fork": false,
+      "url": "https://github.com/yjjnls/awesome-blockchain/commit/2f2831c418543707811974a3a601f4336845ecb0",
+      "historyQuery": "https://api.github.com/repos/yjjnls/awesome-blockchain/commits?sha=master&until=2026-12-18T03%3A00%3A00Z&per_page=25"
+    },
+    "A4": {
+      "requestedRepo": "igorbarinov/awesome-bitcoin",
+      "canonical": "igorbarinov/awesome-bitcoin",
+      "defaultBranch": "master",
+      "branch": "master",
+      "observedTip": "ea40972a8f15f4e4e63242131bc182c705a30cbf",
+      "tipUTC": "2026-11-28T08:25:42Z",
+      "tipRead": "2026-12-18T03:04:26.286Z",
+      "sha": "ea40972a8f15f4e4e63242131bc182c705a30cbf",
+      "committerUTC": "2026-11-28T08:25:42Z",
+      "authorUTC": "2026-11-28T08:25:42Z",
+      "at": "2026-12-18T03:04:26.880Z",
+      "license": null,
+      "archived": false,
+      "fork": false,
+      "url": "https://github.com/igorbarinov/awesome-bitcoin/commit/ea40972a8f15f4e4e63242131bc182c705a30cbf",
+      "historyQuery": "https://api.github.com/repos/igorbarinov/awesome-bitcoin/commits?sha=master&until=2026-12-18T03%3A00%3A00Z&per_page=25"
+    },
+    "B4": {
+      "requestedRepo": "bkrem/awesome-solidity",
+      "canonical": "bkrem/awesome-solidity",
+      "defaultBranch": "gh-pages",
+      "branch": "gh-pages",
+      "observedTip": "06adc6d381efa7d72a5c348b29a97a5d4bccd11a",
+      "tipUTC": "2026-12-06T09:35:50Z",
+      "tipRead": "2026-12-18T03:04:28.325Z",
+      "sha": "06adc6d381efa7d72a5c348b29a97a5d4bccd11a",
+      "committerUTC": "2026-12-06T09:35:50Z",
+      "authorUTC": "2026-12-06T09:35:50Z",
+      "at": "2026-12-18T03:04:28.930Z",
+      "license": null,
+      "archived": false,
+      "fork": false,
+      "url": "https://github.com/bkrem/awesome-solidity/commit/06adc6d381efa7d72a5c348b29a97a5d4bccd11a",
+      "historyQuery": "https://api.github.com/repos/bkrem/awesome-solidity/commits?sha=gh-pages&until=2026-12-18T03%3A00%3A00Z&per_page=25"
+    },
+    "C4": {
+      "requestedRepo": "jim-schwoebel/awesome_ai_agents",
+      "canonical": "jim-schwoebel/awesome_ai_agents",
+      "defaultBranch": "main",
+      "branch": "main",
+      "observedTip": "51b1a7ebc7ad9bfa91632ef77a315faca0bb8356",
+      "tipUTC": "2026-03-28T08:28:51Z",
+      "tipRead": "2026-12-18T03:04:30.395Z",
+      "sha": "51b1a7ebc7ad9bfa91632ef77a315faca0bb8356",
+      "committerUTC": "2026-03-28T08:28:51Z",
+      "authorUTC": "2026-03-28T08:28:51Z",
+      "at": "2026-12-18T03:04:30.917Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "fork": false,
+      "url": "https://github.com/jim-schwoebel/awesome_ai_agents/commit/51b1a7ebc7ad9bfa91632ef77a315faca0bb8356",
+      "historyQuery": "https://api.github.com/repos/jim-schwoebel/awesome_ai_agents/commits?sha=main&until=2026-12-18T03%3A00%3A00Z&per_page=25"
+    },
+    "D4": {
+      "requestedRepo": "ripple/rippled",
+      "canonical": "XRPLF/xrpld",
+      "defaultBranch": "develop",
+      "branch": "develop",
+      "observedTip": "15e64a5aa610029d2f2f8729b51776521411ba47",
+      "tipUTC": "2026-12-17T23:53:02Z",
+      "tipRead": "2026-12-18T03:05:33.566Z",
+      "sha": "15e64a5aa610029d2f2f8729b51776521411ba47",
+      "committerUTC": "2026-12-17T23:53:02Z",
+      "authorUTC": "2026-12-17T23:53:02Z",
+      "at": "2026-12-18T03:05:34.052Z",
+      "license": "ISC",
+      "archived": false,
+      "fork": false,
+      "url": "https://github.com/XRPLF/xrpld/commit/15e64a5aa610029d2f2f8729b51776521411ba47",
+      "historyQuery": "https://api.github.com/repos/XRPLF/xrpld/commits?sha=develop&until=2026-12-18T03%3A00%3A00Z&per_page=25"
+    },
+    "A5": {
+      "requestedRepo": "moonbeam-foundation/moonbeam",
+      "canonical": "moonbeam-foundation/moonbeam",
+      "defaultBranch": "master",
+      "branch": "master",
+      "observedTip": "04c8feef1486c10d7aa5b7a613e4a56925cbd495",
+      "tipUTC": "2026-10-14T15:06:04Z",
+      "tipRead": "2026-12-18T03:04:32.421Z",
+      "sha": "04c8feef1486c10d7aa5b7a613e4a56925cbd495",
+      "committerUTC": "2026-10-14T15:06:04Z",
+      "authorUTC": "2026-10-14T15:04:43Z",
+      "at": "2026-12-18T03:04:32.942Z",
+      "license": "GPL-3.0",
+      "archived": false,
+      "fork": false,
+      "url": "https://github.com/moonbeam-foundation/moonbeam/commit/04c8feef1486c10d7aa5b7a613e4a56925cbd495",
+      "historyQuery": "https://api.github.com/repos/moonbeam-foundation/moonbeam/commits?sha=master&until=2026-12-18T03%3A00%3A00Z&per_page=25"
+    },
+    "B5": {
+      "requestedRepo": "x402-foundation/x402",
+      "canonical": "x402-foundation/x402",
+      "defaultBranch": "main",
+      "branch": "main",
+      "observedTip": "b2028c6ab75149c8baaf6bcb9195bbd74452bcdf",
+      "tipUTC": "2026-12-17T17:14:40Z",
+      "tipRead": "2026-12-18T03:04:34.465Z",
+      "sha": "b2028c6ab75149c8baaf6bcb9195bbd74452bcdf",
+      "committerUTC": "2026-12-17T17:14:40Z",
+      "authorUTC": "2026-12-17T17:14:40Z",
+      "at": "2026-12-18T03:04:34.988Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "fork": false,
+      "url": "https://github.com/x402-foundation/x402/commit/b2028c6ab75149c8baaf6bcb9195bbd74452bcdf",
+      "historyQuery": "https://api.github.com/repos/x402-foundation/x402/commits?sha=main&until=2026-12-18T03%3A00%3A00Z&per_page=25"
+    },
+    "D5": {
+      "requestedRepo": "anza-xyz/agave",
+      "canonical": "anza-xyz/agave",
+      "defaultBranch": "master",
+      "branch": "master",
+      "observedTip": "65fb3f0baccb6f4b8791b6c798b3fbfc9ffc4648",
+      "tipUTC": "2026-12-18T01:21:59Z",
+      "tipRead": "2026-12-18T03:05:35.784Z",
+      "sha": "65fb3f0baccb6f4b8791b6c798b3fbfc9ffc4648",
+      "committerUTC": "2026-12-18T01:21:59Z",
+      "authorUTC": "2026-12-18T01:21:59Z",
+      "at": "2026-12-18T03:05:36.460Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "fork": true,
+      "url": "https://github.com/anza-xyz/agave/commit/65fb3f0baccb6f4b8791b6c798b3fbfc9ffc4648",
+      "historyQuery": "https://api.github.com/repos/anza-xyz/agave/commits?sha=master&until=2026-12-18T03%3A00%3A00Z&per_page=25"
+    },
+    "A6": {
+      "requestedRepo": "celo-org/celo-blockchain",
+      "canonical": "celo-org/celo-blockchain",
+      "defaultBranch": "master",
+      "branch": "master",
+      "observedTip": "b1b88599dae455ccc08a1084acea6ccdcb817612",
+      "tipUTC": "2026-01-15T11:31:19Z",
+      "tipRead": "2026-12-18T03:04:36.565Z",
+      "sha": "b1b88599dae455ccc08a1084acea6ccdcb817612",
+      "committerUTC": "2026-01-15T11:31:19Z",
+      "authorUTC": "2026-01-15T11:30:10Z",
+      "at": "2026-12-18T03:04:37.189Z",
+      "license": "LGPL-3.0",
+      "archived": false,
+      "fork": false,
+      "url": "https://github.com/celo-org/celo-blockchain/commit/b1b88599dae455ccc08a1084acea6ccdcb817612",
+      "historyQuery": "https://api.github.com/repos/celo-org/celo-blockchain/commits?sha=master&until=2026-12-18T03%3A00%3A00Z&per_page=25"
+    },
+    "B6": {
+      "requestedRepo": "ethereum-optimism/optimism",
+      "canonical": "ethereum-optimism/optimism",
+      "defaultBranch": "develop",
+      "branch": "develop",
+      "observedTip": "107f14f685e73365880828d383bc8918b7d004ce",
+      "tipUTC": "2026-12-17T15:17:03Z",
+      "tipRead": "2026-12-18T03:04:38.715Z",
+      "sha": "107f14f685e73365880828d383bc8918b7d004ce",
+      "committerUTC": "2026-12-17T15:17:03Z",
+      "authorUTC": "2026-12-17T15:17:03Z",
+      "at": "2026-12-18T03:04:39.259Z",
+      "license": "MIT",
+      "archived": false,
+      "fork": false,
+      "url": "https://github.com/ethereum-optimism/optimism/commit/107f14f685e73365880828d383bc8918b7d004ce",
+      "historyQuery": "https://api.github.com/repos/ethereum-optimism/optimism/commits?sha=develop&until=2026-12-18T03%3A00%3A00Z&per_page=25"
+    },
+    "C6": {
+      "requestedRepo": "frankiefab100/Blockchain-Development-Resources",
+      "canonical": "frankiefab100/Blockchain-Development-Resources",
+      "defaultBranch": "main",
+      "branch": "main",
+      "observedTip": "cfcee9a3d180cb80d7b1e1ddedf21d610ad22803",
+      "tipUTC": "2025-02-02T22:48:26Z",
+      "tipRead": "2026-12-18T03:04:40.786Z",
+      "sha": "cfcee9a3d180cb80d7b1e1ddedf21d610ad22803",
+      "committerUTC": "2025-02-02T22:48:26Z",
+      "authorUTC": "2025-02-02T22:48:26Z",
+      "at": "2026-12-18T03:04:41.356Z",
+      "license": "CC0-1.0",
+      "archived": false,
+      "fork": false,
+      "url": "https://github.com/frankiefab100/Blockchain-Development-Resources/commit/cfcee9a3d180cb80d7b1e1ddedf21d610ad22803",
+      "historyQuery": "https://api.github.com/repos/frankiefab100/Blockchain-Development-Resources/commits?sha=main&until=2026-12-18T03%3A00%3A00Z&per_page=25"
+    },
+    "D6": {
+      "requestedRepo": "tronprotocol/java-tron",
+      "canonical": "tronprotocol/java-tron",
+      "defaultBranch": "develop",
+      "branch": "develop",
+      "observedTip": "71654e1700b56712815d922e781538d18a648953",
+      "tipUTC": "2026-12-01T07:49:05Z",
+      "tipRead": "2026-12-18T03:05:38.015Z",
+      "sha": "71654e1700b56712815d922e781538d18a648953",
+      "committerUTC": "2026-12-01T07:49:05Z",
+      "authorUTC": "2026-12-01T07:49:05Z",
+      "at": "2026-12-18T03:05:38.522Z",
+      "license": "LGPL-3.0",
+      "archived": false,
+      "fork": false,
+      "url": "https://github.com/tronprotocol/java-tron/commit/71654e1700b56712815d922e781538d18a648953",
+      "historyQuery": "https://api.github.com/repos/tronprotocol/java-tron/commits?sha=develop&until=2026-12-18T03%3A00%3A00Z&per_page=25"
+    },
+    "A7": {
+      "requestedRepo": "lukasmasuch/best-of-crypto",
+      "canonical": "lukasmasuch/best-of-crypto",
+      "defaultBranch": "main",
+      "branch": "main",
+      "observedTip": "902ffb5e8667ec279c6d4480bddef9e97b614e36",
+      "tipUTC": "2024-06-05T20:02:12Z",
+      "tipRead": "2026-12-18T03:04:42.965Z",
+      "sha": "902ffb5e8667ec279c6d4480bddef9e97b614e36",
+      "committerUTC": "2024-06-05T20:02:12Z",
+      "authorUTC": "2024-06-05T20:02:12Z",
+      "at": "2026-12-18T03:04:43.639Z",
+      "license": "CC-BY-SA-4.0",
+      "archived": false,
+      "fork": false,
+      "url": "https://github.com/lukasmasuch/best-of-crypto/commit/902ffb5e8667ec279c6d4480bddef9e97b614e36",
+      "historyQuery": "https://api.github.com/repos/lukasmasuch/best-of-crypto/commits?sha=main&until=2026-12-18T03%3A00%3A00Z&per_page=25"
+    },
+    "B7": {
+      "requestedRepo": "Cyfrin/foundry-full-course-cu",
+      "canonical": "Cyfrin/foundry-full-course-cu",
+      "defaultBranch": "main",
+      "branch": "main",
+      "observedTip": "b92616c4212d40cacfeeff4ea0f30501cafad094",
+      "tipUTC": "2026-07-08T12:27:15Z",
+      "tipRead": "2026-12-18T03:04:45.175Z",
+      "sha": "b92616c4212d40cacfeeff4ea0f30501cafad094",
+      "committerUTC": "2026-07-08T12:27:15Z",
+      "authorUTC": "2026-07-08T12:27:15Z",
+      "at": "2026-12-18T03:04:46.290Z",
+      "license": "GPL-3.0",
+      "archived": false,
+      "fork": false,
+      "url": "https://github.com/Cyfrin/foundry-full-course-cu/commit/b92616c4212d40cacfeeff4ea0f30501cafad094",
+      "historyQuery": "https://api.github.com/repos/Cyfrin/foundry-full-course-cu/commits?sha=main&until=2026-12-18T03%3A00%3A00Z&per_page=25"
+    },
+    "C7": {
+      "requestedRepo": "dcbuild3r/blockchain-development-guide",
+      "canonical": "dcbuild3r/blockchain-development-guide",
+      "defaultBranch": "main",
+      "branch": "main",
+      "observedTip": "5746fbc8d3b0fee2b065c9228fa99201209c2c2c",
+      "tipUTC": "2022-07-25T10:29:22Z",
+      "tipRead": "2026-12-18T03:04:47.954Z",
+      "sha": "5746fbc8d3b0fee2b065c9228fa99201209c2c2c",
+      "committerUTC": "2022-07-25T10:29:22Z",
+      "authorUTC": "2022-07-25T10:29:22Z",
+      "at": "2026-12-18T03:04:48.657Z",
+      "license": null,
+      "archived": false,
+      "fork": false,
+      "url": "https://github.com/dcbuild3r/blockchain-development-guide/commit/5746fbc8d3b0fee2b065c9228fa99201209c2c2c",
+      "historyQuery": "https://api.github.com/repos/dcbuild3r/blockchain-development-guide/commits?sha=main&until=2026-12-18T03%3A00%3A00Z&per_page=25"
+    },
+    "D7": {
+      "requestedRepo": "hyperliquid-dex/node",
+      "canonical": "hyperliquid-dex/node",
+      "defaultBranch": "main",
+      "branch": "main",
+      "observedTip": "405cc08b17a727ee51b0f9128918955a84439915",
+      "tipUTC": "2026-08-10T12:11:33Z",
+      "tipRead": "2026-12-18T03:05:40.074Z",
+      "sha": "405cc08b17a727ee51b0f9128918955a84439915",
+      "committerUTC": "2026-08-10T12:11:33Z",
+      "authorUTC": "2026-08-10T12:11:33Z",
+      "at": "2026-12-18T03:05:40.609Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "fork": false,
+      "url": "https://github.com/hyperliquid-dex/node/commit/405cc08b17a727ee51b0f9128918955a84439915",
+      "historyQuery": "https://api.github.com/repos/hyperliquid-dex/node/commits?sha=main&until=2026-12-18T03%3A00%3A00Z&per_page=25"
+    },
+    "A8": {
+      "requestedRepo": "web3privacy/web3privacy",
+      "canonical": "web3privacy/web3privacy",
+      "defaultBranch": "main",
+      "branch": "main",
+      "observedTip": "6b7f8b98b7d0966f11b4ee6891ddc00c15fe1f19",
+      "tipUTC": "2026-02-16T14:21:51Z",
+      "tipRead": "2026-12-18T03:04:50.276Z",
+      "sha": "6b7f8b98b7d0966f11b4ee6891ddc00c15fe1f19",
+      "committerUTC": "2026-02-16T14:21:51Z",
+      "authorUTC": "2026-02-16T14:21:51Z",
+      "at": "2026-12-18T03:04:50.877Z",
+      "license": "CC0-1.0",
+      "archived": false,
+      "fork": false,
+      "url": "https://github.com/web3privacy/web3privacy/commit/6b7f8b98b7d0966f11b4ee6891ddc00c15fe1f19",
+      "historyQuery": "https://api.github.com/repos/web3privacy/web3privacy/commits?sha=main&until=2026-12-18T03%3A00%3A00Z&per_page=25"
+    },
+    "C8": {
+      "requestedRepo": "uhub/awesome-cpp",
+      "canonical": "uhub/awesome-cpp",
+      "defaultBranch": "master",
+      "branch": "master",
+      "observedTip": "d4181247c87bfe26390db896226c3299b8dfbfa3",
+      "tipUTC": "2026-11-16T17:25:18Z",
+      "tipRead": "2026-12-18T03:04:52.484Z",
+      "sha": "d4181247c87bfe26390db896226c3299b8dfbfa3",
+      "committerUTC": "2026-11-16T17:25:18Z",
+      "authorUTC": "2026-11-16T17:25:18Z",
+      "at": "2026-12-18T03:04:53.035Z",
+      "license": null,
+      "archived": false,
+      "fork": false,
+      "url": "https://github.com/uhub/awesome-cpp/commit/d4181247c87bfe26390db896226c3299b8dfbfa3",
+      "historyQuery": "https://api.github.com/repos/uhub/awesome-cpp/commits?sha=master&until=2026-12-18T03%3A00%3A00Z&per_page=25"
+    },
+    "D8": {
+      "requestedRepo": "ZcashFoundation/zebra",
+      "canonical": "ZcashFoundation/zebra",
+      "defaultBranch": "main",
+      "branch": "main",
+      "observedTip": "4cb7631c626e1efa705461ba26a32ce907daf515",
+      "tipUTC": "2026-12-17T23:03:00Z",
+      "tipRead": "2026-12-18T03:05:44.245Z",
+      "sha": "4cb7631c626e1efa705461ba26a32ce907daf515",
+      "committerUTC": "2026-12-17T23:03:00Z",
+      "authorUTC": "2026-12-17T23:03:00Z",
+      "at": "2026-12-18T03:05:44.730Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "fork": false,
+      "url": "https://github.com/ZcashFoundation/zebra/commit/4cb7631c626e1efa705461ba26a32ce907daf515",
+      "historyQuery": "https://api.github.com/repos/ZcashFoundation/zebra/commits?sha=main&until=2026-12-18T03%3A00%3A00Z&per_page=25"
+    },
+    "D9": {
+      "requestedRepo": "dogecoin/dogecoin",
+      "canonical": "dogecoin/dogecoin",
+      "defaultBranch": "master",
+      "branch": "master",
+      "observedTip": "13ab626ec4d18fdf4e6c82eac8b84e8831cbc667",
+      "tipUTC": "2026-12-14T17:55:46Z",
+      "tipRead": "2026-12-18T03:05:46.282Z",
+      "sha": "13ab626ec4d18fdf4e6c82eac8b84e8831cbc667",
+      "committerUTC": "2026-12-14T17:55:46Z",
+      "authorUTC": "2026-12-14T17:55:46Z",
+      "at": "2026-12-18T03:05:46.760Z",
+      "license": "MIT",
+      "archived": false,
+      "fork": false,
+      "url": "https://github.com/dogecoin/dogecoin/commit/13ab626ec4d18fdf4e6c82eac8b84e8831cbc667",
+      "historyQuery": "https://api.github.com/repos/dogecoin/dogecoin/commits?sha=master&until=2026-12-18T03%3A00%3A00Z&per_page=25"
+    },
+    "D10": {
+      "requestedRepo": "monero-project/monero",
+      "canonical": "monero-project/monero",
+      "defaultBranch": "master",
+      "branch": "master",
+      "observedTip": "e82d770be7221b50d5e4b9f13cb37be4726d05fb",
+      "tipUTC": "2026-12-17T14:16:31Z",
+      "tipRead": "2026-12-18T03:05:48.254Z",
+      "sha": "e82d770be7221b50d5e4b9f13cb37be4726d05fb",
+      "committerUTC": "2026-12-17T14:16:31Z",
+      "authorUTC": "2026-12-17T14:16:31Z",
+      "at": "2026-12-18T03:05:48.769Z",
+      "license": "NOASSERTION",
+      "archived": false,
+      "fork": false,
+      "url": "https://github.com/monero-project/monero/commit/e82d770be7221b50d5e4b9f13cb37be4726d05fb",
+      "historyQuery": "https://api.github.com/repos/monero-project/monero/commits?sha=master&until=2026-12-18T03%3A00%3A00Z&per_page=25"
+    },
+    "D12": {
+      "requestedRepo": "IntersectMBO/cardano-node",
+      "canonical": "IntersectMBO/cardano-node",
+      "defaultBranch": "master",
+      "branch": "master",
+      "observedTip": "ecfe27f983af9909dd143ee2951fead2154ad0ed",
+      "tipUTC": "2026-12-17T20:44:43Z",
+      "tipRead": "2026-12-18T03:05:50.811Z",
+      "sha": "ecfe27f983af9909dd143ee2951fead2154ad0ed",
+      "committerUTC": "2026-12-17T20:44:43Z",
+      "authorUTC": "2026-12-17T20:44:43Z",
+      "at": "2026-12-18T03:05:51.336Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "fork": false,
+      "url": "https://github.com/IntersectMBO/cardano-node/commit/ecfe27f983af9909dd143ee2951fead2154ad0ed",
+      "historyQuery": "https://api.github.com/repos/IntersectMBO/cardano-node/commits?sha=master&until=2026-12-18T03%3A00%3A00Z&per_page=25"
+    },
+    "D2b": {
+      "requestedRepo": "sigp/lighthouse",
+      "canonical": "sigp/lighthouse",
+      "defaultBranch": "stable",
+      "branch": "stable",
+      "observedTip": "57c2abc13078bf949e4d19df6178a644b064c32c",
+      "tipUTC": "2026-11-09T06:19:46Z",
+      "tipRead": "2026-12-18T03:06:08.374Z",
+      "sha": "57c2abc13078bf949e4d19df6178a644b064c32c",
+      "committerUTC": "2026-11-09T06:19:46Z",
+      "authorUTC": "2026-11-02T00:46:40Z",
+      "at": "2026-12-18T03:06:08.909Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "fork": false,
+      "url": "https://github.com/sigp/lighthouse/commit/57c2abc13078bf949e4d19df6178a644b064c32c",
+      "historyQuery": "https://api.github.com/repos/sigp/lighthouse/commits?sha=stable&until=2026-12-18T03%3A00%3A00Z&per_page=25"
+    },
+    "AT": {
+      "requestedRepo": "attocash/node",
+      "canonical": "attocash/node",
+      "defaultBranch": "main",
+      "branch": "main",
+      "observedTip": "575cfc2f77ad3c699e255f1f8ae732f92acebdf5",
+      "tipUTC": "2026-12-17T20:34:44Z",
+      "tipRead": "2026-12-18T03:03:43.667Z",
+      "sha": "575cfc2f77ad3c699e255f1f8ae732f92acebdf5",
+      "committerUTC": "2026-12-17T20:34:44Z",
+      "authorUTC": "2026-12-17T20:34:44Z",
+      "at": "2026-12-18T03:03:44.254Z",
+      "license": "NOASSERTION",
+      "archived": false,
+      "fork": false,
+      "url": "https://github.com/attocash/node/commit/575cfc2f77ad3c699e255f1f8ae732f92acebdf5",
+      "historyQuery": "https://api.github.com/repos/attocash/node/commits?sha=main&until=2026-12-18T03%3A00%3A00Z&per_page=25"
+    },
+    "D5old": {
+      "requestedRepo": "solana-labs/solana",
+      "canonical": "solana-labs/solana",
+      "defaultBranch": "master",
+      "branch": "master",
+      "observedTip": "7700cb3128c1f19820de67b81aa45d18f73d2ac0",
+      "tipUTC": "2025-01-22T19:41:49Z",
+      "tipRead": "2026-12-18T03:12:42.644Z",
+      "sha": "7700cb3128c1f19820de67b81aa45d18f73d2ac0",
+      "committerUTC": "2025-01-22T19:41:49Z",
+      "authorUTC": "2025-01-22T19:41:49Z",
+      "at": "2026-12-18T03:12:43.158Z",
+      "license": "Apache-2.0",
+      "archived": true,
+      "fork": false,
+      "url": "https://github.com/solana-labs/solana/commit/7700cb3128c1f19820de67b81aa45d18f73d2ac0",
+      "historyQuery": "https://api.github.com/repos/solana-labs/solana/commits?sha=master&until=2026-12-18T03%3A00%3A00Z&per_page=25"
+    },
+    "D8old": {
+      "requestedRepo": "zcash/zcash",
+      "canonical": "zcash/zcash",
+      "defaultBranch": "master",
+      "branch": "master",
+      "observedTip": "558f686599586f55def3db86955d74d3be44605e",
+      "tipUTC": "2026-07-19T15:11:41Z",
+      "tipRead": "2026-12-18T03:05:42.152Z",
+      "sha": "558f686599586f55def3db86955d74d3be44605e",
+      "committerUTC": "2026-07-19T15:11:41Z",
+      "authorUTC": "2026-07-19T15:11:41Z",
+      "at": "2026-12-18T03:05:42.706Z",
+      "license": "NOASSERTION",
+      "archived": true,
+      "fork": false,
+      "url": "https://github.com/zcash/zcash/commit/558f686599586f55def3db86955d74d3be44605e",
+      "historyQuery": "https://api.github.com/repos/zcash/zcash/commits?sha=master&until=2026-12-18T03%3A00%3A00Z&per_page=25"
+    }
+  },
+  "directories": {
+    "D1": {
+      "url": "https://api.coinpaprika.com/v1/coins/btc-bitcoin",
+      "at": "2026-12-18T03:02:56.343Z",
+      "id": "btc-bitcoin",
+      "website": "https://bitcoin.org/",
+      "source": "https://github.com/bitcoin/bitcoin",
+      "explorer": "https://blockchair.com/bitcoin/?from=coinpaprika"
+    },
+    "D2": {
+      "url": "https://api.coinpaprika.com/v1/coins/eth-ethereum",
+      "at": "2026-12-18T03:02:56.650Z",
+      "id": "eth-ethereum",
+      "website": "https://www.ethereum.org/",
+      "source": "https://github.com/ethereum/go-ethereum",
+      "explorer": "https://etherscan.io/"
+    },
+    "D3": {
+      "url": "https://api.coinpaprika.com/v1/coins/bnb-binance-coin",
+      "at": "2026-12-18T03:02:57.299Z",
+      "id": "bnb-binance-coin",
+      "website": "https://www.binance.com/",
+      "source": "https://github.com/binance-chain/",
+      "explorer": "https://bscscan.com/"
+    },
+    "D4": {
+      "url": "https://api.coinpaprika.com/v1/coins/xrp-xrp",
+      "at": "2026-12-18T03:02:57.610Z",
+      "id": "xrp-xrp",
+      "website": "https://xrpl.org/",
+      "source": "https://github.com/ripple/rippled",
+      "explorer": "https://xrpcharts.ripple.com/"
+    },
+    "D5": {
+      "url": "https://api.coinpaprika.com/v1/coins/sol-solana",
+      "at": "2026-12-18T03:02:57.902Z",
+      "id": "sol-solana",
+      "website": "https://solana.com",
+      "source": "https://github.com/solana-labs/",
+      "explorer": "https://explorer.solana.com"
+    },
+    "D6": {
+      "url": "https://api.coinpaprika.com/v1/coins/trx-tron",
+      "at": "2026-12-18T03:02:58.293Z",
+      "id": "trx-tron",
+      "website": "https://tron.network/",
+      "source": "https://github.com/tronprotocol/java-tron",
+      "explorer": "https://tronscan.org/"
+    },
+    "D7": {
+      "url": "https://api.coinpaprika.com/v1/coins/hype-hyperliquid",
+      "at": "2026-12-18T03:02:58.892Z",
+      "id": "hype-hyperliquid",
+      "website": "https://hyperfoundation.org/",
+      "source": null,
+      "explorer": null
+    },
+    "D8": {
+      "url": "https://api.coinpaprika.com/v1/coins/zec-zcash",
+      "at": "2026-12-18T03:02:59.513Z",
+      "id": "zec-zcash",
+      "website": "https://z.cash/",
+      "source": "https://github.com/zcash/zcash",
+      "explorer": "https://zcash.tokenview.io"
+    },
+    "D9": {
+      "url": "https://api.coinpaprika.com/v1/coins/doge-dogecoin",
+      "at": "2026-12-18T03:03:00.114Z",
+      "id": "doge-dogecoin",
+      "website": "https://dogecoin.com/",
+      "source": "https://github.com/dogecoin/dogecoin",
+      "explorer": "https://blockchair.com/dogecoin/?from=coinpaprika"
+    },
+    "D10": {
+      "url": "https://api.coinpaprika.com/v1/coins/xmr-monero",
+      "at": "2026-12-18T03:03:00.491Z",
+      "id": "xmr-monero",
+      "website": "https://getmonero.org/",
+      "source": "https://github.com/monero-project/monero",
+      "explorer": "https://xmr.tokenview.com"
+    },
+    "D11": {
+      "url": "https://api.coinpaprika.com/v1/coins/wbt-whitebit",
+      "at": "2026-12-18T03:03:00.792Z",
+      "id": "wbt-whitebit",
+      "website": "https://whitebit.com/wbt",
+      "source": null,
+      "explorer": "https://explorer.whitechain.io/"
+    },
+    "D12": {
+      "url": "https://api.coinpaprika.com/v1/coins/ada-cardano",
+      "at": "2026-12-18T03:03:01.482Z",
+      "id": "ada-cardano",
+      "website": "https://www.cardano.org",
+      "source": "https://github.com/input-output-hk/ouroboros-network",
+      "explorer": "https://cexplorer.io/"
+    }
+  },
+  "readmeChecks": {
+    "A1": {
+      "readme": "README.md",
+      "readmeSHA256": "4eee658a7ffb200e025dfd70b7f2b5648d1cfc76dc65edaf808fa75dcdda48aa",
+      "termsFound": [
+        "lightweight",
+        "full node",
+        "mainnet"
+      ],
+      "id": "A1"
+    },
+    "B1": {
+      "readme": "README.md",
+      "readmeSHA256": "46e87984c83398b30e2531941c4ad39519eb0857966de2748aa9c44e0011722a",
+      "termsFound": [
+        "minimal",
+        "blockchain",
+        "mainnet"
+      ],
+      "id": "B1"
+    },
+    "C1": {
+      "readme": "README.md",
+      "readmeSHA256": "46e87984c83398b30e2531941c4ad39519eb0857966de2748aa9c44e0011722a",
+      "termsFound": [
+        "from scratch",
+        "blockchain",
+        "mainnet"
+      ],
+      "id": "B1"
+    },
+    "A2": {
+      "readme": "README.md",
+      "readmeSHA256": "3f674aebfa3cbed151df1b0759529059682abbb95001139c365a448d507c0ed9",
+      "termsFound": [
+        "lightweight",
+        "full node",
+        "mainnet"
+      ],
+      "id": "A2"
+    },
+    "B2": {
+      "readme": "README.md",
+      "readmeSHA256": "e5868c0027de3c0243b799621f52157c8740819ff7c6ed98e56fa9597522e13c",
+      "termsFound": [
+        "minimal",
+        "blockchain",
+        "mainnet"
+      ],
+      "id": "B2"
+    },
+    "C2": {
+      "readme": "README.md",
+      "readmeSHA256": "e189675d7b3a85593e37967a42aeed9bff642d1bc35c6f88d8825752b579b74e",
+      "termsFound": [
+        "from scratch",
+        "blockchain",
+        "mainnet"
+      ],
+      "id": "C2"
+    },
+    "A3": {
+      "readme": "README.md",
+      "readmeSHA256": "84cac966211057fed27fa692107e557c689e4c6f580307b23fe37a13027c2e1b",
+      "termsFound": [
+        "lightweight",
+        "full node",
+        "mainnet"
+      ],
+      "id": "A3"
+    },
+    "B3": {
+      "readme": "README.md",
+      "readmeSHA256": "8137800bddabbc4afcbcbfbedcb9613e8bc487f483c0e3e17c8174454791d46a",
+      "termsFound": [
+        "minimal",
+        "blockchain",
+        "mainnet"
+      ],
+      "id": "B3"
+    },
+    "C3": {
+      "readme": "README.md",
+      "readmeSHA256": "7af808ccdca51e35de3db1991241370357589c8f7fd412c8a85572367e919406",
+      "termsFound": [
+        "from scratch",
+        "blockchain",
+        "mainnet"
+      ],
+      "id": "C3"
+    },
+    "A4": {
+      "readme": "README.md",
+      "readmeSHA256": "f72ba94a69a948d1b681d52920f569e45da256409833c85fa353a6798413d7e3",
+      "termsFound": [
+        "lightweight",
+        "full node",
+        "mainnet"
+      ],
+      "id": "A4"
+    },
+    "B4": {
+      "readme": "README.md",
+      "readmeSHA256": "a07afbe02f427b4f88ddea9f10a5176b065034d79556eb2894b590add127a9ea",
+      "termsFound": [
+        "minimal",
+        "blockchain",
+        "mainnet"
+      ],
+      "id": "B4"
+    },
+    "C4": {
+      "readme": "README.md",
+      "readmeSHA256": "68c4dbfe05d1e040618547d3e4c76ea64d1ab4b4320d98437c752120ed15d09f",
+      "termsFound": [
+        "from scratch",
+        "blockchain",
+        "mainnet"
+      ],
+      "id": "C4"
+    },
+    "A5": {
+      "readme": "README.md",
+      "readmeSHA256": "525f8f45a346b1f4693a52cf33ef560d66f3cb3df132d3f47a7b83b1b940bc43",
+      "termsFound": [
+        "lightweight",
+        "full node",
+        "mainnet"
+      ],
+      "id": "A5"
+    },
+    "B5": {
+      "readme": "README.md",
+      "readmeSHA256": "12ecbba8ad690f64aa5872caa5b80ae802ae856abdd216e74ce34f4ed2f15a1e",
+      "termsFound": [
+        "minimal",
+        "blockchain",
+        "mainnet"
+      ],
+      "id": "B5"
+    },
+    "C5": {
+      "readme": "README.md",
+      "readmeSHA256": "84cac966211057fed27fa692107e557c689e4c6f580307b23fe37a13027c2e1b",
+      "termsFound": [
+        "from scratch",
+        "blockchain",
+        "mainnet"
+      ],
+      "id": "A3"
+    },
+    "A6": {
+      "readme": "README.md",
+      "readmeSHA256": "aa96014f1c9f5df6725775c1b2d01ec61552f485abef42f2a57ad0f9037f3fd3",
+      "termsFound": [
+        "lightweight",
+        "full node",
+        "mainnet"
+      ],
+      "id": "A6"
+    },
+    "B6": {
+      "readme": "README.md",
+      "readmeSHA256": "1f27d5bab9318043d228223dce461452bcdd02a2fb629375ba8111d2e9f319f4",
+      "termsFound": [
+        "minimal",
+        "blockchain",
+        "mainnet"
+      ],
+      "id": "B6"
+    },
+    "C6": {
+      "readme": "README.md",
+      "readmeSHA256": "dcdc99dd3776185bac4bead68d42eadd8c995b139a9a17c937e9461533803e25",
+      "termsFound": [
+        "from scratch",
+        "blockchain",
+        "mainnet"
+      ],
+      "id": "C6"
+    },
+    "A7": {
+      "readme": "README.md",
+      "readmeSHA256": "6de9459b16e483507622768b49c1a87d94be42534c4c795aac1acb578257e044",
+      "termsFound": [
+        "lightweight",
+        "full node",
+        "mainnet"
+      ],
+      "id": "A7"
+    },
+    "B7": {
+      "readme": "README.md",
+      "readmeSHA256": "e5a775ae5e2a4fe877b3231956a35dfd95f83213e4dfa604eb6792d048d79a78",
+      "termsFound": [
+        "minimal",
+        "blockchain",
+        "mainnet"
+      ],
+      "id": "B7"
+    },
+    "C7": {
+      "readme": "README.md",
+      "readmeSHA256": "92627c75c7f82f2962bf6b8010605c25b72d2c619eac1cad46dab0dc7b87b528",
+      "termsFound": [
+        "from scratch",
+        "blockchain",
+        "mainnet"
+      ],
+      "id": "C7"
+    },
+    "A8": {
+      "readme": "README.md",
+      "readmeSHA256": "b003d762e5000413f99c01546660d9e117798e03d9625db42b21a51ba0aa2575",
+      "termsFound": [
+        "lightweight",
+        "full node",
+        "mainnet"
+      ],
+      "id": "A8"
+    },
+    "B8": {
+      "readme": "README.md",
+      "readmeSHA256": "7af808ccdca51e35de3db1991241370357589c8f7fd412c8a85572367e919406",
+      "termsFound": [
+        "minimal",
+        "blockchain",
+        "mainnet"
+      ],
+      "id": "C3"
+    },
+    "C8": {
+      "readme": "README.md",
+      "readmeSHA256": "cb9928c555578f54c49817afb361220e2ca69fe450c9f55cbc3c631514032460",
+      "termsFound": [
+        "from scratch",
+        "blockchain",
+        "mainnet"
+      ],
+      "id": "C8"
+    }
+  },
+  "d7Tree": {
+    "url": "https://api.github.com/repos/hyperliquid-dex/node/git/trees/405cc08b17a727ee51b0f9128918955a84439915",
+    "truncated": false,
+    "paths": [
+      "Dockerfile",
+      "LICENSE",
+      "README.md",
+      "README_misc.md",
+      "docker-compose.yml",
+      "pruner",
+      "pruner/Dockerfile",
+      "pruner/cron",
+      "pruner/cron/cron.d",
+      "pruner/cron/cron.d/prune",
+      "pruner/scripts",
+      "pruner/scripts/prune.sh",
+      "pub_key.asc"
+    ]
+  }
+}
